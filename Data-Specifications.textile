@@ -83,13 +83,13 @@ There are a number of extensions or alterations in use for data source and launc
 
 h3. Fields for both Data Source and Launcher
 
-|_. Field |_. Type |_. Description |
-|_. label | string | A label to use for the launcher. This is an alternation. Instead of the display setting this, it is in fact to be set either by the data source/launcher. This field can be written to by displays to allow the user editable labels. SavedVariable handling is as yet open. Displays currently supporting this: StatBlockCore. Data sources supporting this: Any that does set .label. |
-
-h3. Fields for Launcher
-
-|_. Field |_. Type |_. Description |
-|_. OnTooltipShow | function | A function to call when the display wants to show a tooltip. This is an extension. The display will manage positioning, clearing and showing the tooltip, all this handler needs to do is populate the tooltip using :AddLine or similar.  The display should pass the tooltip to this callback, in case it isn't using GameTooltip. Common use is to explain the mapping of click buttons to function (e.g. left click for hide window, right click for config window etc.). Displays currently supporting this: StatBlockCore, buttonbin. Data sources supporting this: Numerous. |
+|_. Field |_. Type |_. Description |_. Display Support |_. Source Support |
+|_. label | string | A label to use for the launcher. This is an alternation. Instead of the display setting this, it is in fact to be set either by the data source/launcher. This field can be written to by displays to allow the user editable labels. SavedVariable handling is as yet open.  | StatBlockCore | Any addon setting .label |
+|_. iconR | number | The red component value to be used when coloring the icon. | NinjaPanel | TomTom |
+|_. iconG | number | The green component value to be used when coloring the icon. | NinjaPanel | TomTom |
+|_. iconB | number | The blue component value to be used when coloring the icon. | NinjaPanel | TomTom |
+|_. iconCoords | table | A table containing the arguments to be supplied to SetTexCoord() on the icon texture.   Combined with icon, iconR, iconG and iconB this attribute provides a way for addons to use icons that require TexCoords (such as re-using the icons from the default user interface without the button background).  This is currently used by TomTom to display a spinning arrow that points towards your current waypoint. | NinjaPanel | TomTom |
+|_. OnTooltipShow | function | A function to call when the display wants to show a tooltip. This is an extension. The display will manage positioning, clearing and showing the tooltip, all this handler needs to do is populate the tooltip using :AddLine or similar.  The display should pass the tooltip to this callback, in case it isn't using GameTooltip. Common use is to explain the mapping of click buttons to function (e.g. left click for hide window, right click for config window etc.). | StatBlockCore, ButtonBin | Numerous |
 
 h2. Creating your own custom spec
 
