@@ -7,9 +7,10 @@ h2. Data Display addons
 * "StatBlockCore":http://www.wowinterface.com/downloads/info9221-StatBlockCore.html - "Forum Thread":http://www.wowace.com/forums/index.php?topic=14160.0 
 * tekBlocks (Unreleased)
 * "Wraith":http://www.wowinterface.com/downloads/info9353-2080722.html
-* "ButtonBin":http://www.wowace.com/forums/index.php?topic=14542.0 (Unreleased)
+
 h2. Quicklaunch addons
 
+* "ButtonBin":http://www.wowace.com/forums/index.php?topic=14542.0 (Unreleased)
 * "Make Rocket Go Now":http://www.wowinterface.com/downloads/info9771-MakeRocketGoNow.html
 * "Quickie":http://github.com/tekkub/quickie (Proof of concept)
 
