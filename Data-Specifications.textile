@@ -9,6 +9,7 @@ Data display addons provide a LDB "feed" for an always-up addon to display.  The
 h3. Fields
 
 |_. Field |_. Type |_. Description |
+|_. type _Required_ | string | Set to "data source", indicates that this data object is a fubar-ish data source |
 |_. text _Required_ | string | The text to be shown. |
 |_. value | string | Raw value from the text, for example text "75.0 FPS" would have value "75.0" |
 |_. suffix | string | The "unit" appended to the end of text.  For example text "75.0 FPS" would have the suffix "FPS" |
