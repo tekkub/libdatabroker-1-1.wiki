@@ -25,8 +25,11 @@ h2. Quicklaunch addons
 h2. Misc
 
 * "FuBar2LDB":http://www.wowace.com/forums/index.php?topic=14184.0 (Unreleased) - Pushes (converts) FuBar plugins into LDB dataobjects
-* "EasyDND":http://www.wowinterface.com/downloads/info8717-EasyDND-AntiParasites.html
+
 * "Broker_ClearChat":http://www.wowinterface.com/downloads/info12440-Broker_ClearChat.html
+* "Broker_SoulShards":http://www.wowinterface.com/downloads/info11889-Broker_SoulShards.html
+* "EasyDND":http://www.wowinterface.com/downloads/info8717-EasyDND-AntiParasites.html
+
 
 h2. Datafeeds
 
@@ -39,7 +42,6 @@ h2. Datafeeds
 * "Broker_AllStats":http://www.wowinterface.com/downloads/info11876-Broker_AllStats.html
 * "Broker_AllXP":http://www.wowinterface.com/downloads/info11858-Broker_AllXP.html
 * "Broker_Bags":http://www.wowinterface.com/downloads/info12124-Broker_Bags.html
-* "Broker_ClearChat":http://www.wowinterface.com/downloads/info12440-Broker_ClearChat.html
 * "Broker_Clock":http://www.wowace.com/projects/broker_clock/
 * "Broker_CPU":http://www.wowinterface.com/downloads/info12461-Broker_CPU.html
 * "Broker_Currency":http://www.wowace.com/projects/broker-currency/
@@ -106,10 +108,14 @@ h2. Datafeeds
 * "VolumeControle":http://www.wowinterface.com/downloads/info11562-VolumeControl.html
 * "Volumizer":http://www.wowinterface.com/downloads/info12432-Volumizer.html
 * "Wintergrasp Timer":http://www.wowinterface.com/downloads/info11940-WintergraspTimer.html
+* "zBrokerBags":http://www.wowinterface.com/downloads/info11519-zBrokerBags.html
+* "zBrokerClock":http://www.wowinterface.com/downloads/info11520-zBrokerClock.html
 * "zBrokerDurability":http://www.wowinterface.com/downloads/info11473-zBrokerDurability.html
+* "zBrokerExperience":http://www.wowinterface.com/downloads/info11521-zBrokerExperience.html
 * "zBrokerLocation":http://www.wowinterface.com/downloads/info11522-zBrokerLocation.html
 * "zBrokerMobMap":http://www.wowinterface.com/downloads/info12054-zBrokerMobMap.html
 * "zBrokerMoney":http://www.wowinterface.com/downloads/info11523-zBrokerMoney.html
+* "zBrokerPerformance":http://www.wowinterface.com/downloads/info11524-zBrokerPerformance.html
 * "zBrokerTracking":http://www.wowinterface.com/downloads/info12055-zBrokerTracking.html
 
 </div>
