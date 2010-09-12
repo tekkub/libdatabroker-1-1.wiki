@@ -14,7 +14,7 @@ h3. Fields
 |_. OnClick | An OnClick script handler to be directly attached to the display frame.  Receives the usual args an OnClick receives (self, button). |
 |_. tooltiptext | A string for the display addon to pass directly to GameTooltip:SetText() when a tooltip is needed. |
 |_. OnTooltipShow | A function to call when the display wants to show a tooltip.  The display will manage positioning, clearing and showing the tooltip, all this handler needs to do is populate the tooltip using :AddLine or similar.  The display should pass the tooltip to this callback, in case it isn't using GameTooltip. |
-|_. OnEnter | An OnEnter script handler to be directly attached to the display frame.  Usually used to display a tooltip.  This handler should check the position of the frame it is passed and anchor the tolltip to that frame accordingly. |
+|_. OnEnter | An OnEnter script handler to be directly attached to the display frame.  Usually used to display a tooltip.  This handler should check the position of the frame it is passed and anchor the tooltip to that frame accordingly. |
 |_. OnLeave | An OnLeave script handler to be directly attached to the display frame.  Usually used to hide the toolip. |
 |_. tooltip | A frame to be displayed when the display frame is entered.  The display addon is responsible for anchoring, showing and hiding this frame as needed.  The tooltip frame's OnShow can be used to refresh the frame.  Note that this frame doesn't have to be a GameTooltip. |
 
@@ -24,7 +24,7 @@ The different tooltip specs might seem a bit overboard, but they have their reas
 
 h4. tooltiptext 
 
-<code>tooltiptext</code> is intended to only be set once, probably whet the dataobject is registred.  This is meant for small addons that don't need a dynamic tooltip and therefore don't want to manage a tooltip.  The display addon could handle this case fairly easily:
+This attribute is intended to only be set once, probably when the dataobject is registered.  This is meant for small addons that don't need a dynamic tooltip and therefore don't want to manage a tooltip.  The display addon could handle this case fairly easily:
 
 <pre>
 local function OnEnter(self)
