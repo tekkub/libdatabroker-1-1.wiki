@@ -38,7 +38,7 @@ function dataobj:OnTooltipShow()
 	self:AddLine("Don't mind me...")
 end
 
--- In the dsilpay addon...
+-- In the display addon...
 local function OnEnter(self)
 	GameTooltip:SetOwner(self, "ANCHOR_NONE")
 	GameTooltip:SetPoint("TOPLEFT", self, "BOTTOMLEFT")
