@@ -61,6 +61,7 @@ h3. Callback events
 LDB provides 5 basic callbacks, one that is fired for for new dataobject registrations, and 4 that are fired any time a dataobject attribute is changed.
 
 h4. LibDataBroker_DataObjectCreated(name, dataobj)
+
 p(. Fires when a new dataobject is created.  Passes the DO's name and object. 
 
 h4. LibDataBroker_AttributeChanged(name, attr, value, dataobj)
