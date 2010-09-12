@@ -99,4 +99,4 @@ h3. B
 * "Broker_Equipment(WoWI)":http://www.wowinterface.com/downloads/info12641-Broker_Equipment.html
 * "Broker EquipSwitch(WoWI)":http://www.wowinterface.com/downloads/info12649-Broker_EquipSwitch.html
 * "Broker_Extractor(Curse)":http://wow.curse.com/downloads/wow-addons/details/extractor.aspx <i>*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info11823-Broker_Extractor.html - "Ace(WoWAce)":http://www.wowace.com/projects/extractor/*</i>
-* "Broker_Factions(WoWI)":http://www.wowinterface.com/downloads/info110
+Looks like this is no longer editable with the tool provided here.  My apologies, I hope 
