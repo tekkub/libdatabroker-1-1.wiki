@@ -3,14 +3,17 @@
 
 h2. Data Display addons
 
+* "ButtonBin":http://www.wowace.com/forums/index.php?topic=14542.0
+* "Carousel":http://www.wowinterface.com/downloads/info10295-Carousel.html
+* "DockingStation":http://www.wowinterface.com/downloads/info11831-DockingStationDisplay.html
 * "Fortress":http://www.wowinterface.com/downloads/info10401-1.0.html
+* "NinjaPanel":http://www.wowinterface.com/downloads/info11884-NinjaPanel.html
 * "StatBlockCore":http://www.wowinterface.com/downloads/info9221-StatBlockCore.html - "Forum Thread":http://www.wowace.com/forums/index.php?topic=14160.0 
 * tekBlocks (Unreleased)
 * "Wraith":http://www.wowinterface.com/downloads/info9353-2080722.html
 
 h2. Quicklaunch addons
 
-* "ButtonBin":http://www.wowace.com/forums/index.php?topic=14542.0 (Unreleased)
 * "Make Rocket Go Now":http://www.wowinterface.com/downloads/info9771-MakeRocketGoNow.html
 * "Quickie":http://github.com/tekkub/quickie (Proof of concept)
 
