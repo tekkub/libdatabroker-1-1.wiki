@@ -75,6 +75,7 @@ h3. B
 * "Broker_ChannelWatch":http://wow.curse.com/downloads/wow-addons/details/broker-channelwatch.aspx
 * "Broker_Durability":http://www.wowace.com/projects/broker_durability/
 * "Broker_Extractor":http://www.wowinterface.com/downloads/info11823-Broker_Extractor.html
+* "Broker_Equipment":http://www.wowinterface.com/downloads/info12641-Broker_Equipment.html
 * "Broker_Factions":http://www.wowinterface.com/downloads/info11020-BrokerFactions.html
 * "Broker_GotMail":http://wowinterface.com/downloads/info12522-BrokerGotMail.html
 * "Broker_Group":http://www.wowinterface.com/downloads/info10702-BrokerGroup.html
@@ -111,6 +112,7 @@ h3. B
 * "Broker_uClock":http://www.wowinterface.com/downloads/info12552-BrokeruClock.html
 * "Broker_Wallet":http://www.wowinterface.com/downloads/info11686-Broker_Wallet.html
 * "Broker_WhoRoll":http://wow.curse.com/downloads/wow-addons/details/broker_whoroll.aspx
+* "Broker_Wintergrasp":http://www.wowinterface.com/downloads/info12642-Broker_Wintergrasp.html
 * "Broker_XPRate":http://www.wowinterface.com/downloads/info10999-Broker_XPRate.html
 
 </div>
