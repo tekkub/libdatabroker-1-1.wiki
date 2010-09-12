@@ -64,12 +64,15 @@ h3. B
 * "Broker_CasterStats":http://www.wowinterface.com/downloads/info11978-Broker_CasterStats.html
 * "Broker_Clock":http://www.wowace.com/projects/broker_clock/
 * "Broker_CPU":http://www.wowinterface.com/downloads/info12461-Broker_CPU.html
+* "Broker_CPU/Memory":http://www.wowinterface.com/downloads/info12461-Broker_CPUMemory.html
 * "Broker_Currency":http://www.wowace.com/projects/broker-currency/
+* "Broker_ChannelWatch":http://wow.curse.com/downloads/wow-addons/details/broker-channelwatch.aspx
 * "Broker_Durability":http://www.wowace.com/projects/broker_durability/
 * "Broker_Extractor":http://www.wowinterface.com/downloads/info11823-Broker_Extractor.html
 * "Broker_Factions":http://www.wowinterface.com/downloads/info11020-BrokerFactions.html
 * "Broker_Group":http://www.wowinterface.com/downloads/info10702-BrokerGroup.html
 * "Broker_HitCrit":http://www.wowinterface.com/downloads/info11580-Broker_HitCrit.html
+* "Broker_Itemlist":http://wow.curse.com/downloads/wow-addons/details/broker-itemlist.aspx _Reagent Display_
 * "Broker_ItemRack":http://www.wowinterface.com/downloads/info10610-BrokerItemRack.html
 * "Broker_ItemSets":http://www.wowinterface.com/downloads/info12234-BrokerItemSets.html
 * "Broker_Location":http://www.wowinterface.com/downloads/info11439-Broker_Location.html
@@ -82,13 +85,17 @@ h3. B
 * "Broker_Professions":http://www.wowinterface.com/downloads/info9306-BrokerProfessions.html
 * "Broker_PvP":http://www.wowace.com/projects/broker_pv-p/
 * "Broker_QH":http://www.wowinterface.com/downloads/info11583-Broker_QH.html
-* "Broker_Raidsave":http://www.wowinterface.com/downloads/info11237-BrokerRaidSave.html
+* "Broker_Raidsave":http://www.wowinterface.com/downloads/info11237-BrokerRaidSave.html"
 * "Broker_Regen":http://www.wowinterface.com/downloads/info11185-Broker_Regen.html
 * "Broker_SocialState":http://www.wowinterface.com/downloads/info11440-Broker_SocialState.html
+* "Broker_Switcher":http://www.wowinterface.com/downloads/info12580-BrokerSwitcher.html
 * "Broker_SysMon":http://www.wowace.com/projects/broker_pv-p/
+* "Broker_Timear":http://www.wowinterface.com/downloads/info12538-BrokerTimear.html
 * "Broker_TinyPad":http://www.wowinterface.com/downloads/info11300-Broker_TinyPad.html
 * "Broker_Tracking":http://www.wowace.com/projects/project-13574/
 * "Broker_TradeCooldowns":http://www.wowinterface.com/downloads/info11581-Broker_TradeCooldowns.html
+* "Broker_Transit":http://wow.curse.com/downloads/wow-addons/details/broker_transit.aspx
+* "Broker_uClock":http://www.wowinterface.com/downloads/info12552-BrokeruClock.html
 * "Broker_Wallet":http://www.wowinterface.com/downloads/info11686-Broker_Wallet.html
 * "Broker_XPRate":http://www.wowinterface.com/downloads/info10999-Broker_XPRate.html
 
@@ -141,6 +148,7 @@ h3. L
 
 h3. M
 
+* "Macro Broker":http://www.wowinterface.com/downloads/info12573-MacroBroker.html _create your own LDB buttons to run macros_
 * "Mad Hatter":http://www.wowinterface.com/downloads/info10608-MadHatter.html
 * "mBrokerAchievements":http://www.wowinterface.com/downloads/info12294-mBrokerAchievements.html
 
@@ -202,7 +210,7 @@ h3. S
 h3. T
 
 * "The Traveler's Reference":http://www.wowinterface.com/downloads/info10606-TheTravellersReference.html
-* "tomQuest2":http://www.wowace.com/projects/tomquest2/
+* "tomQuest2":http://www.wowinterface.com/downloads/info12619-tomQuest2.html <i><b>"download2":http://www.wowace.com/projects/tomquest2/</b></i>
 
 h3. U
 
