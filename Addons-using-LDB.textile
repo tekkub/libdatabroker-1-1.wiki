@@ -338,7 +338,7 @@ h2. Stand-Alone Addons w/ Broker support <p id="fn2"></p>
 </div>
 <br style="clear:both;" />
 
-[Ace]http://http://forums.wowace.com/forumdisplay.php?f=64
+[Ace]http://forums.wowace.com/forumdisplay.php?f=64
 [Curse]http://wow.curse.com/downloads/wow-addons/default.aspx
 [WoWI]http://wowinterface.com/downloads/cat108.html
 
