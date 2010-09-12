@@ -31,26 +31,30 @@ h2. Misc
 h2. Datafeeds
 
 <div style="width:33%; float:left;">
-* "Ara_Broker_Moneyhttp"://www.wowinterface.com/downloads/info11907-Ara_Broker_Money.html
 
-
-</div>
-<div style="width:33%; float:left;">
-
-* "Broker_SysMon":http://www.wowace.com/projects/broker_pv-p/
+* "Ara_Broker_Guild_Friends":http://www.wowinterface.com/downloads/info11205-Ara_Broker_Guild_Friends.html
+* "Ara_Broker_Money":http://www.wowinterface.com/downloads/info11907-Ara_Broker_Money.html
+* "Ara_Broker_Tradeskills":http://www.wowinterface.com/downloads/info12108-Ara_Broker_Tradeskills.html
+* "Broker_ClearChat":http://www.wowinterface.com/downloads/info12440-Broker_ClearChat.html
+* "Broker_Clock":http://www.wowace.com/projects/broker_clock/
 * "Broker_CPU":http://www.wowinterface.com/downloads/info12461-Broker_CPU.html
 * "Broker_Currency":http://www.wowace.com/projects/broker-currency/
-* "Broker_Professions":http://www.wowinterface.com/downloads/info9306-BrokerProfessions.html
-* "Broker_Clock":http://www.wowace.com/projects/broker_clock/
 * "Broker_Durability":http://www.wowace.com/projects/broker_durability/
+* "Broker_ItemRack":http://www.wowinterface.com/downloads/info10610-BrokerItemRack.html
+* "Broker_Group":http://www.wowinterface.com/downloads/info10702-BrokerGroup.html
 * "Broker_Mail":http://www.wowace.com/projects/broker_mail/
+* "Broker_Memory":http://www.wowinterface.com/downloads/info12126-Broker_Memory.html
+* "Broker_Professions":http://www.wowinterface.com/downloads/info9306-BrokerProfessions.html
 * "Broker_PvP":http://www.wowace.com/projects/broker_pv-p/
+* "Broker_Raidsave":http://www.wowinterface.com/downloads/info11237-BrokerRaidSave.html"
+* "Broker_SysMon":http://www.wowace.com/projects/broker_pv-p/
 * "Broker_Tracking":http://www.wowace.com/projects/project-13574/
 
 </div>
 <div style="width:33%; float:left;">
 
-*"Golden Ticket":http://www.wowinterface.com/downloads/info12380-GoldenTicket.html
+* "Golden Ticket":http://www.wowinterface.com/downloads/info12380-GoldenTicket.html
+* "HitsBroker":http://www.wowinterface.com/downloads/info10768-HitsBroker.html
 * "HonorDB":http://www.wowinterface.com/downloads/info9681-HonorDB.html
 * "IncomingCaller":http://www.wowinterface.com/downloads/info9759-IncomingCaller.html
 * "lowAvoidance":http://www.wowinterface.com/downloads/info9610-lowAvoidance.html
@@ -80,6 +84,8 @@ h2. Datafeeds
 * "StatBlock_TimeInFight":http://www.wowinterface.com/downloads/info9244-StatBlock_TimeInFight.html
 * "StatBlock_XP":http://www.wowinterface.com/downloads/info9226-StatBlock_XP.html
 * "StatBlock_ZoneText":http://www.wowinterface.com/downloads/info9227-StatBlock_ZoneText.html
+* "Volumizer":http://www.wowinterface.com/downloads/info12432-Volumizer.html
+* "Wintergrasp Timer":http://www.wowinterface.com/downloads/info11940-WintergraspTimer.html
 
 </div>
 <br style="clear:both;" />
