@@ -18,9 +18,9 @@ h3. Fields
 |_. OnLeave | An OnLeave script handler to be directly attached to the display frame.  Usually used to hide the toolip. |
 |_. tooltip | A frame to be displayed when the display frame is entered.  The display addon is responsible for anchoring, showing and hiding this frame as needed.  The tooltip frame's OnShow can be used to refresh the frame.  Note that this frame doesn't have to be a GameTooltip. |
 
-h3. A small note about tooltips
+h3. Handling tooltips
 
-The different tooltip specs might seem a bit overboard, but they have their reasons.  So, to clear up a bit of the confusion...
+The different tooltip specs might seem a bit overboard, but they each have their reasons.  So, to clear up a bit of the confusion...
 
 h4. tooltiptext 
 
