@@ -19,19 +19,19 @@ Naturally the first thing we need is a place to store and retrieve all the datao
 
 h3. ldb:NewDataObject(name[, dataobject]) &rarr; dataobject
 
-Creates a new dataobject with the name given, fires a callback to inform listeners of the new dataobject, and returns the object for future use.  If a table is passed for the second arg, it's values are stored in the new dataobject before the callback is fired.
+p(. Creates a new dataobject with the name given, fires a callback to inform listeners of the new dataobject, and returns the object for future use.  If a table is passed for the second arg, it's values are stored in the new dataobject before the callback is fired.
 
 h3. ldb:GetDataObjectByName(dataobjectname) &rarr; dataobject
 
-Retrieve a dataobject by name.
+p(. Retrieve a dataobject by name.
 
 h3. ldb:GetNameByDataObject(dataobject) &rarr; name
 
-Look up the name of a dataobject.
+p(. Look up the name of a dataobject.
 
 h3. ldb:DataObjectIterator()
 
-Iterate over all dataobjects.  Works like <code>pairs()</code>
+p(. Iterate over all dataobjects.  Works like <code>pairs()</code>
 
 <pre>for name,dataobj in ldb:DataObjectIterator() do ... end</pre>
 
@@ -60,18 +60,24 @@ h3. Callback events
 
 LDB provides 5 basic callbacks, one that is fired for for new dataobject registrations, and 4 that are fired any time a dataobject attribute is changed.
 
-|_. Event name |_. Args passed |_. Description |
-|_. LibDataBroker_DataObjectCreated | name, dataobj | Fires when a new dataobject is created.  Passes the DO's name and object. |
-|_. LibDataBroker_AttributeChanged | name, attr, value, dataobj | Fires for ALL attribute changes across ALL dataobjects.  Passes the DO name, name of the attribute changed, new value of the attribute, and the dataobject. |
-|_. LibDataBroker_AttributeChanged_&lt;name> | name, attr, value, dataobj | Fires for ALL attribute changes on the named dataobject.  Passes the same args as <code>LibDataBroker_AttributeChanged</code> |
+h4. LibDataBroker_DataObjectCreated(name, dataobj)
+p(. Fires when a new dataobject is created.  Passes the DO's name and object. 
+
+h4. LibDataBroker_AttributeChanged(name, attr, value, dataobj)
+
+p(. Fires for ALL attribute changes across ALL dataobjects.  Passes the DO name, name of the attribute changed, new value of the attribute, and the dataobject.
+
+h4. LibDataBroker_AttributeChanged_&lt;name>(name, attr, value, dataobj)
+
+p(. Fires for ALL attribute changes on the named dataobject.  Passes the same args as <code>LibDataBroker_AttributeChanged</code>
 
 h4. LibDataBroker_AttributeChanged_&lt;name>_&lt;attr>(name, attr, value, dataobj)
 
-Fires for changes to the named attribute on the named dataobject.  Passes the same args as <code>LibDataBroker_AttributeChanged</code>
+p(. Fires for changes to the named attribute on the named dataobject.  Passes the same args as <code>LibDataBroker_AttributeChanged</code>
 
 h4. LibDataBroker_AttributeChanged__&lt;attr>(name, attr, value, dataobj)
 
-Fires for changes to the named attribute across ALL dataobjects.  Passes the same args as <code>LibDataBroker_AttributeChanged</code>
+p(. Fires for changes to the named attribute across ALL dataobjects.  Passes the same args as <code>LibDataBroker_AttributeChanged</code>
 
 h3. Example
 
