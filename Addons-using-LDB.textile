@@ -32,6 +32,7 @@ h2. Datafeeds
 </div>
 <div style="width:33%; float:left;">
 
+* "HonorDB":http://www.wowinterface.com/downloads/info9681-HonorDB.html
 * "IncomingCaller":http://www.wowinterface.com/downloads/info9759-IncomingCaller.html
 * "lowAvoidance":http://www.wowinterface.com/downloads/info9610-lowAvoidance.html
 * "picoButtons":http://www.wowinterface.com/downloads/info9774-picoButtons.html
