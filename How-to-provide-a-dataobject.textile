@@ -1,4 +1,4 @@
-Before anyone can do anything, we need some data to display.  This page provides exmaples of the two specs detailed on [[data specifications]]
+Before anyone can do anything, we need some data to display.  This page provides exmaples of the two provided [[data specifications]].
 
 h2. A quicklauncher
 
