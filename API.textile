@@ -93,7 +93,8 @@ local ldb = LibStub:GetLibrary("LibDataBroker-1.1")
 local function mycallback(event, name, key, value, dataobj)
 	ChatFrame1:AddMessage("LDB: myDataAddon.".. key.. " was changed to ".. tostring(value))
 end
-ldb.RegisterCallback("MyAnonCallback", "LibDataBroker_AttributeChanged_myDataAddon", mycallback)
+ldb.RegisterCallback("MyAnonCallback", "LibDataBroker_AttributeChanged_myDataAddon",
+	mycallback)
 </pre>
 
 h4. LibDataBroker_AttributeChanged_&lt;name>_&lt;attr>(name, attr, value, dataobj)
@@ -105,14 +106,15 @@ local ldb = LibStub:GetLibrary("LibDataBroker-1.1")
 local function mycallback(event, name, key, value, dataobj)
 	ChatFrame1:AddMessage("LDB: myDataAddon.text was changed to ".. tostring(value))
 end
-ldb.RegisterCallback("MyAnonCallback", "LibDataBroker_AttributeChanged_myDataAddon_text", mycallback)
+ldb.RegisterCallback("MyAnonCallback", "LibDataBroker_AttributeChanged_myDataAddon_text", 
+	mycallback)
 </pre>
 
 h4. LibDataBroker_AttributeChanged__&lt;attr>(name, attr, value, dataobj)
 
 p(. Fires for changes to the named attribute across ALL dataobjects.  Passes the same args as <code>LibDataBroker_AttributeChanged</code>
 
-<pre>
+p(. <pre>
 local ldb = LibStub:GetLibrary("LibDataBroker-1.1")
 local function mycallback(event, name, key, value, dataobj)
 	ChatFrame1:AddMessage("LDB: ".. name.. ".text was changed to ".. tostring(value))
