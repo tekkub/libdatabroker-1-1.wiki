@@ -202,6 +202,7 @@ h3. S
 h3. T
 
 * "The Traveler's Reference":http://www.wowinterface.com/downloads/info10606-TheTravellersReference.html
+* "tomQuest2":http://www.wowace.com/projects/tomquest2/
 
 h3. U
 
