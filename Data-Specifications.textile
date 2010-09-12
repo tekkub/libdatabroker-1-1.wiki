@@ -1,5 +1,7 @@
 Provided below are two suggested data specs.  These specs are very open to modification and enhancement by display addons, but plugins providing data should not expect that anything except the required fields are supported in the display.
 
+p(. For examples on how to implement these specs, see [[How to provide a dataobject]].
+
 h2. Data Display
 
 Data display addons provide a LDB "feed" for an always-up addon to display.  These addons can be thought of like RSS feeds, where the display addon is similar to an RSS reader.  Display addons could include FuBar, Titan Panel, StatBlocks, LegoBlocks, or any other design out there.
