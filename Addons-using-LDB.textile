@@ -7,7 +7,7 @@
 * %{font-size:x-small}NOTE: Main links are either "Curse.com":Curse or "Wowinterface.com":WoWI depending, alternative download links are given where applicable WoWI = "wowinterface.com":WoWI , Ace = "wowace.com":Ace%
 * %{font-size:x-small}NOTE2: You can hover over any link to see which site it's hosted on.%
 
-h2. Data Display addons
+h2. Data Display addons <p id="ldbdisplay"></p>
 
 * "ButtonBin(Curse)":http://wow.curse.com/downloads/wow-addons/default.aspx %*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info10474-ButtonBin.html - "Ace(WoWAce)":http://www.wowace.com/forums/index.php?topic=14542.0*%</i>
 * "Carousel(WoWI)":http://www.wowinterface.com/downloads/info10295-Carousel.html
