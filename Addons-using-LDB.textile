@@ -1,3 +1,6 @@
+<b> This page may not be up to date.  We recommend you check "WoWInterface":http://www.wowinterface.com/downloads/index.php?cid=108 and "WoWAce":http://www.wowace.com/forums/index.php?board=68.0 first!
+</b>
+
 h2. Data Display addons
 
 * "Fortress":http://www.wowace.com/forums/index.php?topic=14158.0 (Unreleased)
