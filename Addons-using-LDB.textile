@@ -67,6 +67,7 @@ h3. B
 * "BasicBroker Faction(WoWI)":http://www.wowinterface.com/downloads/info11817-BasicBrokerFaction.html
 * "BasicBroker Skills(WoWI)":http://www.wowinterface.com/downloads/info11818-BasicBrokerSkills.html
 * "BattlegroundFu Broker(BattlegroundFu for Broker [Curse])":http://wow.curse.com/downloads/wow-addons/details/broker_battlegroundfu.aspx <i>%*{font-size:x-small}"Ace(BattlegroundFu for Broker [WoWAce])":http://www.wowace.com/projects/broker_battlegroundfu/*%</i>
+* "Boss Notes(Curse)":http://wow.curse.com/downloads/wow-addons/details/boss-notes.aspx <i>%*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/boss-notes/*%</i> _Beta_
 * "Broker_AlchemyTraining(Curse)":http://wow.curse.com/downloads/wow-addons/details/broker_alchemytraining.aspx
 * "Broker_AllStats(Curse)":http://wow.curse.com/downloads/wow-addons/details/allstats.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info11876-Broker_AllStats.html - "Ace(WoWAce)":http://www.wowace.com/projects/allstats/*%</i>
 * "Broker_AllXP(Curse)":http://wow.curse.com/downloads/wow-addons/details/allxp.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info11858-Broker_AllXP.html - "Ace(WoWAce)":http://www.wowace.com/projects/allxp/*%</i>
@@ -150,8 +151,7 @@ h3. B cont'd
 * "Broker_Transport(Curse)":http://wow.curse.com/downloads/wow-addons/details/transport.aspx
 * "Broker uClock(Curse)":http://wow.curse.com/downloads/wow-addons/details/broker-uclock.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info12552-BrokeruClock.html - "Ace(WoWAce)":http://www.wowace.com/projects/broker-uclock/*%</i>
 * "Broker_Wallet(Curse)":http://wow.curse.com/downloads/wow-addons/details/wallet.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info11686-Broker_Wallet.html*%</i>
-* "Broker_WhoRoll(Curse)":http://wow.curse.com/downloads/wow-addons/details/broker_whoroll.aspx
-<i>%*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/broker_whoroll/*%</i>
+* "Broker_WhoRoll(Curse)":http://wow.curse.com/downloads/wow-addons/details/broker_whoroll.aspx <i>%*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/broker_whoroll/*%</i>
 * "Broker_Wintergrasp(WoWI)":http://www.wowinterface.com/downloads/info12642-Broker_Wintergrasp.html
 * "Broker_XP(Curse)":http://wow.curse.com/downloads/wow-addons/details/brokerxp.aspx <i>%*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/brokerxp/*%</i>
 * "Broker_XPRate(Curse)":http://wow.curse.com/downloads/wow-addons/details/broker_xprate.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info10999-Broker_XPRate.html*%</i>
@@ -176,6 +176,7 @@ h3. E
 h3. F
 
 * "FailBoat(Curse)":http://wow.curse.com/downloads/wow-addons/details/failboat.aspx <i>%*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/failboat/*%</i>
+* "Fern(WoWI)":http://www.wowinterface.com/downloads/info12759-Fern.html
 * "FireExit(WoWI)":http://www.wowinterface.com/downloads/info10714-FireExit.html
 
 h3. G
@@ -294,6 +295,7 @@ h3. V
 
 h3. W
 
+* "Wintergrasper Advanced(Curse)":http://wow.curse.com/downloads/wow-addons/details/wgaldb.aspx <i>%*{font-size:x-small}"WoWI":http://www.wowinterface.com/downloads/info12738-WintergrasperAdvancedLibDataBroker.html*%</i>
 * "Wintergrasp Timer(WoWI)":http://www.wowinterface.com/downloads/info11940-WintergraspTimer.html
 
 h3. XYZ
