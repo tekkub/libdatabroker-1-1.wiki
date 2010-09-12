@@ -36,6 +36,7 @@ h2. Datafeeds
 * "IncomingCaller":http://www.wowinterface.com/downloads/info9759-IncomingCaller.html
 * "lowAvoidance":http://www.wowinterface.com/downloads/info9610-lowAvoidance.html
 * "picoButtons":http://www.wowinterface.com/downloads/info9774-picoButtons.html
+* "picoEXP":http://www.wowinterface.com/downloads/info10259-picoEXP.html
 * "picoFPS":http://www.wowinterface.com/downloads/info10240-picoFPS.html
 * "picoFriends":http://tekkub.net/addons/picoFriends
 * "picoGuild":http://tekkub.net/addons/picoGuild
