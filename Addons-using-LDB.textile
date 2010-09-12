@@ -18,6 +18,7 @@ h2. Data Display addons <p id="ldbdisplay"></p>
 * "StatBlockCore(Curse)":http://wow.curse.com/downloads/wow-addons/details/stat-block-core.aspx <i>*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info9221-StatBlockCore.html - "Ace(WoWAce)":http://www.wowace.com/projects/stat-block-core/*</i> - "Forum Thread(WoWAce)":http://www.wowace.com/forums/index.php?topic=14160.0 
 * tekBlocks (Unreleased)
 * "Wraith(WoWI)":http://www.wowinterface.com/downloads/info9353-2080722.html
+* "YssDrop(Curse)":http://wow.curse.com/downloads/wow-addons/details/yssdrop.aspx <i>*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/yssdrop/*</i>
 
 h3. Bar Type (Fubar-style)
 
