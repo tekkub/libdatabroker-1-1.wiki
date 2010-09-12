@@ -17,15 +17,15 @@ h2. Dataobject registry
 
 Naturally the first thing we need is a place to store and retrieve all the dataobjects used by addons.  LDB provides a few simple functions for this.
 
-h3. ldb:NewDataObject(name[, dataobject]) → dataobject
+h3. ldb:NewDataObject(name[, dataobject]) &rarr; dataobject
 
 Creates a new dataobject with the name given, fires a callback to inform listeners of the new dataobject, and returns the object for future use.  If a table is passed for the second arg, it's values are stored in the new dataobject before the callback is fired.
 
-h3. ldb:GetDataObjectByName(dataobjectname) → dataobject
+h3. ldb:GetDataObjectByName(dataobjectname) &rarr; dataobject
 
 Retrieve a dataobject by name.
 
-h3. ldb:GetNameByDataObject(dataobject) → name
+h3. ldb:GetNameByDataObject(dataobject) &rarr; name
 
 Look up the name of a dataobject.
 
