@@ -84,11 +84,12 @@ _Quicklaunchers should never expect a secure frame to be used, therefore actions
 
 h3. Fields
 
-|_. type _Required_ | Set to "launcher", indicates that this data object is a launcher and does not provide any data to be rendered in an always-up frame. |
-|_. icon _Required_ | Full path to a texture for display. |
-|_. OnClick _Required_ | An OnClick script handler to be directly attached to the display frame.  Receives the usual args an OnClick receives (self, button). |
-|_. tocname | The name of the addon providing the launcher, if it's name does not match the dataobject's name.  Used by displays to get TOC metadata about the addon. |
-|_. label | A label to use for the launcher, overriding the dataobject name. |
+|_. Field |_. Type |_. Description |
+|_. type _Required_ | string | Set to "launcher", indicates that this data object is a launcher and does not provide any data to be rendered in an always-up frame. |
+|_. icon _Required_ | string | Full path to a texture for display. |
+|_. OnClick _Required_ | function | An OnClick script handler to be directly attached to the display frame.  Receives the usual args an OnClick receives (self, button). |
+|_. tocname | string | The name of the addon providing the launcher, if it's name does not match the dataobject's name.  Used by displays to get TOC metadata about the addon. |
+|_. label | string | A label to use for the launcher, overriding the dataobject name. |
 
 h2. Creating your own custom spec
 
