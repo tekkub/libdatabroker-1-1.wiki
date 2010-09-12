@@ -11,7 +11,7 @@
 
 h2. Data Display addons <p id="ldbdisplay"></p>
 
-* "ButtonBin(Curse)":http://wow.curse.com/downloads/wow-addons/default.aspx %*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info10474-ButtonBin.html - "Ace(WoWAce)":http://www.wowace.com/forums/index.php?topic=14542.0*%</i>
+* "ButtonBin(Curse)":http://wow.curse.com/downloads/wow-addons/default.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info10474-ButtonBin.html - "Ace(WoWAce)":http://www.wowace.com/forums/index.php?topic=14542.0*%</i>
 * "Carousel(WoWI)":http://www.wowinterface.com/downloads/info10295-Carousel.html
 * "cargoShip(WoWI)":http://www.wowinterface.com/downloads/info10484-cargoShipDisplay.html
 * "Fortress(Curse)":http://wow.curse.com/downloads/wow-addons/details/fortress.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info10401-1.0.html "Ace(WoWAce)":http://www.wowace.com/projects/fortress/*%</i>
@@ -356,6 +356,7 @@ h2. Stand-Alone Addons w/ Broker support <p id="fn2"></p>
 * "EasyDND - AntiParasites(Curse)":http://wow.curse.com/downloads/wow-addons/details/easydnd.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info8717-EasyDNDAntiParasites.html*%</i>
 * "EpicMusicPlayer(Curse)":http://wow.curse.com/downloads/wow-addons/details/epic-music-player.aspx
 * "GatherMate(Curse)":http://wow.curse.com/downloads/wow-addons/details/gathermate.aspx <i>%*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/gathermate/*%</i>
+* "Guild Craft(Curse)":http://wow.curse.com/downloads/wow-addons/details/guildcraft.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info8904-GuildCraft.html*%</i>**
 * "MorgDKP2(Curse)":http://wow.curse.com/downloads/wow-addons/details/morg-dkp2.aspx <i>%*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/morg-dkp2/*%</i>
 * "Proculas(Curse)":http://wow.curse.com/downloads/wow-addons/details/proculas.aspx <i>%*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/proculas/*%</i>
 * "Skada Damage Meter(Curse)":http://wow.curse.com/downloads/wow-addons/details/skada.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info12499-SkadaDamageMeter.html - "Ace(WoWAce)":http://www.wowace.com/projects/skada/*%</i>
@@ -364,7 +365,6 @@ h2. Stand-Alone Addons w/ Broker support <p id="fn2"></p>
 * "TourGuide(WoWI)":http://www.wowinterface.com/downloads/info7674-TourGuide.html
 * "Tomtom(WoWI)":http://www.wowinterface.com/downloads/info7032-TomTom.html
 * "VanasKoS(Curse)":http://wow.curse.com/downloads/wow-addons/details/vanas-ko-s.aspx <i>%*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/vanas-ko-s/*%</i>
-* "ZOMGBuffs(Curse)":http://wow.curse.com/downloads/wow-addons/details/zomgbuffs.aspx <i>%*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/zomgbuffs/*%</i>
 
 </div>
 <br style="clear:both;" />
