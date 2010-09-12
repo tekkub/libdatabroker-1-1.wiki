@@ -28,14 +28,15 @@ h2. Datafeeds
 
 <div style="width:33%; float:left;">
 
-* Broker_Clock
+* "Broker_SysMon":http://www.wowace.com/projects/broker_pv-p/
+* "Broker_CPU":http://www.wowinterface.com/downloads/info12461-Broker_CPU.html
 * "Broker_Currency":http://www.wowace.com/projects/broker-currency/
-* Broker_Durability
-* Broker_Mail
 * "Broker_Professions":http://www.wowinterface.com/downloads/info9306-BrokerProfessions.html
-* Broker_PvP
-* Broker_SysMon
-* Broker_Tracking
+* "Broker_Clock":http://www.wowace.com/projects/broker_clock/
+* "Broker_Durability":http://www.wowace.com/projects/broker_durability/
+* "Broker_Mail":http://www.wowace.com/projects/broker_mail/
+* "Broker_PvP":http://www.wowace.com/projects/broker_pv-p/
+* "Broker_Tracking":http://www.wowace.com/projects/project-13574/
 
 </div>
 <div style="width:33%; float:left;">
