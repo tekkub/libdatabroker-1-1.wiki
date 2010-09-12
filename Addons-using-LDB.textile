@@ -13,9 +13,10 @@ h2. Data Display addons
 
 h3. Bar Type (Fubar-style)
 
+* "ChocolateBar":http://www.wowinterface.com/downloads/info12326-ChocolateBar.html
 * "DockingStation":http://www.wowinterface.com/downloads/info11831-DockingStationDisplay.html
 * "NinjaPanel":http://www.wowinterface.com/downloads/info11884-NinjaPanel.html
-* "ChocolateBar":http://www.wowinterface.com/downloads/info12326-ChocolateBar.html
+* "Titan Panel":http://www.wowinterface.com/downloads/info8092-TitanPanel.html
 
 
 h2. Quicklaunch addons
@@ -48,6 +49,7 @@ h3. A
 * "Ara_Broker_Guild_Friends":http://www.wowinterface.com/downloads/info11205-Ara_Broker_Guild_Friends.html
 * "Ara_Broker_Money":http://www.wowinterface.com/downloads/info11907-Ara_Broker_Money.html
 * "Ara_Broker_Tradeskills":http://www.wowinterface.com/downloads/info12108-Ara_Broker_Tradeskills.html
+* "Ara_Broker_XP":http://www.wowinterface.com/downloads/info11716-Ara_Broker_XP.html
 * "AutoLootToggle":http://www.wowinterface.com/downloads/info11486-AutoLootToggle.html
 
 h3. B
@@ -55,6 +57,7 @@ h3. B
 * "Bagsy":http://www.wowinterface.com/downloads/info10599-Bagsy.html
 * "BankItemsToggle":http://www.wowinterface.com/downloads/info11720-BankItemsToggle.html
 * "basicAttitude":http://www.wowinterface.com/downloads/info11106-basicAttitude.html _flight pitch monitor_
+* "Broker: GemCounter":http://www.wowinterface.com/downloads/info12463-BrokerGemCounter.html
 * "Broker_AllStats":http://www.wowinterface.com/downloads/info11876-Broker_AllStats.html
 * "Broker_AllXP":http://www.wowinterface.com/downloads/info11858-Broker_AllXP.html
 * "Broker_Bags":http://www.wowinterface.com/downloads/info12124-Broker_Bags.html
@@ -79,7 +82,7 @@ h3. B
 * "Broker_Professions":http://www.wowinterface.com/downloads/info9306-BrokerProfessions.html
 * "Broker_PvP":http://www.wowace.com/projects/broker_pv-p/
 * "Broker_QH":http://www.wowinterface.com/downloads/info11583-Broker_QH.html
-* "Broker_Raidsave":http://www.wowinterface.com/downloads/info11237-BrokerRaidSave.html"
+* "Broker_Raidsave":http://www.wowinterface.com/downloads/info11237-BrokerRaidSave.html
 * "Broker_Regen":http://www.wowinterface.com/downloads/info11185-Broker_Regen.html
 * "Broker_SocialState":http://www.wowinterface.com/downloads/info11440-Broker_SocialState.html
 * "Broker_SysMon":http://www.wowace.com/projects/broker_pv-p/
@@ -204,7 +207,7 @@ h3. U
 
 h3. V
 
-* "VolumeControle":http://www.wowinterface.com/downloads/info11562-VolumeControl.html
+* "VolumeControl":http://www.wowinterface.com/downloads/info11562-VolumeControl.html
 * "Volumizer":http://www.wowinterface.com/downloads/info12432-Volumizer.html
 
 h3. W
