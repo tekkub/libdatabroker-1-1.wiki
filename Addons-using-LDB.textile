@@ -74,7 +74,7 @@ h2. Datafeeds
 * "Broker_Professions":http://www.wowinterface.com/downloads/info9306-BrokerProfessions.html
 * "Broker_PvP":http://www.wowace.com/projects/broker_pv-p/
 * "Broker_QH":http://www.wowinterface.com/downloads/info11583-Broker_QH.html
-* "Broker_Raidsave":http://www.wowinterface.com/downloads/info11237-BrokerRaidSave.html"
+* "Broker_Raidsave":http://www.wowinterface.com/downloads/info11237-BrokerRaidSave.html
 * "Broker_Regen":http://www.wowinterface.com/downloads/info11185-Broker_Regen.html
 * "Broker_SocialState":http://www.wowinterface.com/downloads/info11440-Broker_SocialState.html
 * "Broker_SysMon":http://www.wowace.com/projects/broker_pv-p/
