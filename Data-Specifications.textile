@@ -86,13 +86,13 @@ h3. Fields for both Data Source and Launcher
 |_. Field |_. Type |_. Display Support |_. Source Support |
 |_/2. label | string  | StatBlockCore | Any addon setting .label |
 |\3. A label to use for the launcher. This is an alternation. Instead of the display setting this, it is in fact to be set either by the data source/launcher. This field can be written to by displays to allow the user editable labels. SavedVariable handling is as yet open. |
-|_/2. iconR | number | NinjaPanel | TomTom |
+|_/2. iconR | number | NinjaPanel, ChocolateBar  | TomTom |
 |\3. The red component value to be used when coloring the icon. |
-|_/2. iconG | number | NinjaPanel | TomTom |
+|_/2. iconG | number | NinjaPanel, ChocolateBar | TomTom |
 |\3. The green component value to be used when coloring the icon. |
-|_/2. iconB | number | NinjaPanel | TomTom |
+|_/2. iconB | number | NinjaPanel, ChocolateBar | TomTom |
 |\3. The blue component value to be used when coloring the icon. |
-|_/2. iconCoords | table | NinjaPanel | TomTom |
+|_/2. iconCoords | table | NinjaPanel, ChocolateBar | TomTom |
 |\3. A table containing the arguments to be supplied to SetTexCoord() on the icon texture.   Combined with icon, iconR, iconG and iconB this attribute provides a way for addons to use icons that require TexCoords (such as re-using the icons from the default user interface without the button background).  This is currently used by TomTom to display a spinning arrow that points towards your current waypoint. |
 |_/2. OnTooltipShow | function | StatBlockCore, ButtonBin | Numerous |
 |\3. A function to call when the display wants to show a tooltip. This is an extension. The display will manage positioning, clearing and showing the tooltip, all this handler needs to do is populate the tooltip using :AddLine or similar.  The display should pass the tooltip to this callback, in case it isn't using GameTooltip. Common use is to explain the mapping of click buttons to function (e.g. left click for hide window, right click for config window etc.). |
