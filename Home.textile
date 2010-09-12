@@ -24,7 +24,7 @@ So why should you abandon your favorite bar addon and use this newfangled crap? 
 
 If you're writing a display addon, why should it support LDB?  Well that should be blindingly obvious, you get access to all those plugins out there!  There's even a backwards-compatibility addon to pull FuBar plugins into LDB (yea, it's a hack I know, but hey, it works until those plugins get coverted!)  Oh, and we'll send you a free Slurpee(c)*
 
-p((. ^ *We cannot guarentee Slurpee(c) will arrive frozen. ^
+p((. <sup> *We cannot guarentee Slurpee(c) will arrive frozen. </sup>
 
 h2. Links
 
