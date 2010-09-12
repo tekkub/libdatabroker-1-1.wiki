@@ -23,6 +23,7 @@ h2. Datafeeds
 <div style="width:33%; float:left;">
 
 * Broker_Clock
+* "Broker_Currency":http://www.wowace.com/projects/broker-currency/
 * Broker_Durability
 * Broker_Mail
 * "Broker_Professions":http://www.wowinterface.com/downloads/info9306-BrokerProfessions.html
