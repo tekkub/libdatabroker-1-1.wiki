@@ -39,28 +39,30 @@ h2. Using a dataobject
 
 So, how do we pull it into an addon and know when to update things?  Easy!  LDB uses Ace3's "CallbackHandler":http://www.wowace.com/wiki/CallbackHandler-1.0 to trigger callbacks in nearly the exact same way as "AceEvent3":http://www.wowace.com/wiki/AceEvent-3.0 does.
 
-h3. Registering a callback
+h3. ldb.RegisterCallback(myTable or "myAddonID", "eventName"[, method[, arg]])
 
-To receive updates from the library, we must register a callback function.  There are three ways you can call <code>RegisterCallback</code>
+To receive updates from the library, we must register a callback function.  There are three ways you can do this.
 
 <pre>
 myTable.RegisterLDBCallback = ldb.RegisterCallback
 
 myTable:RegisterLDBCallback("eventName"[, method[, arg]])
 ldb.RegisterCallback(myTable, "eventName"[, method[, arg]])
-ldb.RegisterCallback("myAddonId", "eventName"[, method[, arg]])
+ldb.RegisterCallback("myAddonID", "eventName"[, method[, arg]])
 </pre>
 
 |_. Arg |_. Type |_. Description |
+|_. self | table | Your addon object.  Do not pass the library's self (for example, by calling <code>ldb:RegisterCallback(...)</code>). If <code>method</code> is a string, this value will be passed to the function when called. |
+|_. "myAddonID" | string | A unique identifier for your callback, if you don't wish to pass <code>self</code>. |
 |_. "eventName" | string | The name of the event you want to listen to. |
 |_. method | string or function | Which method to call. If string, self["method"] will be called. If left out (nil), self["eventName"] will be called. |
 |_. arg | optional | If present (even nil), this value will be passed to the receiving function. |
 
-h3. Callback events
+h2. Callback events
 
 LDB provides 5 basic callbacks, one that is fired for for new dataobject registrations, and 4 that are fired any time a dataobject attribute is changed.
 
-h4. LibDataBroker_DataObjectCreated(name, dataobj)
+h3. LibDataBroker_DataObjectCreated(name, dataobj)
 
 p(. Fires when a new dataobject is created.  Passes the DO's name and object. 
 
@@ -72,7 +74,7 @@ end
 ldb.RegisterCallback("MyAnonCallback", "LibDataBroker_DataObjectCreated", mycallback)
 </pre>
 
-h4. LibDataBroker_AttributeChanged(name, attr, value, dataobj)
+h3. LibDataBroker_AttributeChanged(name, attr, value, dataobj)
 
 p(. Fires for ALL attribute changes across ALL dataobjects.  Passes the DO name, name of the attribute changed, new value of the attribute, and the dataobject.
 
@@ -84,7 +86,7 @@ end
 ldb.RegisterCallback("MyAnonCallback", "LibDataBroker_AttributeChanged", mycallback)
 </pre>
 
-h4. LibDataBroker_AttributeChanged_&lt;name>(name, attr, value, dataobj)
+h3. LibDataBroker_AttributeChanged_&lt;name>(name, attr, value, dataobj)
 
 p(. Fires for ALL attribute changes on the named dataobject.  Passes the same args as <code>LibDataBroker_AttributeChanged</code>
 
@@ -97,7 +99,7 @@ ldb.RegisterCallback("MyAnonCallback", "LibDataBroker_AttributeChanged_myDataAdd
 	mycallback)
 </pre>
 
-h4. LibDataBroker_AttributeChanged_&lt;name>_&lt;attr>(name, attr, value, dataobj)
+h3. LibDataBroker_AttributeChanged_&lt;name>_&lt;attr>(name, attr, value, dataobj)
 
 p(. Fires for changes to the named attribute on the named dataobject.  Passes the same args as <code>LibDataBroker_AttributeChanged</code>
 
@@ -110,7 +112,7 @@ ldb.RegisterCallback("MyAnonCallback", "LibDataBroker_AttributeChanged_myDataAdd
 	mycallback)
 </pre>
 
-h4. LibDataBroker_AttributeChanged__&lt;attr>(name, attr, value, dataobj)
+h3. LibDataBroker_AttributeChanged__&lt;attr>(name, attr, value, dataobj)
 
 p(. Fires for changes to the named attribute across ALL dataobjects.  Passes the same args as <code>LibDataBroker_AttributeChanged</code>
 
