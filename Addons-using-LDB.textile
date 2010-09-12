@@ -22,6 +22,7 @@ h2. Misc
 
 * "FuBar2LDB":http://www.wowace.com/forums/index.php?topic=14184.0 (Unreleased) - Pushes FuBar plugins into LDB dataobjects
 * "EasyDND":http://www.wowinterface.com/downloads/info8717-EasyDND-AntiParasites.html
+* "Broker_ClearChat":http://www.wowinterface.com/downloads/info12440-Broker_ClearChat.html
 
 h2. Datafeeds
 
