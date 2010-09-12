@@ -14,6 +14,6 @@ h2. Misc
 
 h2. Datafeeds
 
-* "picoFPS":https://github.com/tekkub/picofps/tree
-* "picoFriends":https://github.com/tekkub/picofriends/tree
-* "picoGuild":https://github.com/tekkub/picoguild/tree
+* "picoFPS":http://tekkub.net/addons/picoFPS
+* "picoFriends":http://tekkub.net/addons/picoFriends
+* "picoGuild":http://tekkub.net/addons/picoGuild
