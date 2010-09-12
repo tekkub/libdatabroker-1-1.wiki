@@ -250,6 +250,7 @@ h3. N
 h3. O
 
 * "Opticon(Curse)":http://wow.curse.com/downloads/wow-addons/details/project-7747.aspx <i>*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info10609-Opticon.html*</i>
+* "Ontario(WowI)":http://www.wowinterface.com/downloads/info13350-Ontario.html
 
 h3. P
 
