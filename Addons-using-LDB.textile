@@ -1,27 +1,13 @@
-<div style="float:left; margin-right:2em;">
-
 h2. Data Display addons
 
 * Fortress (Unreleased)
 * StatBlockCore (Unreleased)
 * tekBlocks (Unreleased)
 
-</div>
-
-<div style="float:left; margin-right:2em;">
-
-h3. Quicklaunch addons
+h2. Quicklaunch addons
 
 * "Quickie":http://github.com/tekkub/quickie (Proof of concept)
 
-</div>
+h2. Misc
 
-<div style="float:left; margin-right:2em;">
-
-h3. Misc
-
-* FuBar2LDB (Unreleased)
-
-</div>
-
-<br style="clear:both" />
+* FuBar2LDB (Unreleased) - Pushes FuBar plugins into LDB dataobjects
