@@ -7,6 +7,12 @@ If you use Ace3 in your addon, you probably already have LibStub and CallbackHan
 
 For more help on how te use LDB, see [[How to provide a dataobject]].
 
+h2. Pulling the library into your addon
+
+Retrieving a local reference to the library is done with a simple call to LibStub.
+
+<pre>local ldb = LibStub:GetLibrary("LibDataBroker-1.1")</pre>
+
 h2. Using a dataobject
 
 So, we have a source of data now, how do we pull it into an addon and know when to update things?  Easy!
@@ -17,7 +23,6 @@ h3. Registering a callback
 To receive updates from the library, we must register a callback function.  There are three ways you can call <code>RegisterCallback</code>
 
 <pre>
-local ldb = LibStub:GetLibrary("LibDataBroker-1.1")
 myTable.RegisterLDBCallback = ldb.RegisterCallback
 
 myTable:RegisterLDBCallback("eventName"[, method[, arg]])
