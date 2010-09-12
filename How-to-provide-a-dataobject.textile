@@ -23,10 +23,7 @@ Now why don't we make a dataobject that implements the "data display" spec.  Thi
 <pre>
 local UPDATEPERIOD, elapsed = 0.5, 0
 local ldb = LibStub:GetLibrary("LibDataBroker-1.1")
-local dataobj = ldb:NewDataObject("myFPS", {
-	text = "75.0 FPS",
-	tooltiptext = "myFPS",
-})
+local dataobj = ldb:NewDataObject("myFPS", {type = "data source", text = "75.0 FPS"})
 local f = CreateFrame("frame")
 
 f:SetScript("OnUpdate", function(self, elap)
