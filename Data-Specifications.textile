@@ -9,6 +9,8 @@ Data display addons provide a LDB "feed" for an always-up addon to display.  The
 h3. Fields
 
 |_. text _Required_ | The text to be shown. |
+|_. value | Raw value from the text, for example text "75.0 FPS" would have value "75.0" |
+|_. suffix | The "unit" appended to the end of text.  For example text "75.0 FPS" would have the suffix "FPS" |
 |_. label | A title for your feed, often shown to the left of the text, user might choose to hide this. |
 |_. icon | Full path to a texture, often shown to the left of the label or text. |
 |_. OnClick | An OnClick script handler to be directly attached to the display frame.  Receives the usual args an OnClick receives (self, button). |
