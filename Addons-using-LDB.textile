@@ -10,7 +10,7 @@ h2. Data Display addons
 
 h2. Quicklaunch addons
 
-* "Make Rocket Go Now":http://github.com/tekkub/makerocketgonow
+* "Make Rocket Go Now":http://www.wowinterface.com/downloads/info9771-MakeRocketGoNow.html
 * "Quickie":http://github.com/tekkub/quickie (Proof of concept)
 
 h2. Misc
@@ -24,7 +24,7 @@ h2. Datafeeds
 * Broker_Clock
 * Broker_Durability
 * Broker_Mail
-* Broker_Professions
+* "Broker_Professions":http://www.wowinterface.com/downloads/info9306-BrokerProfessions.html
 * Broker_PvP
 * Broker_SysMon
 * Broker_Tracking
@@ -33,6 +33,8 @@ h2. Datafeeds
 <div style="width:33%; float:left;">
 
 * "IncomingCaller":http://www.wowinterface.com/downloads/info9759-IncomingCaller.html
+* "lowAvoidance":http://www.wowinterface.com/downloads/info9610-lowAvoidance.html
+* "picoButtons":http://www.wowinterface.com/downloads/info9774-picoButtons.html
 * "picoFPS":http://tekkub.net/addons/picoFPS
 * "picoFriends":http://tekkub.net/addons/picoFriends
 * "picoGuild":http://tekkub.net/addons/picoGuild
@@ -46,7 +48,15 @@ h2. Datafeeds
 * "StatBlock_Coords":http://www.wowinterface.com/downloads/info9223-StatBlock_Coords.html
 * "StatBlock_DPS":http://www.wowinterface.com/downloads/info9224-StatBlock_DPS.html
 * StatBlock_Folks
+* "StatBlock_FPS":http://www.wowinterface.com/downloads/info9662-StatBlock_FPS.html
+* "StatBlock_Latency":http://www.wowinterface.com/downloads/info9661-StatBlock_Latency.html
+* "StatBlock_MeleeStats":http://www.wowinterface.com/downloads/info9804-StatBlock_MeleeStats.html
+* "StatBlock_Memory":http://www.wowinterface.com/downloads/info9239-StatBlock_Memory.html
 * "StatBlock_Money":http://www.wowinterface.com/downloads/info9225-StatBlock_Money.html
+* "StatBlock_Quests":http://www.wowinterface.com/downloads/info9602-StatBlock_Quests.html
+* "StatBlock_RaidDPS":http://www.wowinterface.com/downloads/info9262-StatBlock_RaidDPS.html
+* "StatBlock_RangedStats":http://www.wowinterface.com/downloads/info9255-StatBlock_RangedStats.html
+* "StatBlock_TimeInFight":http://www.wowinterface.com/downloads/info9244-StatBlock_TimeInFight.html
 * "StatBlock_XP":http://www.wowinterface.com/downloads/info9226-StatBlock_XP.html
 * "StatBlock_ZoneText":http://www.wowinterface.com/downloads/info9227-StatBlock_ZoneText.html
 
