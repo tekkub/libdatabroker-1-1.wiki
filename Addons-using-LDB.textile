@@ -14,6 +14,20 @@ h2. Misc
 
 h2. Datafeeds
 
+* Broker_Clock
+* Broker_Durability
+* Broker_Mail
+* Broker_Professions
+* Broker_PvP
+* Broker_SysMon
+* Broker_Tracking
 * "picoFPS":http://tekkub.net/addons/picoFPS
 * "picoFriends":http://tekkub.net/addons/picoFriends
 * "picoGuild":http://tekkub.net/addons/picoGuild
+* StatBlock_Ammo
+* StatBlock_Coords
+* StatBlock_DPS
+* StatBlock_Folks
+* StatBlock_Money
+* StatBlock_XP
+* StatBlock_ZoneText
