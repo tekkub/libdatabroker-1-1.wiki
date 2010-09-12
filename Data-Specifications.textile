@@ -42,6 +42,13 @@ h4. OnTooltipShow(tooltip)
 This method is designed for displays that want control over how the tooltip is anchored and displayed.  This is probably the most frequent case.  In this design, the display handles everything except filling the tooltip with data.  Naturally, it must pass the tooltip to be filled to the callback, some display addons might use their own tooltip instead of the global GameTooltip.
 
 <pre>
+-- Don't let the mixed use of dot- (.) and colon-notation (:) confuse you here! --
+
+function dataobj:OnTooltipShow()
+	self:AddLine("This is a test!")
+	self:AddLine("Don't mind me...")
+end
+
 local function OnEnter(self)
 	GameTooltip:SetOwner(self, "ANCHOR_NONE")
 	GameTooltip:SetPoint("TOPLEFT", self, "BOTTOMLEFT")
