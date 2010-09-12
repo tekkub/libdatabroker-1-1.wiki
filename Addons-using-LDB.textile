@@ -1,6 +1,6 @@
 *This page is kept as up to date as manually possible.  We recommend you check "WoWInterface(WoWI)":WoWI and "WoWAce(WoWAce)":Ace for other LDB addons we may have missed! =D* %{font-size:small}Feel free to suggest any missing addons in "this thread":http://forums.wowace.com/showthread.php?t=15922.%
 
-%{color:green}There is now a category on "WowAce(WoWAce)":http://www.wowace.com/categories/plugins/data-broker/ and "Curse(Curse)":http://wow.curse.com/downloads/wow-addons/categories/plugins.aspx for LDB plugins. They're still new though, so most LDB addons aren't tagged for them yet. D=%
+%{color:green}There is now a category on "WowAce(WoWAce)"ACat and "Curse(Curse)":http://wow.curse.com/downloads/wow-addons/categories/plugins.aspx for LDB plugins. They're still new though, so most LDB addons aren't tagged for them yet. D=%
 
 # %{font-size:x-small}LDB Datafeed addons (addons that will only display with an LDB Data display) can be found <a href="#fn1">here</a>.% %{font-size:x-small;color:red}(It's a work in progress)%
 # %{font-size:x-small}Some examples of stand alone addons w/ LDB support can be found <a href="#fn2">here</a>.%
@@ -393,8 +393,8 @@ h2. Stand-Alone Addons w/ Broker support <p id="fn2"></p>
 </div>
 <br style="clear:both;" />
 
-[Ace]http://http://forums.wowace.com/forumdisplay.php?f=64
-[ACat]http://www.wowace.com/categories/plugins/data-broker/
+[Ace]http://forums.wowace.com/forumdisplay.php?f=64
+[ACat]http://www.wowace.com/projects/?category=data-broker
 [Curse]http://wow.curse.com/downloads/wow-addons/default.aspx
 [WoWI]http://wowinterface.com/downloads/cat108.html
 
