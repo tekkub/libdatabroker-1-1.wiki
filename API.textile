@@ -5,7 +5,7 @@ Embedding the library is a fairly simple task.  Simply include LibDataBroker-1.1
 Make sure that you include "LibStub":http://www.wowwiki.com/LibStub and "CallbackHandler-1.0":http://www.wowace.com/wiki/CallbackHandler-1.0 as well, and that they load before LDB.
 If you use Ace3 in your addon, you probably already have LibStub and CallbackHandler, just make sure they're loaded before LDB.
 
-For more help on how to use LDB, see [[How to provide a dataobject]].
+p(. For more help on how to use LDB, see [[How to provide a dataobject]].
 
 h2. Pulling the library into your addon
 
