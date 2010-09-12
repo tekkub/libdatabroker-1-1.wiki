@@ -113,6 +113,7 @@ h3. B
 * "Broker_Money(Curse)":http://wow.curse.com/downloads/wow-addons/details/broker_money.aspx <i>%*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/broker_money/*%</i>
 * "Broker_NameToggle(WoWI)":http://www.wowinterface.com/downloads/info12080-Broker_NameToggle.html
 * "Broker_oRA2Targets(Curse)":http://wow.curse.com/downloads/wow-addons/details/brot.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info11432-Broker_oRA2Targets.html*%</i>
+* "Broker_Paladin Buffer(WoW)":http://www.wowinterface.com/downloads/info12787-Broker_PaladinBuffer.html
 * "Broker_PoM(Curse)":http://wow.curse.com/downloads/wow-addons/details/brokerpom.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info11977-Broker_PoM.html - "Ace(WoWAce)":http://www.wowace.com/projects/brokerpom/*%</i>
 * "Broker_Portals(Curse)":http://wow.curse.com/downloads/wow-addons/details/broker-portals.aspx
 * "Broker_Professions(Curse)":http://wow.curse.com/downloads/wow-addons/details/broker_professions.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info9306-BrokerProfessions.html - "Ace(WoWAce)":http://www.wowace.com/projects/broker_professions/*%</i>
@@ -163,6 +164,7 @@ h3. C
 * "cargoHonor(WoWI)":http://www.wowinterface.com/downloads/info10482-cargoHonor.html
 * "cargoWorldDefense(WoWI)":http://www.wowinterface.com/downloads/info11410-cargoWorldDefense.html
 * "ccSpeed(WoWI)":http://www.wowinterface.com/downloads/info11724-ccSpeed.html
+* "Commander(WoWI)":http://www.wowinterface.com/downloads/info12771-Commander.html
 
 h3. D
 
@@ -183,6 +185,7 @@ h3. G
 
 * "GatherHUD Broker(WoWI)":http://www.wowinterface.com/downloads/info11845-GatherHud_broker.html
 * "GarbageFu for Broker(Curse)":http://wow.curse.com/downloads/wow-addons/details/broker_garbagefu.aspx <i>%*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/broker_garbagefu/*%</i>
+* "gBroker: Emote(Curse)":http://wow.curse.com/downloads/wow-addons/details/gbroker_emote.aspx
 * "Golden Ticket(Curse)":http://wow.curse.com/downloads/wow-addons/details/goldenticket.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info12380-GoldenTicket.html - "Ace(WoWAce)":http://www.wowace.com/projects/goldenticket/*%</i>
 
 h3. H
@@ -223,6 +226,7 @@ h3. N
 * "nanoPar(WoWI)":http://www.wowinterface.com/downloads/info10958-nanoPar.html
 * "nanoPlayed(Curse)":http://wow.curse.com/downloads/wow-addons/details/nanoplayed.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info11099-nanoPlayed.html - "Ace(WoWAce)":http://www.wowace.com/projects/nanoplayed/*%</i>
 * "Navigator(WoWI)":http://www.wowinterface.com/downloads/info10366-Navigator.html
+* "Nongren(WoWI()":http://wowinterface.com/downloads/info12807-Nongren.html
 
 h3.	O
 
@@ -254,6 +258,7 @@ h3. R
 
 * "Ranch(WoWI)":http://www.wowinterface.com/downloads/info11942-Ranch.html
 * "RepairBroker(Curse)":http://wow.curse.com/downloads/wow-addons/details/repairbroker.aspx <i>%*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/repairbroker/*%</i>
+* "Reagent Broker(WoWI)":http://www.wowinterface.com/downloads/info12755-ReagentBroker.html
 * "rwPetStats(WoWI)":http://www.wowinterface.com/downloads/info10728-rwPetStats.html
 * "rwPlayerStats(WoWI)":http://www.wowinterface.com/downloads/info10729-rwPlayerStats.html
 
