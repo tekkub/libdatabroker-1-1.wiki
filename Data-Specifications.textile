@@ -51,7 +51,7 @@ end
 
 h4. OnEnter/OnLeave
 
-This design is needed by plugins that wish to provide a clickable tooltip.  Because the clickable tip is more complex, the plugins needs to manage when it is hidden, it can't simply hide the tip when the base frame loses mouse focus.  These function should be attached directly to the display frame's OnEnter and OnLeave scripts.
+This design is needed by plugins that wish to provide a clickable tooltip.  Because the clickable tip is more complex, the plugin needs to manage when it is hidden, it can't simply hide the tip when the base frame loses mouse focus.  These functions should be attached directly to the display frame's OnEnter and OnLeave scripts.
 
 h4. tooltip
 
