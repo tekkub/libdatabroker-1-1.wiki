@@ -316,8 +316,13 @@ h2. Stand-Alone Addons w/ Broker support <p id="fn2"></p>
 %{color:red}(A work in progress)%
 
 * "AllPlayed(Curse)":http://wow.curse.com/downloads/wow-addons/details/all-played-laotseu.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info6158-AllPlayed.html - "Ace(WoWAce)":http://www.wowace.com/projects/all-played-laotseu/*%</i>
+* "BugSack(Curse)":http://wow.curse.com/downloads/wow-addons/details/bugsack.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info5995-BugSack.html - "Ace(WoWAce)":http://www.wowace.com/projects/bugsack/*%</i> _Curse/Ace Downloads require "!BugGrabber(Curse)":http://wow.curse.com/downloads/wow-addons/SearchResults.aspx?q=!BugGrabber to be downloaded seperately._
 * "BankStack(Curse)":http://wow.curse.com/downloads/wow-addons/details/bank-stack.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info7761-BankStack.html - "Ace(WoWAce)":http://www.wowace.com/projects/bank-stack/*%</i>
 * "GatherMate(Curse)":http://wow.curse.com/downloads/wow-addons/details/gathermate.aspx <i>%*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/gathermate/*%</i>
+* "Magic Looter(Curse)":http://wow.curse.com/downloads/wow-addons/details/magiclooter.aspx <i>%*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/magiclooter/*%</i>
+* "MorgDKP2(Curse)":http://wow.curse.com/downloads/wow-addons/details/morg-dkp2.aspx <i>%*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/morg-dkp2/*%</i>
+* "Proculas(Curse)":http://wow.curse.com/downloads/wow-addons/details/proculas.aspx <i>%*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/proculas/*%</i>
+* "Skada Damage Meter(Curse)":http://wow.curse.com/downloads/wow-addons/details/skada.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info12499-SkadaDamageMeter.html - "Ace(WoWAce)":http://www.wowace.com/projects/skada/*%</i>
 * "Squeenix(Curse)":http://wow.curse.com/downloads/wow-addons/details/squeenix.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info10139-Squeenixwrath.html - "Ace(WoWAce)":http://www.wowace.com/projects/squeenix/*%</i> _LDB feed for the clock_
 * "Tomtom(WoWI)":http://www.wowinterface.com/downloads/info7032-TomTom.html
 
@@ -327,3 +332,7 @@ h2. Stand-Alone Addons w/ Broker support <p id="fn2"></p>
 [Ace]http://http://forums.wowace.com/forumdisplay.php?f=64
 [Curse]http://wow.curse.com/downloads/wow-addons/default.aspx
 [WoWI]http://wowinterface.com/downloads/cat108.html
+
+<!-- * "(Curse)": <i>%*{font-size:x-small}"WoWI(WoWI)": - "Ace(WoWAce)": *%</i> -->
+<!-- * "(Curse)": <i>%*{font-size:x-small}"Ace(WoWAce)": *%</i> -->
+<!-- * "(WoWI)": -->
