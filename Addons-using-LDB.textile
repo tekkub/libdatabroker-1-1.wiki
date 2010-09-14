@@ -31,6 +31,11 @@ h2. Misc
 h2. Datafeeds
 
 <div style="width:33%; float:left;">
+* "Ara_Broker_Moneyhttp"://www.wowinterface.com/downloads/info11907-Ara_Broker_Money.html
+
+
+</div>
+<div style="width:33%; float:left;">
 
 * "Broker_SysMon":http://www.wowace.com/projects/broker_pv-p/
 * "Broker_CPU":http://www.wowinterface.com/downloads/info12461-Broker_CPU.html
@@ -45,6 +50,7 @@ h2. Datafeeds
 </div>
 <div style="width:33%; float:left;">
 
+*"Golden Ticket":http://www.wowinterface.com/downloads/info12380-GoldenTicket.html
 * "HonorDB":http://www.wowinterface.com/downloads/info9681-HonorDB.html
 * "IncomingCaller":http://www.wowinterface.com/downloads/info9759-IncomingCaller.html
 * "lowAvoidance":http://www.wowinterface.com/downloads/info9610-lowAvoidance.html
