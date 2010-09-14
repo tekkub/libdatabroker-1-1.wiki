@@ -27,7 +27,7 @@ The different tooltip specs might seem a bit overboard, but they each have their
 
 h4. OnTooltipShow(tooltip)
 
-This method is designed for displays that want control over how the tooltip is anchored and displayed.  This is probably the most frequent case.  In this design, the display handles everything except filling the tooltip with data.  Naturally, it must pass the tooltip to be filled to the callback, some display addons might use their own tooltip instead of the global GameTooltip.
+This method is designed for displays that want control over how the tooltip is anchored and displayed.  This is probably the most frequent case.  In this design, the display handles everything except filling the tooltip with data.  Naturally, it must pass the tooltip to be filled to the callback, some display addons might use their own tooltip instead of the global GameTooltip.  This method should never be passed a frame that doesn't support the methods GameTooltip supports, nor should the function called use methods that don't exist for GameTooltips.
 
 <pre>
 -- Don't let the mixed use of dot- (.) and colon-notation (:) confuse you here! --
