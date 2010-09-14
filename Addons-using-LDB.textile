@@ -94,7 +94,7 @@ h3. B
 * "Broker_DKPv2(Curse)":http://wow.curse.com/downloads/wow-addons/details/broker_dkpv2.aspx _{color:red}Not ready for use?_
 * "Broker_Durability(Curse)":http://wow.curse.com/downloads/wow-addons/details/broker_durability.aspx <i>*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/broker_durability/*</i>
 * "Broker_Equipment(WoWI)":http://www.wowinterface.com/downloads/info12641-Broker_Equipment.html
-* -"Broker EquipSwitch(WoWI)":http://www.wowinterface.com/downloads/info12649-Broker_EquipSwitch.html- *{color:red}PTR ONLY at this point in time*
+* "Broker EquipSwitch(WoWI)":http://www.wowinterface.com/downloads/info12649-Broker_EquipSwitch.html
 * "Broker_Extractor(Curse)":http://wow.curse.com/downloads/wow-addons/details/extractor.aspx <i>*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info11823-Broker_Extractor.html - "Ace(WoWAce)":http://www.wowace.com/projects/extractor/*</i>
 * "Broker_Factions(WoWI)":http://www.wowinterface.com/downloads/info11020-BrokerFactions.html
 * "Broker_Fishing(Curse)":http://wow.curse.com/downloads/wow-addons/details/broker_fishing.aspx
