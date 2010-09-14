@@ -324,6 +324,7 @@ h2. Stand-Alone Addons w/ Broker support <p id="fn2"></p>
 * "Proculas(Curse)":http://wow.curse.com/downloads/wow-addons/details/proculas.aspx <i>%*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/proculas/*%</i>
 * "Skada Damage Meter(Curse)":http://wow.curse.com/downloads/wow-addons/details/skada.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info12499-SkadaDamageMeter.html - "Ace(WoWAce)":http://www.wowace.com/projects/skada/*%</i>
 * "Squeenix(Curse)":http://wow.curse.com/downloads/wow-addons/details/squeenix.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info10139-Squeenixwrath.html - "Ace(WoWAce)":http://www.wowace.com/projects/squeenix/*%</i> _LDB feed for the clock_
+* "TourGuide(WoWI)":http://www.wowinterface.com/downloads/info7674-TourGuide.html
 * "Tomtom(WoWI)":http://www.wowinterface.com/downloads/info7032-TomTom.html
 * "VanasKoS(Curse)":http://wow.curse.com/downloads/wow-addons/details/vanas-ko-s.aspx <i>%*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/vanas-ko-s/*%</i>
 
