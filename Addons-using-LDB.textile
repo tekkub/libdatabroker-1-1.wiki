@@ -14,7 +14,7 @@ h2. Misc
 
 h2. Datafeeds
 
-<div style="width:50%; float:left;">
+<div style="width:33%; float:left;">
 
 * Broker_Clock
 * Broker_Durability
@@ -23,12 +23,16 @@ h2. Datafeeds
 * Broker_PvP
 * Broker_SysMon
 * Broker_Tracking
+
+</div>
+<div style="width:33%; float:left;">
+
 * "picoFPS":http://tekkub.net/addons/picoFPS
 * "picoFriends":http://tekkub.net/addons/picoFriends
 * "picoGuild":http://tekkub.net/addons/picoGuild
 
 </div>
-<div style="width:50%; float:left;">
+<div style="width:33%; float:left;">
 
 * StatBlock_Ammo
 * StatBlock_Coords
