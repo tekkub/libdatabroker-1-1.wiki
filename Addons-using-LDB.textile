@@ -1,7 +1,7 @@
 h2. Data Display addons
 
 * Fortress (Unreleased)
-* StatBlockCore (Unreleased)
+* "StatBlockCore":http://www.wowace.com/forums/index.php?topic=14160.0 (Unreleased)
 * tekBlocks (Unreleased)
 
 h2. Quicklaunch addons
