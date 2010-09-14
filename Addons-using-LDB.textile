@@ -74,19 +74,19 @@ h2. Datafeeds
 * "Broker_Professions":http://www.wowinterface.com/downloads/info9306-BrokerProfessions.html
 * "Broker_PvP":http://www.wowace.com/projects/broker_pv-p/
 * "Broker_QH":http://www.wowinterface.com/downloads/info11583-Broker_QH.html
-* "Broker_Raidsave":http://www.wowinterface.com/downloads/info11237-BrokerRaidSave.html
+* "Broker_Raidsave":http://www.wowinterface.com/downloads/info11237-BrokerRaidSave.html"
 * "Broker_Regen":http://www.wowinterface.com/downloads/info11185-Broker_Regen.html
 * "Broker_SocialState":http://www.wowinterface.com/downloads/info11440-Broker_SocialState.html
+
+</div>
+<div style="width:33%; float:left;">
+
 * "Broker_SysMon":http://www.wowace.com/projects/broker_pv-p/
 * "Broker_TinyPad":http://www.wowinterface.com/downloads/info11300-Broker_TinyPad.html
 * "Broker_Tracking":http://www.wowace.com/projects/project-13574/
 * "Broker_TradeCooldowns":http://www.wowinterface.com/downloads/info11581-Broker_TradeCooldowns.html
 * "Broker_Wallet":http://www.wowinterface.com/downloads/info11686-Broker_Wallet.html
 * "Broker_XPRate":http://www.wowinterface.com/downloads/info10999-Broker_XPRate.html
-
-</div>
-<div style="width:33%; float:left;">
-
 * "cargoHonor":http://www.wowinterface.com/downloads/info10482-cargoHonor.html
 * "cargoWorldDefense":http://www.wowinterface.com/downloads/info11410-cargoWorldDefense.html
 * "ccSpeed":http://www.wowinterface.com/downloads/info11724-ccSpeed.html
@@ -117,14 +117,14 @@ h2. Datafeeds
 * "picoGuild":http://tekkub.net/addons/picoGuild
 * "Progress":http://www.wowinterface.com/downloads/info11032-Progress.html
 * "PvP Flag Broker":http://www.wowinterface.com/downloads/info10773-PvPFlagBroker.html
-* "QuestGlance":http://www.wowinterface.com/downloads/info9514-QuestGlance.html
-* "Ranch":http://www.wowinterface.com/downloads/info11942-Ranch.html
-* "rwPetStats":http://www.wowinterface.com/downloads/info10728-rwPetStats.html
-* "rwPlayerStats":http://www.wowinterface.com/downloads/info10729-rwPlayerStats.html
 
 </div>
 <div style="width:33%; float:left;">
 
+* "QuestGlance":http://www.wowinterface.com/downloads/info9514-QuestGlance.html
+* "Ranch":http://www.wowinterface.com/downloads/info11942-Ranch.html
+* "rwPetStats":http://www.wowinterface.com/downloads/info10728-rwPetStats.html
+* "rwPlayerStats":http://www.wowinterface.com/downloads/info10729-rwPlayerStats.html
 * "Mad Hatter":http://www.wowinterface.com/downloads/info10608-MadHatter.html
 * "Squeenix":http://www.wowinterface.com/downloads/info10139-Squeenixwrath.html _wrath version only_
 * "StatBlock_Ammo":http://www.wowinterface.com/downloads/info9222-StatBlock_Ammo.html
