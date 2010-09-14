@@ -20,7 +20,7 @@ h2. Quicklauncher
 
 A quicklauncher is a LDB object that does not provide any data, but instead provides an OnClick handler to allow fast access to config panels, toggle settings, or perform other actions.
 
-*Quicklaunchers should never expect a secure frame to be used, therefore actions like spellcasting are not possible.*
+_Quicklaunchers should never expect a secure frame to be used, therefore actions like spellcasting are not possible._
 
 h3. Fields
 
