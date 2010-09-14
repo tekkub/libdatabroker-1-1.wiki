@@ -1,14 +1,13 @@
-*{color:red}This page is kept as up to date as manually possible.  We recommend you check "WoWInterface(WoWI)":WoWI and "WoWAce(WoWAce)":Ace for other LDB addons we may have missed! =D* Feel free to suggest any missing addons in "this thread":http://forums.wowace.com/showthread.php?t=15922.
+*{color:red}This page is kept as up to date as manually possible.  We recommend you check "WoWInterface(WoWI)":WoWI and "WoWAce(WoWAce)":Ace for other LDB addons we may have missed! =D* %{font-size:small}Feel free to suggest any missing addons in "this thread":http://forums.wowace.com/showthread.php?t=15922.%
 
 # %{font-size:x-small}LDB Datafeed addons (addons that will only display with an LDB Data display) can be found <a href="#fn1">here</a>.% %{font-size:x-small;color:red}(It's a work in progress)%
-# %{font-size:x-small}Stand alone addons w/ LDB support can be found <a href="#fn2">here</a>.%
+# %{font-size:x-small}Some examples of stand alone addons w/ LDB support can be found <a href="#fn2">here</a>.%
 
 
 * %{font-size:x-small}NOTE: Main links are either "Curse.com":Curse or "Wowinterface.com":WoWI depending, alternative download links are given where applicable WoWI = "wowinterface.com":WoWI , Ace = "wowace.com":Ace%
 * %{font-size:x-small}NOTE2: You can hover over any link to see which site it's hosted on.%
 
- <p id="ldbdisplay"></p> 
-h2. Data Display addons
+h2. Data Display addons <p id="ldbdisplay"></p>
 
 * "ButtonBin(Curse)":http://wow.curse.com/downloads/wow-addons/default.aspx %*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info10474-ButtonBin.html - "Ace(WoWAce)":http://www.wowace.com/forums/index.php?topic=14542.0*%</i>
 * "Carousel(WoWI)":http://www.wowinterface.com/downloads/info10295-Carousel.html
@@ -247,6 +246,7 @@ h3. P
 
 h3. Q
 
+* "QuestAgent(Curse)":http://wow.curse.com/downloads/wow-addons/details/questagent.aspx <i>%*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/questagent/*%</i>
 * "QuestGlance(WoWI)":http://www.wowinterface.com/downloads/info9514-QuestGlance.html
 
 h3. R
@@ -320,12 +320,12 @@ h2. Stand-Alone Addons w/ Broker support <p id="fn2"></p>
 * "BugSack(Curse)":http://wow.curse.com/downloads/wow-addons/details/bugsack.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info5995-BugSack.html - "Ace(WoWAce)":http://www.wowace.com/projects/bugsack/*%</i> _Curse/Ace Downloads require "!BugGrabber(Curse)":http://wow.curse.com/downloads/wow-addons/SearchResults.aspx?q=!BugGrabber to be downloaded seperately._
 * "BankStack(Curse)":http://wow.curse.com/downloads/wow-addons/details/bank-stack.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info7761-BankStack.html - "Ace(WoWAce)":http://www.wowace.com/projects/bank-stack/*%</i>
 * "GatherMate(Curse)":http://wow.curse.com/downloads/wow-addons/details/gathermate.aspx <i>%*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/gathermate/*%</i>
-* "Magic Looter(Curse)":http://wow.curse.com/downloads/wow-addons/details/magiclooter.aspx <i>%*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/magiclooter/*%</i>
 * "MorgDKP2(Curse)":http://wow.curse.com/downloads/wow-addons/details/morg-dkp2.aspx <i>%*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/morg-dkp2/*%</i>
 * "Proculas(Curse)":http://wow.curse.com/downloads/wow-addons/details/proculas.aspx <i>%*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/proculas/*%</i>
 * "Skada Damage Meter(Curse)":http://wow.curse.com/downloads/wow-addons/details/skada.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info12499-SkadaDamageMeter.html - "Ace(WoWAce)":http://www.wowace.com/projects/skada/*%</i>
 * "Squeenix(Curse)":http://wow.curse.com/downloads/wow-addons/details/squeenix.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info10139-Squeenixwrath.html - "Ace(WoWAce)":http://www.wowace.com/projects/squeenix/*%</i> _LDB feed for the clock_
 * "Tomtom(WoWI)":http://www.wowinterface.com/downloads/info7032-TomTom.html
+* "VanasKoS(Curse)":http://wow.curse.com/downloads/wow-addons/details/vanas-ko-s.aspx <i>%*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/vanas-ko-s/*%</i>
 
 </div>
 <br style="clear:both;" />
@@ -334,6 +334,15 @@ h2. Stand-Alone Addons w/ Broker support <p id="fn2"></p>
 [Curse]http://wow.curse.com/downloads/wow-addons/default.aspx
 [WoWI]http://wowinterface.com/downloads/cat108.html
 
-<!-- * "(Curse)": <i>%*{font-size:x-small}"WoWI(WoWI)": - "Ace(WoWAce)": *%</i> -->
-<!-- * "(Curse)": <i>%*{font-size:x-small}"Ace(WoWAce)": *%</i> -->
-<!-- * "(WoWI)": -->
+<notextile>
+<!--
+* "(Curse)": <i>%*{font-size:x-small}"WoWI(WoWI)": - "Ace(WoWAce)": *%</i>
+* "(Curse)": <i>%*{font-size:x-small}"Ace(WoWAce)": *%</i>
+* "(WoWI)":
+
+Addons to watch(for stability):
+(Stand Alone)
+* "Magic Looter(Curse)":http://wow.curse.com/downloads/wow-addons/details/magiclooter.aspx <i>%*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/magiclooter/*%</i>
+
+ -->
+</notextile>
