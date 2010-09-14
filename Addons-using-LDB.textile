@@ -1,102 +1,76 @@
-*This page is kept as up to date as manually possible.  We recommend you check "WoWInterface(WoWI)":WoWI and "WoWAce(WoWAce)":Ace for other LDB addons we may have missed! =D* %{font-size:small}Feel free to suggest any missing addons in "this thread":http://forums.wowace.com/showthread.php?t=15922.%
-
-%{color:green}There is now a category on "WowAce(WoWAce)":ACat and "Curse(Curse)":http://wow.curse.com/downloads/wow-addons/categories/plugins.aspx for LDB plugins. They're still new though, so most LDB addons aren't tagged for them yet. D=%
-
-# %{font-size:x-small}LDB Datafeed addons (addons that will only display with an LDB Data display) can be found <a href="#fn1">here</a>.% %{font-size:x-small;color:red}(It's a work in progress)%
-# %{font-size:x-small}Some examples of stand alone addons w/ LDB support can be found <a href="#fn2">here</a>.%
-
-
-* %{font-size:x-small}NOTE: Main links are either "Curse.com":Curse or "Wowinterface.com":WoWI depending, alternative download links are given where applicable WoWI = "wowinterface.com":WoWI , Ace = "wowace.com":Ace%
-* %{font-size:x-small}NOTE2: You can hover over any link to see which site it's hosted on.%
-
-h2. Data Display addons <p id="ldbdisplay"></p>
-
-* "ButtonBin(Curse)":http://wow.curse.com/downloads/wow-addons/default.aspx <i>*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info10474-ButtonBin.html - "Ace(WoWAce)":http://www.wowace.com/forums/index.php?topic=14542.0*</i>
-* "Carousel(WoWI)":http://www.wowinterface.com/downloads/info10295-Carousel.html
-* "cargoShip(WoWI)":http://www.wowinterface.com/downloads/info10484-cargoShipDisplay.html
-* "Fortress(Curse)":http://wow.curse.com/downloads/wow-addons/details/fortress.aspx <i>*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info10401-1.0.html "Ace(WoWAce)":http://www.wowace.com/projects/fortress/*</i>
-* "StatBlockCore(Curse)":http://wow.curse.com/downloads/wow-addons/details/stat-block-core.aspx <i>*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info9221-StatBlockCore.html - "Ace(WoWAce)":http://www.wowace.com/projects/stat-block-core/*</i> - "Forum Thread(WoWAce)":http://www.wowace.com/forums/index.php?topic=14160.0 
-* tekBlocks (Unreleased)
-* "Wraith(WoWI)":http://www.wowinterface.com/downloads/info9353-2080722.html
-
-
-h3. Bar Type (Fubar-style)
-
-* "ChocolateBar(Curse)":http://wow.curse.com/downloads/wow-addons/details/chocolatebar.aspx <i>*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info12326-ChocolateBar.html - "Ace(WoWAce)":http://www.wowace.com/projects/chocolatebar/*</i>
-* "DockingStation(WoWI)":http://www.wowinterface.com/downloads/info11831-DockingStationDisplay.html
-* "NinjaPanel(WoWI)":http://www.wowinterface.com/downloads/info11884-NinjaPanel.html
-* "Titan Panel(Curse)":http://wow.curse.com/downloads/wow-addons/details/titan-panel.aspx <i>*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info8092-TitanPanel.html*</i> - "Official Site":http://www.titanpanel.org/
-
-
-h2. Quicklaunch addons
-
-* "Make Rocket Go Now(WoWI)":http://www.wowinterface.com/downloads/info9771-MakeRocketGoNow.html
-* "Quickie":http://github.com/tekkub/quickie (Proof of concept)
-* "LauncherMenu(Curse)":http://wow.curse.com/downloads/wow-addons/details/launchermenu.aspx
-* "YssDrop(Curse)":http://wow.curse.com/downloads/wow-addons/details/yssdrop.aspx <i>*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/yssdrop/*</i>
-
-
-h2. Misc
-
-* "FuBar2Broker(Curse)":http://wow.curse.com/downloads/wow-addons/details/fubar2broker.aspx <i>*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/fubar2broker/*</i> _Pushes (converts) FuBar plugins into LDB dataobjects_
-
-* "Broker Wraps(Curse)":http://wow.curse.com/downloads/wow-addons/details/broker_wraps.aspx <i>*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info11979-Broker_Wraps.html - "Ace(WoWAce)":http://www.wowace.com/projects/broker_wraps/*</i> _Wraps feeds from block-type Displays into one block that you can cycle through_
-
-* "Ara Broker XP(WoWI)":http://www.wowinterface.com/downloads/info11716-Ara_Broker_XP.html _Displays an ASCII bar representing XP_
-* "DummyBar(Curse)":http://wow.curse.com/downloads/wow-addons/details/dummybar.aspx <i>*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info11450-DummyBar.html*</i> _A face for Jostle_
-
-* "Broker_ClearChat(WoWI)":http://www.wowinterface.com/downloads/info12440-Broker_ClearChat.html
-* "Broker_SoulShards(WoWI)":http://www.wowinterface.com/downloads/info11889-Broker_SoulShards.html
-* "EasyDND(Curse)":http://wow.curse.com/downloads/wow-addons/details/easydnd.aspx <i>*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info8717-EasyDND-AntiParasites.html*</i>
-
-
-h2. Datafeeds <p id="fn1"></p>
-
-<div style="width:33%; float:left;">
-
-h3. A
-
-* "Accountant(Curse)":http://wow.curse.com/downloads/wow-addons/details/accountant.aspx <i>*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info9729-Accountant.html*</i>
-* "AntiSocial(WoWI)":http://www.wowinterface.com/downloads/info11370-AntiSocial.html
-* "Attrition(Curse)":http://wow.curse.com/downloads/wow-addons/details/project-7857.aspx <i>*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info10598-Attrition.html*</i>
-* "Ara_Broker_Guild_Friends(WoWI)":http://www.wowinterface.com/downloads/info11205-Ara_Broker_Guild_Friends.html
-* "Ara_Broker_Money(WoWI)":http://www.wowinterface.com/downloads/info11907-Ara_Broker_Money.html
-* "Ara_Broker_Tradeskills(WoWI)":http://www.wowinterface.com/downloads/info12108-Ara_Broker_Tradeskills.html
-* "Ara_Broker_XP(WoWI)":http://www.wowinterface.com/downloads/info11716-Ara_Broker_XP.html
-* "AutoLootToggle(WoWI)":http://www.wowinterface.com/downloads/info11486-AutoLootToggle.html
-
-h3. B
-
-* "Bagsy(Curse)":http://wow.curse.com/downloads/wow-addons/details/project-7856.aspx <i>*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info10599-Bagsy.html*</i>
-* "BankItemsToggle(WoWI)":http://www.wowinterface.com/downloads/info11720-BankItemsToggle.html
-* "basicAttitude(WoWI)":http://www.wowinterface.com/downloads/info11106-basicAttitude.html _flight pitch monitor_
-* "BasicBrokers(Curse)":http://wow.curse.com/downloads/wow-addons/details/basic-brokers.aspx <i>*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info11782-BasicBrokers.html*</i>
-* "BasicBroker Faction(WoWI)":http://www.wowinterface.com/downloads/info11817-BasicBrokerFaction.html
-* "BasicBroker Skills(WoWI)":http://www.wowinterface.com/downloads/info11818-BasicBrokerSkills.html
-* "BattlegroundFu Broker(BattlegroundFu for Broker [Curse])":http://wow.curse.com/downloads/wow-addons/details/broker_battlegroundfu.aspx <i>*{font-size:x-small}"Ace(BattlegroundFu for Broker [WoWAce])":http://www.wowace.com/projects/broker_battlegroundfu/*</i>
-* "Boss Notes(Curse)":http://wow.curse.com/downloads/wow-addons/details/boss-notes.aspx <i>*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/boss-notes/*</i> _Beta_
-* "Broker_AlchemyTraining(Curse)":http://wow.curse.com/downloads/wow-addons/details/broker_alchemytraining.aspx
-* "Broker_AllStats(Curse)":http://wow.curse.com/downloads/wow-addons/details/allstats.aspx <i>*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info11876-Broker_AllStats.html - "Ace(WoWAce)":http://www.wowace.com/projects/allstats/*</i>
-* "Broker_AllXP(Curse)":http://wow.curse.com/downloads/wow-addons/details/allxp.aspx <i>*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info11858-Broker_AllXP.html - "Ace(WoWAce)":http://www.wowace.com/projects/allxp/*</i>
-* "Broker_AnkhTimer(Curse)":http://wow.curse.com/downloads/wow-addons/details/broker_ankhtimer.aspx <i>*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/broker_ankhtimer/*</i>
-* "Broker_AuctionsToGo(Curse)":http://wow.curse.com/downloads/wow-addons/details/auctionstogo.aspx <i>*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/auctionstogo/*</i>
-* "Broker_AutoLoot(Curse)":http://wow.curse.com/downloads/wow-addons/details/broker_autoloot.aspx <i>*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/broker_autoloot/*</i>
-* "Broker Avoidance(Curse)":http://wow.curse.com/downloads/wow-addons/details/brokeravoidance.aspx
-* "Broker_Bags(Curse)":http://wow.curse.com/downloads/wow-addons/details/broker_bags.aspx <i>*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info12124-Broker_Bags.html*</i>
-* "Broker_CalendarEvents(Curse)":http://wow.curse.com/search/SearchResults.aspx?q=broker_calendarevents <i>*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/broker_calendarevents/*</i>
-* "Broker_CasterStats(Curse)":http://wow.curse.com/downloads/wow-addons/details/broker_cast.aspx <i>*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info11978-Broker_CasterStats.html  - "Ace(WoWAce)":http://www.wowace.com/projects/broker_cast/*</i>
-* "Broker_ChannelWatch(Curse)":http://wow.curse.com/downloads/wow-addons/details/broker-channelwatch.aspx <i>*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/broker-channelwatch/*</i>
-* "Broker_Clock(Curse)":http://wow.curse.com/downloads/wow-addons/SearchResults.aspx?q=Broker_Clock <i>*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/broker_clock/*</i>
-* "Broker_CMA(Curse)":http://wow.curse.com/downloads/wow-addons/details/broker-cma.aspx <i>*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/broker-cma/*</i>
-* "Broker_CombatLogToggle(Curse)":http://wow.curse.com/downloads/wow-addons/details/broker_combatlogtoggle.aspx <i>*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info12655-Broker_CombatLogToggle.html*</i>
-* "Broker_CPU/Mem/Perf(Broker_CPU/Memory/Performance [Curse])":http://wow.curse.com/downloads/wow-addons/details/brokercpu.aspx <i>*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info12461-Broker_CPUMemory.html*</i>
-* "Broker_CrystalMote(Curse)":http://wow.curse.com/downloads/wow-addons/details/broker-crystalmote.aspx <i>*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info12672-BrokerCrystalMote.html*</i>
-* "Broker_CT":http://wowinterface.com/downloads/info12528-BrokerCT.html
-* "Broker_Currency(Curse)":http://wow.curse.com/downloads/wow-addons/details/broker-currency.aspx <i>*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/broker-currency/*</i>
-* "Broker: DBM-Rangecheck":http://wowinterface.com/downloads/info12474-BrokerDBM-Rangecheck.html
-* "Broker_DKPv2(Curse)":http://wow.curse.com/downloads/wow-addons/details/broker_dkpv2.aspx _{color:red}Not ready for use?_
-* "Broker_Durability(Curse)":http://wow.curse.com/downloads/wow-addons/details/broker_durability.aspx <i>*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/broker_durability/*</i>
-* "Broker_Equipment(WoWI)":http://www.wowinterface.com/downloads/info12641-Broker_Equipment.html
-* "Broker EquipSwitch(WoWI)":http://www.wowinterface.com/downloads/info12649-Broker_EquipSwitch.html
-* "Broker_Extractor(Curse)":http://wow.curse.com/downloads/wow-addons/details/extractor.aspx <i>*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info11823-Broker_Extractor.html - "Ace(WoWAce)":http://www.wowace.com/projects/extractor/*</i>
-Looks like this is no longer editable with the tool provided here.  Someone revert pls. 
+        <p><strong>This page is kept as up to date as manually possible.  We recommend you check <a href="http://wowinterface.com/downloads/cat108.html" title="WoWI">WoWInterface</a> and <a href="http://forums.wowace.com/forumdisplay.php?f=64" title="WoWAce">WoWAce</a> for other <span class="caps">LDB</span> addons we may have missed! =D</strong> <span style="font-size:small;">Feel free to suggest any missing addons in <a href="http://forums.wowace.com/showthread.php?t=15922">this thread</a>.</span></p> 
+<p><span style="color:green;">There is now a category on <a href="http://www.wowace.com/projects/?category=data-broker" title="WoWAce">WowAce</a> and <a href="http://wow.curse.com/downloads/wow-addons/categories/plugins.aspx" title="Curse">Curse</a> for <span class="caps">LDB</span> plugins. They&#8217;re still new though, so most <span class="caps">LDB</span> addons aren&#8217;t tagged for them yet. D=</span></p> 
+<ol> 
+	<li><span style="font-size:x-small;"><span class="caps">LDB</span> Datafeed addons (addons that will only display with an <span class="caps">LDB</span> Data display) can be found <a href="#fn1">here</a>.</span> <span style="font-size:x-small;color:red;">(It&#8217;s a work in progress)</span></li> 
+	<li><span style="font-size:x-small;">Some examples of stand alone addons w/ <span class="caps">LDB</span> support can be found <a href="#fn2">here</a>.</span></li> 
+</ol> 
+<ul> 
+	<li><span style="font-size:x-small;"><span class="caps">NOTE</span>: Main links are either <a href="http://wow.curse.com/downloads/wow-addons/default.aspx">Curse.com</a> or <a href="http://wowinterface.com/downloads/cat108.html">Wowinterface.com</a> depending, alternative download links are given where applicable WoWI = <a href="http://wowinterface.com/downloads/cat108.html">wowinterface.com</a> , Ace = <a href="http://forums.wowace.com/forumdisplay.php?f=64">wowace.com</a></span></li> 
+	<li><span style="font-size:x-small;">NOTE2: You can hover over any link to see which site it&#8217;s hosted on.</span></li> 
+</ul> 
+<h2>Data Display addons <p id="ldbdisplay"></p></h2> 
+<ul> 
+	<li><a href="http://wow.curse.com/downloads/wow-addons/default.aspx" title="Curse">ButtonBin</a> <i><strong style="font-size:x-small;"><a href="http://www.wowinterface.com/downloads/info10474-ButtonBin.html" title="WoWI">WoWI</a> &#8211; <a href="http://www.wowace.com/forums/index.php?topic=14542.0" title="WoWAce">Ace</a></strong></i></li> 
+	<li><a href="http://www.wowinterface.com/downloads/info10295-Carousel.html" title="WoWI">Carousel</a></li> 
+	<li><a href="http://www.wowinterface.com/downloads/info10484-cargoShipDisplay.html" title="WoWI">cargoShip</a></li> 
+	<li><a href="http://wow.curse.com/downloads/wow-addons/details/fortress.aspx" title="Curse">Fortress</a> <i><strong style="font-size:x-small;"><a href="http://www.wowinterface.com/downloads/info10401-1.0.html" title="WoWI">WoWI</a> <a href="http://www.wowace.com/projects/fortress/" title="WoWAce">Ace</a></strong></i></li> 
+	<li><a href="http://wow.curse.com/downloads/wow-addons/details/stat-block-core.aspx" title="Curse">StatBlockCore</a> <i><strong style="font-size:x-small;"><a href="http://www.wowinterface.com/downloads/info9221-StatBlockCore.html" title="WoWI">WoWI</a> &#8211; <a href="http://www.wowace.com/projects/stat-block-core/" title="WoWAce">Ace</a></strong></i> &#8211; <a href="http://www.wowace.com/forums/index.php?topic=14160.0" title="WoWAce">Forum Thread</a></li> 
+	<li>tekBlocks (Unreleased)</li> 
+	<li><a href="http://www.wowinterface.com/downloads/info9353-2080722.html" title="WoWI">Wraith</a></li> 
+</ul> 
+<h3>Bar Type (Fubar-style)</h3> 
+<ul> 
+	<li><a href="http://wow.curse.com/downloads/wow-addons/details/chocolatebar.aspx" title="Curse">ChocolateBar</a> <i><strong style="font-size:x-small;"><a href="http://www.wowinterface.com/downloads/info12326-ChocolateBar.html" title="WoWI">WoWI</a> &#8211; <a href="http://www.wowace.com/projects/chocolatebar/" title="WoWAce">Ace</a></strong></i></li> 
+	<li><a href="http://www.wowinterface.com/downloads/info11831-DockingStationDisplay.html" title="WoWI">DockingStation</a></li> 
+	<li><a href="http://www.wowinterface.com/downloads/info11884-NinjaPanel.html" title="WoWI">NinjaPanel</a></li> 
+	<li><a href="http://wow.curse.com/downloads/wow-addons/details/titan-panel.aspx" title="Curse">Titan Panel</a> <i><strong style="font-size:x-small;"><a href="http://www.wowinterface.com/downloads/info8092-TitanPanel.html" title="WoWI">WoWI</a></strong></i> &#8211; <a href="http://www.titanpanel.org/">Official Site</a></li> 
+</ul> 
+<h2>Quicklaunch addons</h2> 
+<ul> 
+	<li><a href="http://www.wowinterface.com/downloads/info9771-MakeRocketGoNow.html" title="WoWI">Make Rocket Go Now</a></li> 
+	<li><a href="http://github.com/tekkub/quickie">Quickie</a> (Proof of concept)</li> 
+	<li><a href="http://wow.curse.com/downloads/wow-addons/details/launchermenu.aspx" title="Curse">LauncherMenu</a></li> 
+	<li><a href="http://wow.curse.com/downloads/wow-addons/details/yssdrop.aspx" title="Curse">YssDrop</a> <i><strong style="font-size:x-small;"><a href="http://www.wowace.com/projects/yssdrop/" title="WoWAce">Ace</a></strong></i></li> 
+</ul> 
+<h2>Misc</h2> 
+<ul> 
+	<li><a href="http://wow.curse.com/downloads/wow-addons/details/fubar2broker.aspx" title="Curse">FuBar2Broker</a> <i><strong style="font-size:x-small;"><a href="http://www.wowace.com/projects/fubar2broker/" title="WoWAce">Ace</a></strong></i> <em>Pushes (converts) FuBar plugins into <span class="caps">LDB</span> dataobjects</em></li> 
+</ul> 
+<ul> 
+	<li><a href="http://wow.curse.com/downloads/wow-addons/details/broker_wraps.aspx" title="Curse">Broker Wraps</a> <i><strong style="font-size:x-small;"><a href="http://www.wowinterface.com/downloads/info11979-Broker_Wraps.html" title="WoWI">WoWI</a> &#8211; <a href="http://www.wowace.com/projects/broker_wraps/" title="WoWAce">Ace</a></strong></i> <em>Wraps feeds from block-type Displays into one block that you can cycle through</em></li> 
+</ul> 
+<ul> 
+	<li><a href="http://www.wowinterface.com/downloads/info11716-Ara_Broker_XP.html" title="WoWI">Ara Broker XP</a> <em>Displays an <span class="caps">ASCII</span> bar representing XP</em></li> 
+	<li><a href="http://wow.curse.com/downloads/wow-addons/details/dummybar.aspx" title="Curse">DummyBar</a> <i><strong style="font-size:x-small;"><a href="http://www.wowinterface.com/downloads/info11450-DummyBar.html" title="WoWI">WoWI</a></strong></i> <em>A face for Jostle</em></li> 
+</ul> 
+<ul> 
+	<li><a href="http://www.wowinterface.com/downloads/info12440-Broker_ClearChat.html" title="WoWI">Broker_ClearChat</a></li> 
+	<li><a href="http://www.wowinterface.com/downloads/info11889-Broker_SoulShards.html" title="WoWI">Broker_SoulShards</a></li> 
+	<li><a href="http://wow.curse.com/downloads/wow-addons/details/easydnd.aspx" title="Curse">EasyDND</a> <i><strong style="font-size:x-small;"><a href="http://www.wowinterface.com/downloads/info8717-EasyDND-AntiParasites.html" title="WoWI">WoWI</a></strong></i></li> 
+</ul> 
+<h2>Datafeeds <p id="fn1"></p></h2> 
+<div style="width:33%; float:left;"> 
+<h3>A</h3> 
+<ul> 
+	<li><a href="http://wow.curse.com/downloads/wow-addons/details/accountant.aspx" title="Curse">Accountant</a> <i><strong style="font-size:x-small;"><a href="http://www.wowinterface.com/downloads/info9729-Accountant.html" title="WoWI">WoWI</a></strong></i></li> 
+	<li><a href="http://www.wowinterface.com/downloads/info11370-AntiSocial.html" title="WoWI">AntiSocial</a></li> 
+	<li><a href="http://wow.curse.com/downloads/wow-addons/details/project-7857.aspx" title="Curse">Attrition</a> <i><strong style="font-size:x-small;"><a href="http://www.wowinterface.com/downloads/info10598-Attrition.html" title="WoWI">WoWI</a></strong></i></li> 
+	<li><a href="http://www.wowinterface.com/downloads/info11205-Ara_Broker_Guild_Friends.html" title="WoWI">Ara_Broker_Guild_Friends</a></li> 
+	<li><a href="http://www.wowinterface.com/downloads/info11907-Ara_Broker_Money.html" title="WoWI">Ara_Broker_Money</a></li> 
+	<li><a href="http://www.wowinterface.com/downloads/info12108-Ara_Broker_Tradeskills.html" title="WoWI">Ara_Broker_Tradeskills</a></li> 
+	<li><a href="http://www.wowinterface.com/downloads/info11716-Ara_Broker_XP.html" title="WoWI">Ara_Broker_XP</a></li> 
+	<li><a href="http://www.wowinterface.com/downloads/info11486-AutoLootToggle.html" title="WoWI">AutoLootToggle</a></li> 
+</ul> 
+<h3>B</h3> 
+<ul> 
+	<li><a href="http://wow.curse.com/downloads/wow-addons/details/project-7856.aspx" title="Curse">Bagsy</a> <i><strong style="font-size:x-small;"><a href="http://www.wowinterface.com/downloads/info10599-Bagsy.html" title="WoWI">WoWI</a></strong></i></li> 
+	<li><a href="http://www.wowinterface.com/downloads/info11720-BankItemsToggle.html" title="WoWI">BankItemsToggle</a></li> 
+	<li><a href="http://www.wowinterface.com/downloads/info11106-basicAttitude.html" title="WoWI">basicAttitude</a> <em>flight pitch monitor</em></li> 
+	<li><a href="http://wow.curse.com/downloads/wow-addons/details/basic-brokers.aspx" title="Curse">BasicBrokers</a> <i><strong style="font-size:x-small;"><a href="http://www.wowinterface.com/downloads/info11782-BasicBrokers.html" title="WoWI">WoWI</a></strong></i></li> 
+	<li><a href="http://www.wowinterface.com/downloads/info11817-BasicBrokerFaction.html" title="WoWI">BasicBroker Faction</a></li> 
+	<li><a href="http://www.wowinterface.com/downloads/info11818-BasicBrokerSkills.html" title="WoWI">BasicBroker Skills</a></li> 
+	<li><a href="http://wow.curse.com/downloads/wow-addons/details/broker_battlegroundfu.aspx" title="BattlegroundFu for Broker [Curse]">BattlegroundFu Broker</a> <i><strong style="font-size:x-small;"><a href="http://www.wowace.com/projects/broker_battlegroundfu/" title="BattlegroundFu for Broker [WoWAce]">Ace</a></strong></i></li> 
+	<li><a href="http://wow.curse.com/downloads/wow-addons/details/boss-notes.aspx" title="Curse">Boss Notes</a> <i><strong style="font-size:x-small;"><a href="http://www.wowace.com/projects/boss-notes/" title="WoWAce">Ace</a></strong></i> <em>Beta</em></li> 
+	<li><a href="http://wow.curse.com/downloads/wow-addons/details/broker_alchemytraining.aspx" title="Curse">Broker_AlchemyTraining</a></li> 
+	<li><a href="http://wow.curse.com/downloads/wow-addons/details/allstats.aspx" title="Curse">Broker_AllStats</a> <i><strong style="font-size:x-small;"><a href="http://www.wowinterface.com/downloads/info11876-Broker_AllStats.html" title="WoWI">WoWI</a> &#8211; <a href="http://www.wowace.com/projects/allstats/" title="WoWAce">Ace</a></strong></i></li> 
+	<li><a href="http://wow.curse.com/downloa
