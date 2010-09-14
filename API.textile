@@ -64,8 +64,14 @@ LDB provides 5 basic callbacks, one that is fired for for new dataobject registr
 |_. LibDataBroker_DataObjectCreated | name, dataobj | Fires when a new dataobject is created.  Passes the DO's name and object. |
 |_. LibDataBroker_AttributeChanged | name, attr, value, dataobj | Fires for ALL attribute changes across ALL dataobjects.  Passes the DO name, name of the attribute changed, new value of the attribute, and the dataobject. |
 |_. LibDataBroker_AttributeChanged_&lt;name> | name, attr, value, dataobj | Fires for ALL attribute changes on the named dataobject.  Passes the same args as <code>LibDataBroker_AttributeChanged</code> |
-|_. LibDataBroker_AttributeChanged_&lt;name>_&lt;attr> | name, attr, value, dataobj | Fires for changes to the named attribute on the named dataobject.  Passes the same args as <code>LibDataBroker_AttributeChanged</code> |
-|_. LibDataBroker_AttributeChanged__&lt;attr> | name, attr, value, dataobj | Fires for changes to the named attribute across ALL dataobjects.  Passes the same args as <code>LibDataBroker_AttributeChanged</code> |
+
+h4. LibDataBroker_AttributeChanged_&lt;name>_&lt;attr>(name, attr, value, dataobj)
+
+Fires for changes to the named attribute on the named dataobject.  Passes the same args as <code>LibDataBroker_AttributeChanged</code>
+
+h4. LibDataBroker_AttributeChanged__&lt;attr>(name, attr, value, dataobj)
+
+Fires for changes to the named attribute across ALL dataobjects.  Passes the same args as <code>LibDataBroker_AttributeChanged</code>
 
 h3. Example
 
