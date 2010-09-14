@@ -32,13 +32,16 @@ h2. Datafeeds
 </div>
 <div style="width:33%; float:left;">
 
+* "IncomingCaller":http://www.wowinterface.com/downloads/info9759-IncomingCaller.html
 * "picoFPS":http://tekkub.net/addons/picoFPS
 * "picoFriends":http://tekkub.net/addons/picoFriends
 * "picoGuild":http://tekkub.net/addons/picoGuild
+* "QuestGlance":http://www.wowinterface.com/downloads/info9514-QuestGlance.html
 
 </div>
 <div style="width:33%; float:left;">
 
+* "Squeenix":http://www.wowinterface.com/downloads/info10139-Squeenixwrath.html _wrath version only_
 * "StatBlock_Ammo":http://www.wowinterface.com/downloads/info9222-StatBlock_Ammo.html
 * "StatBlock_Coords":http://www.wowinterface.com/downloads/info9223-StatBlock_Coords.html
 * "StatBlock_DPS":http://www.wowinterface.com/downloads/info9224-StatBlock_DPS.html
