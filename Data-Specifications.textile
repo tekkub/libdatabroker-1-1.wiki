@@ -83,6 +83,6 @@ h3. Fields
 |_. tocname | The name of the addon providing the launcher, if it's name does not match the dataobject's name.  Used by displays to get TOC metadata about the addon. |
 |_. label | A label to use for the launcher, overriding the dataobject name. |
 
-h3. Creating your own custom spec
+h2. Creating your own custom spec
 
 LDB is designed to be very generic.  If you wish you can create your own custom spec to allow the plugin-display design within your own addons.  The only requirement for these custom specs is to set the <code>type</code> attribute to a unique string so that other display addons will not try to render your custom dataobjects.  For example, the Quicklauncher spec sets this attribute to "launcher".
