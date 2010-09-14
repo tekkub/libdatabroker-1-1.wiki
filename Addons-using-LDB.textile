@@ -364,6 +364,7 @@ h2. Stand-Alone Addons w/ Broker support <p id="fn2"></p>
 * "TourGuide(WoWI)":http://www.wowinterface.com/downloads/info7674-TourGuide.html
 * "Tomtom(WoWI)":http://www.wowinterface.com/downloads/info7032-TomTom.html
 * "VanasKoS(Curse)":http://wow.curse.com/downloads/wow-addons/details/vanas-ko-s.aspx <i>%*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/vanas-ko-s/*%</i>
+* "ZOMGBuffs(Curse)":http://wow.curse.com/downloads/wow-addons/details/zomgbuffs.aspx <i>%*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/zomgbuffs/*%</i>
 
 </div>
 <br style="clear:both;" />
