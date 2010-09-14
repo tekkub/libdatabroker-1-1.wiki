@@ -47,6 +47,7 @@ h2. Datafeeds
 * "picoFriends":http://tekkub.net/addons/picoFriends
 * "picoGuild":http://tekkub.net/addons/picoGuild
 * "QuestGlance":http://www.wowinterface.com/downloads/info9514-QuestGlance.html
+* "EasyDND":http://www.wowinterface.com/downloads/info8717-EasyDND-AntiParasites.html
 
 </div>
 <div style="width:33%; float:left;">
