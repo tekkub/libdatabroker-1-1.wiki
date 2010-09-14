@@ -58,7 +58,7 @@ h2. Datafeeds
 * "StatBlock_Ammo":http://www.wowinterface.com/downloads/info9222-StatBlock_Ammo.html
 * "StatBlock_Coords":http://www.wowinterface.com/downloads/info9223-StatBlock_Coords.html
 * "StatBlock_DPS":http://www.wowinterface.com/downloads/info9224-StatBlock_DPS.html
-* StatBlock_Folks
+* "StatBlock_Folks":http://www.wowace.com/projects/stat-block_folks/
 * "StatBlock_FPS":http://www.wowinterface.com/downloads/info9662-StatBlock_FPS.html
 * "StatBlock_Latency":http://www.wowinterface.com/downloads/info9661-StatBlock_Latency.html
 * "StatBlock_MeleeStats":http://www.wowinterface.com/downloads/info9804-StatBlock_MeleeStats.html
