@@ -250,7 +250,7 @@
 <h3>K</h3>
 <h3>L</h3>
 <ul>
-	<li><a href="http://wow.curse.com/downloads/wow-addons/details/ldb-pitchspeed.aspx" title="WoWI"><span class="caps">LDB_PitchSpeed</a></li> <i><strong style="font-size:x-small;"><a href="http://www.wowace.com/addons/ldb-pitchspeed/" title="Ace">Ace</a></strong></i></li>
+	<li><a href="http://wow.curse.com/downloads/wow-addons/details/ldb-pitchspeed.aspx" title="WoWI"><span class="caps">LDB_PitchSpeed</a> <i><strong style="font-size:x-small;"><a href="http://www.wowace.com/addons/ldb-pitchspeed/" title="Ace">Ace</a></strong></i></li>
 	<li><a href="http://wowinterface.com/downloads/info12923-LDB-Antislack.html" title="WoWI"><span class="caps">LDB</span> &#8211; Antislack</a></li>
 
 	<li><a href="http://www.wowinterface.com/downloads/info12313-leafRoll.html" title="WoWI">leafRoll</a></li>
