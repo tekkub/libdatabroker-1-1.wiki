@@ -1,3 +1,4 @@
+<notextile><script src="http://gist.github.com/raw/250718/eddf0324d298b86661389d1f5c1468d101be3885/github_wiki_toc.js" type="text/javascript"></script></notextile>
 Provided below are two suggested data specs.  These specs are very open to modification and enhancement by display addons, but plugins providing data should not expect that anything except the required fields are supported in the display.
 
 p(. For examples on how to implement these specs, see [[How to provide a dataobject]].
