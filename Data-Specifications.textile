@@ -77,6 +77,20 @@ h3. Fields
 |_. tocname | string | The name of the addon providing the launcher, if it's name does not match the dataobject's name.  Used by displays to get TOC metadata about the addon. |
 |_. label | string | A label to use for the launcher, overriding the dataobject name. |
 
+h2. Extension or Deviations of Data Source and Launcher
+
+There are a number of extensions or alterations in use for data source and launchers. Here is a fluid list of those additions and variations. Authors of data provider addons or display addons that support extensions or alterations are strongly encourages to document this here so that third parties can consider these additions for their needs.
+
+h3. Fields for both Data Source and Launcher
+
+|_. Field |_. Type |_. Description |
+|_. label | string | A label to use for the launcher. This is an alternation. Instead of the display setting this, it is in fact to be set either by the data source/launcher. This field can be written to by displays to allow the user editable labels. SavedVariable handling is as yet open. Displays currently supporting this: StatBlockCore. Data sources supporting this: Any that does set .label. |
+
+h3. Fields for Launcher
+
+|_. Field |_. Type |_. Description |
+|_. OnTooltipShow | function | A function to call when the display wants to show a tooltip. This is an extension. The display will manage positioning, clearing and showing the tooltip, all this handler needs to do is populate the tooltip using :AddLine or similar.  The display should pass the tooltip to this callback, in case it isn't using GameTooltip. Common use is to explain the mapping of click buttons to function (e.g. left click for hide window, right click for config window etc.). Displays currently supporting this: StatBlockCore, buttonbin. Data sources supporting this: Numerous. |
+
 h2. Creating your own custom spec
 
 LDB is designed to be very generic.  If you wish you can create your own custom spec to allow the plugin-display design within your own addons.  The only requirement for these custom specs is to set the <code>type</code> attribute to a unique string so that other display addons will not try to render your custom dataobjects.  For example, the Quicklauncher spec sets this attribute to "launcher" and the Data Display spec uses "data source".
