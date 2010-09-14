@@ -1,3 +1,4 @@
+<notextile><script src="http://gist.github.com/raw/250718/eddf0324d298b86661389d1f5c1468d101be3885/github_wiki_toc.js" type="text/javascript"></script></notextile>
 Before anyone can do anything, we need some data to display.  This page provides examples of the two provided [[data specifications]].
 
 h2. A quicklauncher
