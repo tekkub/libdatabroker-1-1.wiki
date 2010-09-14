@@ -16,7 +16,6 @@ h3. Fields
 |_. label | string | A title for your feed, often shown to the left of the text, user might choose to hide this.  If missing, the dataobject's name may be used instead. |
 |_. icon | string | Full path to a texture, often shown to the left of the label or text. |
 |_. OnClick | function | An OnClick script handler to be directly attached to the display frame.  Receives the usual args an OnClick receives (self, button). |
-|_. tooltiptext | string | A string for the display addon to pass directly to GameTooltip:SetText() when a tooltip is needed. |
 |_. OnTooltipShow | function | A function to call when the display wants to show a tooltip.  The display will manage positioning, clearing and showing the tooltip, all this handler needs to do is populate the tooltip using :AddLine or similar.  The display should pass the tooltip to this callback, in case it isn't using GameTooltip. |
 |_. OnEnter | function | An OnEnter script handler to be directly attached to the display frame.  Usually used to display a tooltip.  This handler should check the position of the frame it is passed and anchor the tooltip to that frame accordingly. |
 |_. OnLeave | function | An OnLeave script handler to be directly attached to the display frame.  Usually used to hide the toolip. |
@@ -25,19 +24,6 @@ h3. Fields
 h3. Handling tooltips
 
 The different tooltip specs might seem a bit overboard, but they each have their reasons.  So, to clear up a bit of the confusion...
-
-h4. tooltiptext 
-
-This attribute is intended to only be set once, probably when the dataobject is registered.  This is meant for small addons that don't need a dynamic tooltip and therefore don't want to manage a tooltip.  The display addon could handle this case fairly easily:
-
-<pre>
-local function OnEnter(self)
-	GameTooltip:SetOwner(self, "ANCHOR_NONE")
-	GameTooltip:SetPoint("TOPLEFT", self, "BOTTOMLEFT")
-	GameTooltip:SetText(dataobj.tooltiptext)
-	GameTooltip:Show()
-end
-</pre>
 
 h4. OnTooltipShow(tooltip)
 
@@ -72,9 +58,9 @@ This option is a bit of a merge between the OnEnter/OnLeave and OnTooltipShow de
 
 h3. Tooltips and display addons
 
-It's possible that a source addon may provide more that one tooltip method.  The display addon should only use one of these (even if it support all four in the spec).  The generally preferred order is: tooltip > OnEnter/OnLeave > OnTooltipShow > tooltiptext.
+It's possible that a source addon may provide more that one tooltip method.  The display addon should only use one of these (even if it support all three in the spec).  The generally preferred order is: tooltip > OnEnter/OnLeave > OnTooltipShow.
 
-Generally speaking, tooltip and tooltiptext are not likely to be implemented along with another render method.  OnEnter may also provide (and use) OnTooltipShow, in this case it's usually preferred that the display simply set the OnEnter handler directly to the frame, thus bypassing the display's tooltip handling code and never calling OnTooltipShow from the display.
+Generally speaking, tooltip is not likely to be implemented along with another render method.  OnEnter may also provide (and use) OnTooltipShow, in this case it's usually preferred that the display simply set the OnEnter handler directly to the frame, thus bypassing the display's tooltip handling code and never calling OnTooltipShow from the display.
 
 h2. Quicklauncher
 
