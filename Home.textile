@@ -22,7 +22,7 @@ So why should you abandon your favorite bar addon and use this newfangled crap? 
 * Minimal overhead.  74.7 KiB of deep embedded goodness.  FuBarPlugin and all the libs it requires can run you upwards of 500 KiB.  That's a lot to throw in every one of your addons when all you want is a little minimap button that opens your config panel... and a lot for the user to load up when they're planning on hiding your button.
 * If you're creating a launcher, you're not forcing it upon users that don't want it cluttering up their minimap or bar addon... assuming of course you're nice enough to mark your LDB dataobject as a launcher.  The user, again, has the power over how their launchers are displayed.  Maybe he wants a single minimap button that opens a menu... maybe he wants a panel full of buttons that automatically collapses to the edge of the screen... who knows, users are weird!
 
-If you're writing a display addon, why should it support LDB?  Well that should be blindingly obvious, you get access to all those plugins out there!  There's even a backwards-compatibility addon to pull FuBar plugins into LDB (yea, it's a hack I know, but hey, it works until those plugins get cover ted!)  Oh, and we'll send you a free Slurpee(r)*
+If you're writing a display addon, why should it support LDB?  Well that should be blindingly obvious, you get access to all those plugins out there!  There's even a backwards-compatibility addon to pull FuBar plugins into LDB (yea, it's a hack I know, but hey, it works until those plugins get converted!)  Oh, and we'll send you a free Slurpee(r)*
 
 p((. <sup> *We cannot guarantee Slurpee(c) will arrive frozen. </sup>
 
