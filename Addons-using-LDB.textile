@@ -34,13 +34,13 @@ h2. Datafeeds
 </div>
 <div style="width:33%; float:left;">
 
-* StatBlock_Ammo
-* StatBlock_Coords
-* StatBlock_DPS
+* "StatBlock_Ammo":http://www.wowinterface.com/downloads/info9222-StatBlock_Ammo.html
+* "StatBlock_Coords":http://www.wowinterface.com/downloads/info9223-StatBlock_Coords.html
+* "StatBlock_DPS":http://www.wowinterface.com/downloads/info9224-StatBlock_DPS.html
 * StatBlock_Folks
-* StatBlock_Money
-* StatBlock_XP
-* StatBlock_ZoneText
+* "StatBlock_Money":http://www.wowinterface.com/downloads/info9225-StatBlock_Money.html
+* "StatBlock_XP":http://www.wowinterface.com/downloads/info9226-StatBlock_XP.html
+* "StatBlock_ZoneText":http://www.wowinterface.com/downloads/info9227-StatBlock_ZoneText.html
 
 </div>
 <br style="clear:both;" />
