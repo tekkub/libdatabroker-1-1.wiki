@@ -41,12 +41,17 @@ h2. Datafeeds
 
 <div style="width:33%; float:left;">
 
+h3. A
+
 * "AntiSocial":http://www.wowinterface.com/downloads/info11370-AntiSocial.html
 * "Attrition":http://www.wowinterface.com/downloads/info10598-Attrition.html
 * "Ara_Broker_Guild_Friends":http://www.wowinterface.com/downloads/info11205-Ara_Broker_Guild_Friends.html
 * "Ara_Broker_Money":http://www.wowinterface.com/downloads/info11907-Ara_Broker_Money.html
 * "Ara_Broker_Tradeskills":http://www.wowinterface.com/downloads/info12108-Ara_Broker_Tradeskills.html
 * "AutoLootToggle":http://www.wowinterface.com/downloads/info11486-AutoLootToggle.html
+
+h3. B
+
 * "Bagsy":http://www.wowinterface.com/downloads/info10599-Bagsy.html
 * "BankItemsToggle":http://www.wowinterface.com/downloads/info11720-BankItemsToggle.html
 * "basicAttitude":http://www.wowinterface.com/downloads/info11106-basicAttitude.html _flight pitch monitor_
