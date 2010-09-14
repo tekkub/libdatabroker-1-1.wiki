@@ -17,6 +17,7 @@ LibStub:GetLibrary("LibDataBroker-1.1"):NewDataObject("MyAddonName", {
 Pretty simple eh?  A display addon would probably make a button, apply our icon texture to it, and set it's OnClick handler to our function.  When a user clicks that button, we open up the config panel for our addon.
 
 h2. A data "feed"
+
 Now why don't we make a dataobject that implements the "data display" spec.  This data can be used by a display addon to create an always-up frame, similar to a FuBar plugin.
 
 <pre>
