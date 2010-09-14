@@ -1,4 +1,4 @@
-<script src="http://gist.github.com/raw/250718/eddf0324d298b86661389d1f5c1468d101be3885/github_wiki_toc.js" type="text/javascript"></script>
+<notextile><script src="http://gist.github.com/raw/250718/eddf0324d298b86661389d1f5c1468d101be3885/github_wiki_toc.js" type="text/javascript"></script></notextile>
 LibDataBroker is a small WoW addon library designed to provide a "MVC":http://en.wikipedia.org/wiki/Model-view-controller interface for use in various addons.
 LDB's primary goal is to "detach" plugins for TitanPanel and FuBar from the display addon.
 Plugins can provide data into a simple table, and display addons can receive callbacks to refresh their display of this data.
