@@ -1,4 +1,4 @@
-Before anyone can do anything, we need some data to display.  This page provides exmaples of the two provided [[data specifications]].
+Before anyone can do anything, we need some data to display.  This page provides examples of the two provided [[data specifications]].
 
 h2. A quicklauncher
 
@@ -14,7 +14,7 @@ LibStub:GetLibrary("LibDataBroker-1.1"):NewDataObject("MyAddonName", {
 })
 </pre>
 
-Pretty simple eh?  A display addon would probably make a button, apply our icon texture to it, and set it's OnClick handler to our function.  When a user clicks that button, we open up the config panel for our addon.
+Pretty simple eh?  A display addon would probably make a button, apply our icon texture to it, and set it's OnClick handler to our function.  When a user clicks that button, we open up the configuration panel for our addon.
 
 h2. A data "feed"
 
