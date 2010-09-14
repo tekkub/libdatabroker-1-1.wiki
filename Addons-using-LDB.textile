@@ -5,6 +5,7 @@ h2. Data Display addons
 
 * "ButtonBin":http://www.wowace.com/forums/index.php?topic=14542.0
 * "Carousel":http://www.wowinterface.com/downloads/info10295-Carousel.html
+* "cargoShip":http://www.wowinterface.com/downloads/info10484-cargoShipDisplay.html
 * "Fortress":http://www.wowinterface.com/downloads/info10401-1.0.html
 * "StatBlockCore":http://www.wowinterface.com/downloads/info9221-StatBlockCore.html - "Forum Thread":http://www.wowace.com/forums/index.php?topic=14160.0 
 * tekBlocks (Unreleased)
@@ -24,7 +25,12 @@ h2. Quicklaunch addons
 
 h2. Misc
 
-* "FuBar2LDB":http://www.wowace.com/forums/index.php?topic=14184.0 (Unreleased) - Pushes (converts) FuBar plugins into LDB dataobjects
+* "FuBar2LDB":http://www.wowace.com/forums/index.php?topic=14184.0  - Pushes (converts) FuBar plugins into LDB dataobjects
+
+* "Broker Wraps":http://www.wowinterface.com/downloads/info11979-Broker_Wraps.html _Wraps feeds from block-type Displays into one block that you can cycle through_
+
+* "Ara Broker XP":http://www.wowinterface.com/downloads/info11716-Ara_Broker_XP.html _Displays an ASCII bar representing XP_
+* "DummyBar":http://www.wowinterface.com/downloads/info11450-DummyBar.html _A face for Jostle_
 
 * "Broker_ClearChat":http://www.wowinterface.com/downloads/info12440-Broker_ClearChat.html
 * "Broker_SoulShards":http://www.wowinterface.com/downloads/info11889-Broker_SoulShards.html
@@ -35,13 +41,19 @@ h2. Datafeeds
 
 <div style="width:33%; float:left;">
 
+* "AntiSocial":http://www.wowinterface.com/downloads/info11370-AntiSocial.html
+* "Attrition":http://www.wowinterface.com/downloads/info10598-Attrition.html
 * "Ara_Broker_Guild_Friends":http://www.wowinterface.com/downloads/info11205-Ara_Broker_Guild_Friends.html
 * "Ara_Broker_Money":http://www.wowinterface.com/downloads/info11907-Ara_Broker_Money.html
 * "Ara_Broker_Tradeskills":http://www.wowinterface.com/downloads/info12108-Ara_Broker_Tradeskills.html
+* "AutoLootToggle":http://www.wowinterface.com/downloads/info11486-AutoLootToggle.html
+* "Bagsy":http://www.wowinterface.com/downloads/info10599-Bagsy.html
+* "BankItemsToggle":http://www.wowinterface.com/downloads/info11720-BankItemsToggle.html
 * "basicAttitude":http://www.wowinterface.com/downloads/info11106-basicAttitude.html _flight pitch monitor_
 * "Broker_AllStats":http://www.wowinterface.com/downloads/info11876-Broker_AllStats.html
 * "Broker_AllXP":http://www.wowinterface.com/downloads/info11858-Broker_AllXP.html
 * "Broker_Bags":http://www.wowinterface.com/downloads/info12124-Broker_Bags.html
+* "Broker_CasterStats":http://www.wowinterface.com/downloads/info11978-Broker_CasterStats.html
 * "Broker_Clock":http://www.wowace.com/projects/broker_clock/
 * "Broker_CPU":http://www.wowinterface.com/downloads/info12461-Broker_CPU.html
 * "Broker_Currency":http://www.wowace.com/projects/broker-currency/
@@ -57,42 +69,68 @@ h2. Datafeeds
 * "Broker_Mail":http://www.wowace.com/projects/broker_mail/
 * "Broker_Memory":http://www.wowinterface.com/downloads/info12126-Broker_Memory.html
 * "Broker_NameToggle":http://www.wowinterface.com/downloads/info12080-Broker_NameToggle.html
+* "Broker_oRA2Targets":http://www.wowinterface.com/downloads/info11432-Broker_oRA2Targets.html
+* "Broker_PoM":http://www.wowinterface.com/downloads/info11977-Broker_PoM.html _Prayer of Mending_
 * "Broker_Professions":http://www.wowinterface.com/downloads/info9306-BrokerProfessions.html
 * "Broker_PvP":http://www.wowace.com/projects/broker_pv-p/
+* "Broker_QH":http://www.wowinterface.com/downloads/info11583-Broker_QH.html
 * "Broker_Raidsave":http://www.wowinterface.com/downloads/info11237-BrokerRaidSave.html"
+* "Broker_Regen":http://www.wowinterface.com/downloads/info11185-Broker_Regen.html
+* "Broker_SocialState":http://www.wowinterface.com/downloads/info11440-Broker_SocialState.html
 * "Broker_SysMon":http://www.wowace.com/projects/broker_pv-p/
+* "Broker_TinyPad":http://www.wowinterface.com/downloads/info11300-Broker_TinyPad.html
 * "Broker_Tracking":http://www.wowace.com/projects/project-13574/
 * "Broker_TradeCooldowns":http://www.wowinterface.com/downloads/info11581-Broker_TradeCooldowns.html
+* "Broker_Wallet":http://www.wowinterface.com/downloads/info11686-Broker_Wallet.html
+* "Broker_XPRate":http://www.wowinterface.com/downloads/info10999-Broker_XPRate.html
 
 </div>
 <div style="width:33%; float:left;">
 
+* "cargoHonor":http://www.wowinterface.com/downloads/info10482-cargoHonor.html
+* "cargoWorldDefense":http://www.wowinterface.com/downloads/info11410-cargoWorldDefense.html
+* "ccSpeed":http://www.wowinterface.com/downloads/info11724-ccSpeed.html
+* "Deadly Boss Mods: LDB":http://www.wowinterface.com/downloads/info11701-DeadlyBossModsLibDataBroker.html
+* "FireExit":http://www.wowinterface.com/downloads/info10714-FireExit.html
 * "GatherHUD Broker":http://www.wowinterface.com/downloads/info11845-GatherHud_broker.html
 * "Golden Ticket":http://www.wowinterface.com/downloads/info12380-GoldenTicket.html
 * "HAM -counter":http://www.wowinterface.com/downloads/info12267-HAM-counter.html
+* "Haggler":http://www.wowinterface.com/downloads/info10658-Haggler.html
 * "HitsBroker":http://www.wowinterface.com/downloads/info10768-HitsBroker.html
 * "HonorDB":http://www.wowinterface.com/downloads/info9681-HonorDB.html
 * "IncomingCaller":http://www.wowinterface.com/downloads/info9759-IncomingCaller.html
+* "Junkie":http://www.wowinterface.com/downloads/info10607-Junkie.html
 * "leafRoll":http://www.wowinterface.com/downloads/info12313-leafRoll.html
 * "leafZone":http://www.wowinterface.com/downloads/info11599-leafZone.html
 * "lowAvoidance":http://www.wowinterface.com/downloads/info9610-lowAvoidance.html
 * "mBrokerAchievements":http://www.wowinterface.com/downloads/info12294-mBrokerAchievements.html
+* "nanoTalk":http://www.wowinterface.com/downloads/info10987-nanoTalk.html
+* "nanoPar":http://www.wowinterface.com/downloads/info10958-nanoPar.html
+* "nanoPlayed":http://www.wowinterface.com/downloads/info11099-nanoPlayed.html
+* "Navigator":http://www.wowinterface.com/downloads/info10366-Navigator.html
+* "Opticon":http://www.wowinterface.com/downloads/info10609-Opticon.html
+* "picoDPS":http://www.wowinterface.com/downloads/info10573-picoDPS.html
 * "picoButtons":http://www.wowinterface.com/downloads/info9774-picoButtons.html
 * "picoEXP":http://www.wowinterface.com/downloads/info10259-picoEXP.html
 * "picoFPS":http://www.wowinterface.com/downloads/info10240-picoFPS.html
 * "picoFriends":http://tekkub.net/addons/picoFriends
 * "picoGuild":http://tekkub.net/addons/picoGuild
+* "Progress":http://www.wowinterface.com/downloads/info11032-Progress.html
 * "PvP Flag Broker":http://www.wowinterface.com/downloads/info10773-PvPFlagBroker.html
 * "QuestGlance":http://www.wowinterface.com/downloads/info9514-QuestGlance.html
 * "Ranch":http://www.wowinterface.com/downloads/info11942-Ranch.html
+* "rwPetStats":http://www.wowinterface.com/downloads/info10728-rwPetStats.html
+* "rwPlayerStats":http://www.wowinterface.com/downloads/info10729-rwPlayerStats.html
 
 </div>
 <div style="width:33%; float:left;">
 
+* "Mad Hatter":http://www.wowinterface.com/downloads/info10608-MadHatter.html
 * "Squeenix":http://www.wowinterface.com/downloads/info10139-Squeenixwrath.html _wrath version only_
 * "StatBlock_Ammo":http://www.wowinterface.com/downloads/info9222-StatBlock_Ammo.html
 * "StatBlock_Coords":http://www.wowinterface.com/downloads/info9223-StatBlock_Coords.html
 * "StatBlock_DPS":http://www.wowinterface.com/downloads/info9224-StatBlock_DPS.html
+* "StatBlock_Durability":http://www.wowinterface.com/downloads/info10393-StatBlock_Durability.html
 * "StatBlock_Folks":http://www.wowace.com/projects/stat-block_folks/
 * "StatBlock_FPS":http://www.wowinterface.com/downloads/info9662-StatBlock_FPS.html
 * "StatBlock_Latency":http://www.wowinterface.com/downloads/info9661-StatBlock_Latency.html
@@ -105,6 +143,7 @@ h2. Datafeeds
 * "StatBlock_TimeInFight":http://www.wowinterface.com/downloads/info9244-StatBlock_TimeInFight.html
 * "StatBlock_XP":http://www.wowinterface.com/downloads/info9226-StatBlock_XP.html
 * "StatBlock_ZoneText":http://www.wowinterface.com/downloads/info9227-StatBlock_ZoneText.html
+* "The Traveler's Reference":http://www.wowinterface.com/downloads/info10606-TheTravellersReference.html
 * "VolumeControle":http://www.wowinterface.com/downloads/info11562-VolumeControl.html
 * "Volumizer":http://www.wowinterface.com/downloads/info12432-Volumizer.html
 * "Wintergrasp Timer":http://www.wowinterface.com/downloads/info11940-WintergraspTimer.html
