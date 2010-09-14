@@ -1,3 +1,4 @@
+<notextile><script src="http://gist.github.com/raw/250718/eddf0324d298b86661389d1f5c1468d101be3885/github_wiki_toc.js" type="text/javascript"></script></notextile>
 LibDataBroker is designed to be embedded into the addons that use it.
 The user should never have to worry about what version of the library they have, or even really be aware of the library's existence.
 
