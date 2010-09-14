@@ -64,30 +64,58 @@ h4. LibDataBroker_DataObjectCreated(name, dataobj)
 
 p(. Fires when a new dataobject is created.  Passes the DO's name and object. 
 
+<pre>
+local ldb = LibStub:GetLibrary("LibDataBroker-1.1")
+local function mycallback(event, name, dataobj)
+	ChatFrame1:AddMessage("LDB: New dataobject '"..name.. "' created")
+end
+ldb.RegisterCallback("MyAnonCallback", "LibDataBroker_DataObjectCreated", mycallback)
+</pre>
+
 h4. LibDataBroker_AttributeChanged(name, attr, value, dataobj)
 
 p(. Fires for ALL attribute changes across ALL dataobjects.  Passes the DO name, name of the attribute changed, new value of the attribute, and the dataobject.
+
+<pre>
+local ldb = LibStub:GetLibrary("LibDataBroker-1.1")
+local function mycallback(event, name, key, value, dataobj)
+	ChatFrame1:AddMessage("LDB: "..name.. ".".. key.. " was changed to ".. tostring(value))
+end
+ldb.RegisterCallback("MyAnonCallback", "LibDataBroker_AttributeChanged", mycallback)
+</pre>
 
 h4. LibDataBroker_AttributeChanged_&lt;name>(name, attr, value, dataobj)
 
 p(. Fires for ALL attribute changes on the named dataobject.  Passes the same args as <code>LibDataBroker_AttributeChanged</code>
 
+<pre>
+local ldb = LibStub:GetLibrary("LibDataBroker-1.1")
+local function mycallback(event, name, key, value, dataobj)
+	ChatFrame1:AddMessage("LDB: myDataAddon.".. key.. " was changed to ".. tostring(value))
+end
+ldb.RegisterCallback("MyAnonCallback", "LibDataBroker_AttributeChanged_myDataAddon", mycallback)
+</pre>
+
 h4. LibDataBroker_AttributeChanged_&lt;name>_&lt;attr>(name, attr, value, dataobj)
 
 p(. Fires for changes to the named attribute on the named dataobject.  Passes the same args as <code>LibDataBroker_AttributeChanged</code>
+
+<pre>
+local ldb = LibStub:GetLibrary("LibDataBroker-1.1")
+local function mycallback(event, name, key, value, dataobj)
+	ChatFrame1:AddMessage("LDB: myDataAddon.text was changed to ".. tostring(value))
+end
+ldb.RegisterCallback("MyAnonCallback", "LibDataBroker_AttributeChanged_myDataAddon_text", mycallback)
+</pre>
 
 h4. LibDataBroker_AttributeChanged__&lt;attr>(name, attr, value, dataobj)
 
 p(. Fires for changes to the named attribute across ALL dataobjects.  Passes the same args as <code>LibDataBroker_AttributeChanged</code>
 
-h3. Example
-
-This code will register the "all changes" callback and print to the chat frame any time an attribute is changed on any dataobject.
-
 <pre>
-local function mycallback(event, name, key, value, dataobj)
-	ChatFrame1:AddMessage("LDB: "..name.. ".".. key.. " was changed to ".. tostring(value))
-end
 local ldb = LibStub:GetLibrary("LibDataBroker-1.1")
-ldb.RegisterCallback("MyAnonCallback", "LibDataBroker_AttributeChanged", mycallback)
+local function mycallback(event, name, key, value, dataobj)
+	ChatFrame1:AddMessage("LDB: ".. name.. ".text was changed to ".. tostring(value))
+end
+ldb.RegisterCallback("MyAnonCallback", "LibDataBroker_AttributeChanged__text", mycallback)
 </pre>
