@@ -366,11 +366,17 @@
 	<li><a href="http://wow.curse.com/downloads/wow-addons/details/tb_autobg.aspx" title="Curse">TB Auto-BG</a></li>
 
 	<li><a href="http://wow.curse.com/downloads/wow-addons/details/project-7751.aspx" title="Curse">The Traveler&#8217;s Reference</a> <i><strong style="font-size:x-small;"><a href="http://www.wowinterface.com/downloads/info10606-TheTravellersReference.html" title="WoWI">WoWI</a></strong></i></li>
+
 	<li><a href="http://wow.curse.com/downloads/wow-addons/details/tipsy.aspx" title="Curse">Tipsy</a> <i><strong style="font-size:x-small;"><a href="http://www.wowinterface.com/downloads/info12125-Tipsy.html" title="WoWI">WoWI</a></strong></i></li>
+
 	<li><a href="http://wow.curse.com/downloads/wow-addons/details/tomquest2.aspx" title="Curse">tomQuest2</a> <i><strong style="font-size:x-small;"><a href="http://www.wowinterface.com/downloads/info12619-tomQuest2.html" title="WoWI">WoWI</a> <a href="http://www.wowace.com/projects/tomquest2/" title="WoWAce">Ace</a></strong></i></li>
 
 	<li><a href="http://wow.curse.com/downloads/wow-addons/details/tourguide_lunarfestival.aspx" title="Curse">TourGuide &#8211; <span class="caps">TLF</span></a> <i><strong style="font-size:x-small;"><a href="http://www.wowace.com/projects/tourguide_lunarfestival/" title="WoWAce">Ace</a></strong></i></li>
+
 	<li><a href="http://wow.curse.com/downloads/wow-addons/details/tourguide-midsummerfestival.aspx" title="Curse">TourGuide &#8211; <span class="caps">TMFF</span></a> <i><strong style="font-size:x-small;"><a href="http://www.wowace.com/projects/tourguide-midsummerfestival/" title="WoWAce">Ace</a></strong></i></li>
+
+	<li><a href="http://wow.curse.com/downloads/wow-addons/details/travelagent.aspx" title="Curse">TravelAgent</a> <i><strong style="font-size:x-small;"><a href="http://www.wowinterface.com/downloads/info15408-TravelAgent.html" title="WoWI">WoWI</a></strong></i> <i><strong style="font-size:x-small;"><a href="http://www.wowace.com/projects/travelagent/" title="WoWAce">Ace</a></strong> </i></li>
+
 	<li><a href="http://wow.curse.com/downloads/wow-addons/details/trickortreat.aspx" title="Curse">TrickOrTreat</a> <i><strong style="font-size:x-small;"><a href="http://www.wowace.com/projects/trickortreat/" title="WoWAce">Ace</a></strong></i></li>
 
 </ul>
