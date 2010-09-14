@@ -58,6 +58,23 @@ ldb.RegisterCallback("myAddonID", "eventName"[, method[, arg]])
 |_. method | string or function | Which method to call. If string, self["method"] will be called. If left out (nil), self["eventName"] will be called. |
 |_. arg | optional | If present (even nil), this value will be passed to the receiving function. |
 
+h4. Callback arguments
+
+If <code>method</code> is a function, it will be called as:
+
+<pre>
+method("eventName", (arguments to the event)) -- if "arg" was not passed, or...
+method(arg, "eventName", (arguments to the event)) -- if "arg" was passed
+</pre>
+
+
+If <code>method</code> is a string (method name), it will be called as:
+
+<pre>
+self["method"](self, "eventName", (arguments to the event)) -- if "arg" was not passed, or...
+self["method"](self, arg, "eventName", (arguments to the event)) -- if "arg" was passed
+</pre>
+
 h2. Callback events
 
 LDB provides 5 basic callbacks, one that is fired for for new dataobject registrations, and 4 that are fired any time a dataobject attribute is changed.
