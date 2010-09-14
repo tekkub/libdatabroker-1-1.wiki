@@ -435,6 +435,7 @@
 	<li><a href="http://wow.curse.com/downloads/wow-addons/details/epic-music-player.aspx" title="Curse">EpicMusicPlayer</a></li>
 	<li><a href="http://wow.curse.com/downloads/wow-addons/details/gathermate.aspx" title="Curse">GatherMate</a> <i><strong style="font-size:x-small;"><a href="http://www.wowace.com/projects/gathermate/" title="WoWAce">Ace</a></strong></i></li>
 	<li><a href="http://wow.curse.com/downloads/wow-addons/details/guildcraft.aspx" title="Curse">Guild Craft</a> <i><strong style="font-size:x-small;"><a href="http://www.wowinterface.com/downloads/info8904-GuildCraft.html" title="WoWI">WoWI</a></strong></i></li>
+	<li><a href="http://wow.curse.com/downloads/wow-addons/details/hitsmode5.aspx" title="Curse">HitsMode5</a> <i><strong style="font-size:x-small;"><a href="http://www.wowace.com/addons/hitsmode5/" title="Ace">Ace</a></strong></i></li>
 	<li><a href="http://wow.curse.com/downloads/wow-addons/details/morg-dkp2.aspx" title="Curse">MorgDKP2</a> <i><strong style="font-size:x-small;"><a href="http://www.wowace.com/projects/morg-dkp2/" title="WoWAce">Ace</a></strong></i></li>
 
 	<li><a href="http://wow.curse.com/downloads/wow-addons/details/proculas.aspx" title="Curse">Proculas</a> <i><strong style="font-size:x-small;"><a href="http://www.wowace.com/projects/proculas/" title="WoWAce">Ace</a></strong></i></li>
