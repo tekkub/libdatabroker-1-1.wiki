@@ -54,6 +54,7 @@
 <div style="width:33%; float:left;"> 
 <h3>A</h3> 
 <ul> 
+	<li><a href="http://wow.curse.com/downloads/wow-addons/details/aanye_xp.aspx" title="Curse">Aanye_XP</a></li> 
 	<li><a href="http://wow.curse.com/downloads/wow-addons/details/accountant.aspx" title="Curse">Accountant</a> <i><strong style="font-size:x-small;"><a href="http://www.wowinterface.com/downloads/info9729-Accountant.html" title="WoWI">WoWI</a></strong></i></li> 
 	<li><a href="http://www.wowinterface.com/downloads/info11370-AntiSocial.html" title="WoWI">AntiSocial</a></li> 
 	<li><a href="http://wow.curse.com/downloads/wow-addons/details/project-7857.aspx" title="Curse">Attrition</a> <i><strong style="font-size:x-small;"><a href="http://www.wowinterface.com/downloads/info10598-Attrition.html" title="WoWI">WoWI</a></strong></i></li> 
