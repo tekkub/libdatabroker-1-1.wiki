@@ -1,6 +1,6 @@
 <div style="float:left; margin-right:2em;">
 
-h3. Data Display addons
+h2. Data Display addons
 
 * Fortress (Unreleased)
 * StatBlockCore (Unreleased)
