@@ -9,10 +9,10 @@ Data display addons provide a LDB "feed" for an always-up addon to display.  The
 h3. Fields
 
 |_. Field |_. Type |_. Description |
-|_. type _Required_ | string | Set to "data source", indicates that this data object is a fubar-ish data source |
+|_. type _Required_ | string | Set to @"data source"@, indicates that this data object is a fubar-ish data source |
 |_. text _Required_ | string | The text to be shown. |
-|_. value | string | Raw value from the text, for example text "75.0 FPS" would have value "75.0" |
-|_. suffix | string | The "unit" appended to the end of text.  For example text "75.0 FPS" would have the suffix "FPS" |
+|_. value | string | Raw value from the text, for example text @"75.0 FPS"@ would have value "75.0" |
+|_. suffix | string | The "unit" appended to the end of text.  For example text @"75.0 FPS"@ would have the suffix @"FPS"@ |
 |_. label | string | A title for your feed, often shown to the left of the text, user might choose to hide this.  If missing, the dataobject's name may be used instead. |
 |_. icon | string | Full path to a texture, often shown to the left of the label or text. |
 |_. OnClick | function | An OnClick script handler to be directly attached to the display frame.  Receives the usual args an OnClick receives (self, button). |
@@ -71,7 +71,7 @@ _Quicklaunchers should never expect a secure frame to be used, therefore actions
 h3. Fields
 
 |_. Field |_. Type |_. Description |
-|_. type _Required_ | string | Set to "launcher", indicates that this data object is a launcher and does not provide any data to be rendered in an always-up frame. |
+|_. type _Required_ | string | Set to @"launcher"@, indicates that this data object is a launcher and does not provide any data to be rendered in an always-up frame. |
 |_. icon _Required_ | string | Full path to a texture for display. |
 |_. OnClick _Required_ | function | An OnClick script handler to be directly attached to the display frame.  Receives the usual args an OnClick receives (self, button). |
 |_. tocname | string | The name of the addon providing the launcher, if it's name does not match the dataobject's name.  Used by displays to get TOC metadata about the addon. |
