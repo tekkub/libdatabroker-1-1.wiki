@@ -1,5 +1,5 @@
 <notextile><script src="http://gist.github.com/raw/250718/eddf0324d298b86661389d1f5c1468d101be3885/github_wiki_toc.js" type="text/javascript"></script></notextile>
-        <p><strong>This page is kept as up to date as manually possible.  We recommend you check <a href="http://wowinterface.com/downloads/cat108.html" title="WoWI">WoWInterface</a> and <a href="http://forums.wowace.com/forumdisplay.php?f=64" title="WoWAce">WoWAce</a> for other <span class="caps">LDB</span> addons we may have missed! =D</strong> <span style="font-size:small;">Feel free to suggest any missing addons in <a href="http://forums.wowace.com/showthread.php?t=15922">this thread</a>.</span></p> 
+		<p><strong>This page is kept as up to date as manually possible.  We recommend you check <a href="http://wowinterface.com/downloads/cat108.html" title="WoWI">WoWInterface</a> and <a href="http://forums.wowace.com/forumdisplay.php?f=64" title="WoWAce">WoWAce</a> for other <span class="caps">LDB</span> addons we may have missed! =D</strong> <span style="font-size:small;">Feel free to suggest any missing addons in <a href="http://forums.wowace.com/showthread.php?t=15922">this thread</a>.</span></p> 
 <p><span style="color:green;">There is now a category on <a href="http://www.wowace.com/projects/?category=data-broker" title="WoWAce">WowAce</a> and <a href="http://wow.curse.com/downloads/wow-addons/categories/plugins.aspx" title="Curse">Curse</a> for <span class="caps">LDB</span> plugins. They&#8217;re still new though, so most <span class="caps">LDB</span> addons aren&#8217;t tagged for them yet. D=</span></p> 
 <ol> 
 	<li><span style="font-size:x-small;"><span class="caps">LDB</span> Datafeed addons (addons that will only display with an <span class="caps">LDB</span> Data display) can be found <a href="#fn1">here</a>.</span> <span style="font-size:x-small;color:red;">(It&#8217;s a work in progress)</span></li> 
@@ -154,18 +154,19 @@
 	<li><a href="http://wow.curse.com/downloads/wow-addons/details/broker_socialstate.aspx" title="Curse">Broker_SocialState</a> <i><strong style="font-size:x-small;"><a href="http://www.wowinterface.com/downloads/info11440-Broker_SocialState.html" title="WoWI">WoWI</a></strong></i></li>
 	<li><a href="http://www.wowinterface.com/downloads/info11889-Broker_SoulShards.html" title="WoWI">Broker_SoulShards</a></li>
 	<li><a href="http://wow.curse.com/downloads/wow-addons/details/broker_souljar.aspx" title="Curse">Broker_SoulJar</a></li>
-
-</ul>
-</div>
-<div style="width:33%; float:left;">
-<h3>B cont&#8217;d</h3>
-<ul>
 	<li><a href="http://wow.curse.com/downloads/wow-addons/details/broker_speed.aspx" title="Curse">Broker_Speed</a> <i><strong style="font-size:x-small;"><a href="http://www.wowace.com/projects/broker_speed/" title="WoWAce">Ace</a></strong></i></li>
 	<li><a href="http://wowinterface.com/downloads/info12624-BrokerSpellDetailer.html">Broker Spell Detailer</a></li>
 	<li><a href="http://wow.curse.com/downloads/wow-addons/details/broker-switcher.aspx" title="Curse">Broker Switcher</a> <i><strong style="font-size:x-small;"><a href="http://www.wowinterface.com/downloads/info12580-BrokerSwitcher.html" title="WoWI">WoWI</a></strong></i></li>
 
 	<li><a href="http://wow.curse.com/downloads/wow-addons/details/broker_sysmon.aspx" title="Curse">Broker_SysMon</a> <i><strong style="font-size:x-small;"><a href="http://www.wowace.com/projects/broker_pv-p/" title="WoWAce">Ace</a></strong></i></li>
 	<li><a href="http://www.wowinterface.com/downloads/info12538-BrokerTimear.html" title="WoWI">Broker: Timear</a></li>
+	
+</ul>
+</div>
+<div style="width:33%; float:left;">
+<h3>B cont&#8217;d</h3>
+<ul>
+
 	<li><a href="http://wow.curse.com/downloads/wow-addons/details/broker_ttd.aspx">Broker_TimeToDie</a> <i><strong style="font-size:x-small;"><a href="http://www.wowace.com/projects/broker_ttd/" title="WoWAce">Ace</a></strong></i></li>
 	<li><a href="http://www.wowinterface.com/downloads/info11300-Broker_TinyPad.html" title="WoWI">Broker_TinyPad</a></li>
 	<li><a href="http://wow.curse.com/downloads/wow-addons/details/broker_tracking.aspx" title="Curse">Broker_Tracking</a> <i><strong style="font-size:x-small;"><a href="http://www.wowace.com/projects/project-13574/" title="WoWAce">Ace</a></strong></i></li>
@@ -275,32 +276,29 @@
 	<li><a href="http://www.wowinterface.com/downloads/info10366-Navigator.html" title="WoWI">Navigator</a></li>
 	<li><a href="http://wow.curse.com/downloads/wow-addons/details/naz-guild-welcomer.aspx" title="Curse">NazGuildWelcomer</a> <i><strong style="font-size:x-small;"><a href="http://www.wowinterface.com/downloads/info7497-NazGuildWelcomer.html" title="WoWI">WoWI</a></strong></i></li>
 	<li><a href="http://wowinterface.com/downloads/info12807-Nongren.html" title="">Nongren(WoWI</a></li>
-
-</ul>
-</div>
-<div style="width:33%; float:left;">
 <h3>O</h3>
 <ul>
 	<li><a href="http://wow.curse.com/downloads/wow-addons/details/project-7747.aspx" title="Curse">Opticon</a> <i><strong style="font-size:x-small;"><a href="http://www.wowinterface.com/downloads/info10609-Opticon.html" title="WoWI">WoWI</a></strong></i></li>
 	<li><a href="http://www.wowinterface.com/downloads/info13350-Ontario.html" title="WowI">Ontario</a></li>
 </ul>
+
+</ul>
+</div>
+<div style="width:33%; float:left;">
 <h3>P</h3>
 
 <ul>
 	<li><a href="http://wow.curse.com/downloads/wow-addons/details/picobuttons.aspx" title="Curse">picoButtons</a> <i><strong style="font-size:x-small;"><a href="http://www.wowinterface.com/downloads/info9774-picoButtons.html" title="WoWI">WoWI</a> &#8211; <a href="http://www.wowace.com/projects/picobuttons/" title="WoWAce">Ace</a></strong></i><br />
 - <a href="http://www.tekkub.net/addons/picoButtons">Tek&#8217;s Site</a></li>
 	<li><a href="http://wow.curse.com/downloads/wow-addons/details/picodps.aspx" title="Curse">picoDPS</a> <i><strong style="font-size:x-small;"><a href="http://www.wowinterface.com/downloads/info10573-picoDPS.html" title="WoWI">WoWI</a> &#8211; <a href="http://www.wowace.com/projects/picodps/" title="WoWAce">Ace</a></strong></i><br />
-
 - <a href="http://www.tekkub.net/addons/picoDPS">Tek&#8217;s Site</a></li>
 	<li><a href="http://wow.curse.com/downloads/wow-addons/details/picoexp.aspx" title="Curse">picoEXP</a> <i><strong style="font-size:x-small;"><a href="http://www.wowinterface.com/downloads/info10259-picoEXP.html" title="WoWI">WoWI</a> &#8211; <a href="http://www.wowace.com/projects/picoexp/" title="WoWAce">Ace</a></strong></i><br />
 - <a href="http://www.tekkub.net/addons/picoEXP">Tek&#8217;s Site</a></li>
 	<li><a href="http://wow.curse.com/downloads/wow-addons/details/picofps.aspx" title="Curse">picoFPS</a> <i><strong style="font-size:x-small;"><a href="http://www.wowinterface.com/downloads/info10240-picoFPS.html" title="WoWI">WoWI</a> &#8211; <a href="http://www.wowace.com/projects/picofps/" title="WoWAce">Ace</a></strong></i><br />
-
 - <a href="http://www.tekkub.net/addons/picoFPS">Tek&#8217;s Site</a></li>
 	<li><a href="http://wow.curse.com/downloads/wow-addons/details/picofriends.aspx" title="Curse">picoFriends</a> <i><strong style="font-size:x-small;"><a href="http://www.wowinterface.com/downloads/info9220-picoFriends.html" title="WoWI">WoWI</a> &#8211; <a href="http://www.wowace.com/projects/picofriends/" title="WoWAce">Ace</a></strong></i><br />
 - <a href="http://tekkub.net/addons/picoFriends">Tek&#8217;s Site</a></li>
 	<li><a href="http://wow.curse.com/downloads/wow-addons/details/picoguild.aspx" title="Curse">picoGuild</a> <i><strong style="font-size:x-small;"><a href="http://www.wowinterface.com/downloads/info9219-picoGuild.html" title="WoWI">WoWI</a> &#8211; <a href="http://www.wowace.com/projects/picoguild/" title="WoWAce">Ace</a></strong></i><br />
-
 - <a href="http://www.tekkub.net/addons/picoGuild">Tek&#8217;s Site</a></li>
 	<li><a href="http://wow.curse.com/downloads/wow-addons/details/progress.aspx" title="Curse">Progress</a> <i><strong style="font-size:x-small;"><a href="http://www.wowinterface.com/downloads/info11032-Progress.html" title="WoWI">WoWI</a></strong></i></li>
 	<li><a href="http://wow.curse.com/downloads/wow-addons/details/pvpflagbroker.aspx" title="Curse">PvP Flag Broker</a> <i><strong style="font-size:x-small;"><a href="http://www.wowinterface.com/downloads/info10773-PvPFlagBroker.html" title="WoWI">WoWI</a></strong></i></li>
@@ -424,6 +422,7 @@
 <ul>
 	<li><a href="http://wow.curse.com/downloads/wow-addons/details/acherus.aspx" title="Curse">Acherus Runes</a> <i><strong style="font-size:x-small;"><a href="http://www.wowace.com/projects/acherus/" title="WoWAce">Ace</a></strong></i></li>
 	<li><a href="http://wow.curse.com/downloads/wow-addons/details/all-played-laotseu.aspx" title="Curse">AllPlayed</a> <i><strong style="font-size:x-small;"><a href="http://www.wowinterface.com/downloads/info6158-AllPlayed.html" title="WoWI">WoWI</a> &#8211; <a href="http://www.wowace.com/projects/all-played-laotseu/" title="WoWAce">Ace</a></strong></i></li>
+		<li><a href="http://wow.curse.com/downloads/wow-addons/details/auto-bar.aspx" title="Curse">AutoBar</a> <i><strong style="font-size:x-small;"><a href="http://www.wowace.com/addons/auto-bar/" title="WoWAce">Ace</a>&#8211;<a href="http://code.google.com/p/autobar/" title="Google">Ggl</a></strong></i></li>
 	<li><a href="http://wow.curse.com/downloads/wow-addons/details/baldrick.aspx" title="Curse">Baldrick</a> <i><strong style="font-size:x-small;"><a href="http://www.wowinterface.com/downloads/info9203-Baldrick.html" title="WoWI">WoWI</a> &#8211; <a href="http://www.wowace.com/projects/baldrick/" title="WoWAce">Ace</a></strong></i></li>
 
 	<li><a href="http://wow.curse.com/downloads/wow-addons/details/bugsack.aspx" title="Curse">BugSack</a> <i><strong style="font-size:x-small;"><a href="http://www.wowinterface.com/downloads/info5995-BugSack.html" title="WoWI">WoWI</a> &#8211; <a href="http://www.wowace.com/projects/bugsack/" title="WoWAce">Ace</a></strong></i> <em>Curse/Ace Downloads require <a href="http://wow.curse.com/downloads/wow-addons/SearchResults.aspx?q=!BugGrabber" title="Curse">!BugGrabber</a> to be downloaded seperately.</em></li>
@@ -449,6 +448,7 @@
 	<li><a href="http://wow.curse.com/downloads/wow-addons/details/volumizer.aspx" title="Curse">Volumizer</a> <i><strong style="font-size:x-small;"><a href="http://www.wowinterface.com/downloads/info12432-Volumizer.html" title="WoWI">WoWI</a> <a href="http://www.wowace.com/projects/volumizer/" title="WoWAce">Ace</a></strong></i></li>
 
 	<li><a href="http://wow.curse.com/downloads/wow-addons/details/zomgbuffs.aspx" title="Curse">ZOMGBuffs</a> <i><strong style="font-size:x-small;"><a href="http://www.wowace.com/projects/zomgbuffs/" title="WoWAce">Ace</a></strong></i></li>
+	<li><a href="http://wow.curse.com/downloads/wow-addons/details/zonelevel.aspx" title="Curse">ZoneLevel</a> <i><strong style="font-size:x-small;"><a href="http://www.wowinterface.com/downloads/info11573-ZoneLevel.html" title="WoWI">WoWI</a></strong></i></li>
 </ul>
 </div>
 <p><br style="clear:both;" /></p>
