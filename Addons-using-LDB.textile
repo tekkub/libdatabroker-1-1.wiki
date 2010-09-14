@@ -18,7 +18,7 @@ h2. Data Display addons <p id="ldbdisplay"></p>
 * "StatBlockCore(Curse)":http://wow.curse.com/downloads/wow-addons/details/stat-block-core.aspx <i>*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info9221-StatBlockCore.html - "Ace(WoWAce)":http://www.wowace.com/projects/stat-block-core/*</i> - "Forum Thread(WoWAce)":http://www.wowace.com/forums/index.php?topic=14160.0 
 * tekBlocks (Unreleased)
 * "Wraith(WoWI)":http://www.wowinterface.com/downloads/info9353-2080722.html
-* "YssDrop(Curse)":http://wow.curse.com/downloads/wow-addons/details/yssdrop.aspx <i>*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/yssdrop/*</i>
+
 
 h3. Bar Type (Fubar-style)
 
@@ -33,6 +33,8 @@ h2. Quicklaunch addons
 * "Make Rocket Go Now(WoWI)":http://www.wowinterface.com/downloads/info9771-MakeRocketGoNow.html
 * "Quickie":http://github.com/tekkub/quickie (Proof of concept)
 * "LauncherMenu(Curse)":http://wow.curse.com/downloads/wow-addons/details/launchermenu.aspx
+* "YssDrop(Curse)":http://wow.curse.com/downloads/wow-addons/details/yssdrop.aspx <i>*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/yssdrop/*</i>
+
 
 h2. Misc
 
@@ -339,7 +341,6 @@ h3. V
 * "VertiBroker Stats(WoWI)":http://wowinterface.com/downloads/info13031-VertiBroker_Stats.html
 * "VertiBroker Zone(WoWI)":http://wowinterface.com/downloads/info13024-VertiBroker_Zone.html
 * "VolumeControl(WoWI)":http://www.wowinterface.com/downloads/info11562-VolumeControl.html
-* "Volumizer(Curse)":http://wow.curse.com/downloads/wow-addons/details/volumizer.aspx <i>*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info12432-Volumizer.html "Ace(WoWAce)":http://www.wowace.com/projects/volumizer/*</i>
 
 h3. W
 
@@ -386,6 +387,7 @@ h2. Stand-Alone Addons w/ Broker support <p id="fn2"></p>
 * "TourGuide(WoWI)":http://www.wowinterface.com/downloads/info7674-TourGuide.html
 * "Tomtom(WoWI)":http://www.wowinterface.com/downloads/info7032-TomTom.html
 * "VanasKoS(Curse)":http://wow.curse.com/downloads/wow-addons/details/vanas-ko-s.aspx <i>*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/vanas-ko-s/*</i>
+* "Volumizer(Curse)":http://wow.curse.com/downloads/wow-addons/details/volumizer.aspx <i>*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info12432-Volumizer.html "Ace(WoWAce)":http://www.wowace.com/projects/volumizer/*</i>
 * "ZOMGBuffs(Curse)":http://wow.curse.com/downloads/wow-addons/details/zomgbuffs.aspx <i>*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/zomgbuffs/*</i>
 
 </div>
