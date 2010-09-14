@@ -1,4 +1,6 @@
-*{color:red}This page is kept as up to date as manually possible.  We recommend you check "WoWInterface(WoWI)":WoWI and "WoWAce(WoWAce)":Ace "(Category list)":AceCategory for other LDB addons we may have missed! =D* %{font-size:small}Feel free to suggest any missing addons in "this thread":http://forums.wowace.com/showthread.php?t=15922.%
+*This page is kept as up to date as manually possible.  We recommend you check "WoWInterface(WoWI)":WoWI and "WoWAce(WoWAce)":Ace for other LDB addons we may have missed! =D* %{font-size:small}Feel free to suggest any missing addons in "this thread":http://forums.wowace.com/showthread.php?t=15922.%
+
+%{color:green}There is now a category on "WowAce(WoWAce)":http://www.wowace.com/categories/plugins/data-broker/ and "Curse(Curse)":http://wow.curse.com/downloads/wow-addons/categories/plugins.aspx for LDB plugins. They're still new though, so most LDB addons aren't tagged for them yet. D=%
 
 # %{font-size:x-small}LDB Datafeed addons (addons that will only display with an LDB Data display) can be found <a href="#fn1">here</a>.% %{font-size:x-small;color:red}(It's a work in progress)%
 # %{font-size:x-small}Some examples of stand alone addons w/ LDB support can be found <a href="#fn2">here</a>.%
@@ -50,6 +52,7 @@ h2. Datafeeds <p id="fn1"></p>
 
 h3. A
 
+* "Accountant(Curse)":http://wow.curse.com/downloads/wow-addons/details/accountant.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info9729-Accountant.html*%</i>
 * "AntiSocial(WoWI)":http://www.wowinterface.com/downloads/info11370-AntiSocial.html
 * "Attrition(Curse)":http://wow.curse.com/downloads/wow-addons/details/project-7857.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info10598-Attrition.html*%</i>
 * "Ara_Broker_Guild_Friends(WoWI)":http://www.wowinterface.com/downloads/info11205-Ara_Broker_Guild_Friends.html
@@ -93,6 +96,7 @@ h3. B
 * "Broker_Extractor(Curse)":http://wow.curse.com/downloads/wow-addons/details/extractor.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info11823-Broker_Extractor.html - "Ace(WoWAce)":http://www.wowace.com/projects/extractor/*%</i>
 * "Broker_Factions(WoWI)":http://www.wowinterface.com/downloads/info11020-BrokerFactions.html
 * "Broker_Fishing(Curse)":http://wow.curse.com/downloads/wow-addons/details/broker_fishing.aspx
+* "Broker_FishingSkill(Curse)":http://wow.curse.com/downloads/wow-addons/details/broker_fishingskill.aspx <i>%*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/broker_fishingskill/*%</i>
 * "Broker: GemCounter(WoWI)":http://www.wowinterface.com/downloads/info12463-BrokerGemCounter.html
 * "Broker Goldz(Curse)":http://wow.curse.com/downloads/wow-addons/details/brokergoldz.aspx
 * "Broker: GotMail":http://wowinterface.com/downloads/info12522-BrokerGotMail.html
@@ -125,12 +129,6 @@ h3. B
 * "Broker_Recount(Curse)":http://wow.curse.com/downloads/wow-addons/details/broker_recount.aspx <i>%*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/broker_recount/*%</i>
 * "Broker Recommended Zone(Curse)":http://wow.curse.com/downloads/wow-addons/details/broker_reczone.aspx <i>%*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/broker_reczone/*%</i>
 * "Broker_Regen(Curse)":http://wow.curse.com/downloads/wow-addons/details/broker-regen.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info11185-Broker_Regen.html - "Ace(WoWAce)":http://www.wowace.com/projects/broker-regen/*%</i>
-
-</div>
-<div style="width:33%; float:left;">
-
-h3. B cont'd
-
 * "Broker: ShowDKP":http://wowinterface.com/downloads/info12520-BrokerShowDKP.html
 * "Broker_Sidekick(Curse)":http://wow.curse.com/downloads/wow-addons/details/sidekick.aspx
 * "Broker_Skills(Curse)":http://wow.curse.com/downloads/wow-addons/details/broker_skills.aspx <i>%*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/broker_skills/*%</i>
@@ -138,6 +136,12 @@ h3. B cont'd
 * "Broker_SocialState(Curse)":http://wow.curse.com/downloads/wow-addons/details/broker_socialstate.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info11440-Broker_SocialState.html*%</i>
 * "Broker_SoulShards(WoWI)":http://www.wowinterface.com/downloads/info11889-Broker_SoulShards.html
 * "Broker_SoulJar(Curse)":http://wow.curse.com/downloads/wow-addons/details/broker_souljar.aspx
+
+</div>
+<div style="width:33%; float:left;">
+
+h3. B cont'd
+
 * "Broker_Speed(Curse)":http://wow.curse.com/downloads/wow-addons/details/broker_speed.aspx <i>%*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/broker_speed/*%</i>
 * "Broker Spell Detailer":http://wowinterface.com/downloads/info12624-BrokerSpellDetailer.html
 * "Broker Switcher(Curse)":http://wow.curse.com/downloads/wow-addons/details/broker-switcher.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info12580-BrokerSwitcher.html*%</i>
@@ -165,11 +169,14 @@ h3. C
 * "cargoWorldDefense(WoWI)":http://www.wowinterface.com/downloads/info11410-cargoWorldDefense.html
 * "ccSpeed(WoWI)":http://www.wowinterface.com/downloads/info11724-ccSpeed.html
 * "Commander(WoWI)":http://www.wowinterface.com/downloads/info12771-Commander.html
+* "Critline 5(Curse)":http://wow.curse.com/downloads/wow-addons/details/critline-5-0.aspx
 
 h3. D
 
 * "Deadly Boss Mods: LDB(Curse)":http://wow.curse.com/downloads/wow-addons/details/dbm-ldb.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info11701-DeadlyBossModsLibDataBroker.html*%</i>
+* "DropTheCheapestThing(Curse)":http://wow.curse.com/downloads/wow-addons/details/dropthecheapestthing.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info12596-DropTheCheapestThing.html - "Ace(WoWAce)":http://www.wowace.com/projects/dropthecheapestthing/*%</i>
 * "DuraBroker(Curse)":http://wow.curse.com/downloads/wow-addons/details/durabroker.aspx <i>%*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/durabroker/*%</i>
+* "DynPerf(Curse)":http://wow.curse.com/downloads/wow-addons/details/dynperf.aspx <i>%*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/dynperf/*%</i>
 
 h3. E
 
@@ -187,6 +194,9 @@ h3. G
 * "GarbageFu for Broker(Curse)":http://wow.curse.com/downloads/wow-addons/details/broker_garbagefu.aspx <i>%*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/broker_garbagefu/*%</i>
 * "gBroker: Emote(Curse)":http://wow.curse.com/downloads/wow-addons/details/gbroker_emote.aspx
 * "Golden Ticket(Curse)":http://wow.curse.com/downloads/wow-addons/details/goldenticket.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info12380-GoldenTicket.html - "Ace(WoWAce)":http://www.wowace.com/projects/goldenticket/*%</i>
+* "Grinding Tracker(Curse)":http://wow.curse.com/downloads/wow-addons/details/grindingtracker.aspx
+* "GroupCalendarBroker(Curse)":http://wow.curse.com/downloads/wow-addons/details/groupcalendarbroker.aspx
+* "Guilder(Curse)":http://wow.curse.com/downloads/wow-addons/details/guilder.aspx <i>%*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/guilder/*%</i>
 
 h3. H
 
@@ -201,6 +211,7 @@ h3. I
 
 h3. J
 
+* "JPack(Curse)":http://wow.curse.com/downloads/wow-addons/details/jpack.aspx
 * "Junkie(Curse)":http://wow.curse.com/downloads/wow-addons/details/project-7762.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info10607-Junkie.html*%</i>
 
 h3. K
@@ -217,18 +228,20 @@ h3. M
 * "Mad Hatter(Curse)":http://wow.curse.com/downloads/wow-addons/details/project-7748.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info10608-MadHatter.html*%</i>
 * "mBrokerAchievements(WoWI)":http://www.wowinterface.com/downloads/info12294-mBrokerAchievements.html
 
-</div>
-<div style="width:33%; float:left;">
-
 h3. N
 
 * "nanoTalk(Curse)":http://wow.curse.com/downloads/wow-addons/details/nanotalk.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info10987-nanoTalk.html - "Ace(WoWAce)":http://www.wowace.com/projects/nanotalk/*%</i>
 * "nanoPar(WoWI)":http://www.wowinterface.com/downloads/info10958-nanoPar.html
 * "nanoPlayed(Curse)":http://wow.curse.com/downloads/wow-addons/details/nanoplayed.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info11099-nanoPlayed.html - "Ace(WoWAce)":http://www.wowace.com/projects/nanoplayed/*%</i>
+* "Nauticus(Curse)":http://wow.curse.com/downloads/wow-addons/details/nauticus.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info5123-Nauticus.html - "Ace(WoWAce)":http://www.wowace.com/projects/nauticus/*%</i>
 * "Navigator(WoWI)":http://www.wowinterface.com/downloads/info10366-Navigator.html
+* "NazGuildWelcomer(Curse)":http://wow.curse.com/downloads/wow-addons/details/naz-guild-welcomer.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info7497-NazGuildWelcomer.html*%</i>
 * "Nongren(WoWI()":http://wowinterface.com/downloads/info12807-Nongren.html
 
-h3.	O
+</div>
+<div style="width:33%; float:left;">
+
+h3. O
 
 * "Opticon(Curse)":http://wow.curse.com/downloads/wow-addons/details/project-7747.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info10609-Opticon.html*%</i>
 
@@ -251,19 +264,25 @@ h3. P
 
 h3. Q
 
+* "Queeg(Curse)":http://wow.curse.com/downloads/wow-addons/details/queeg.aspx <i>%*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/queeg/*%</i>
 * "QuestAgent(Curse)":http://wow.curse.com/downloads/wow-addons/details/questagent.aspx <i>%*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/questagent/*%</i>
 * "QuestGlance(WoWI)":http://www.wowinterface.com/downloads/info9514-QuestGlance.html
 
 h3. R
 
+* "Rapture(Curse)":http://wow.curse.com/downloads/wow-addons/details/rapture.aspx <i>%*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/rapture/*%</i>
 * "Ranch(WoWI)":http://www.wowinterface.com/downloads/info11942-Ranch.html
 * "RepairBroker(Curse)":http://wow.curse.com/downloads/wow-addons/details/repairbroker.aspx <i>%*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/repairbroker/*%</i>
 * "Reagent Broker(WoWI)":http://www.wowinterface.com/downloads/info12755-ReagentBroker.html
+* "ReflectREcorder(Curse)":http://wow.curse.com/downloads/wow-addons/details/reflectrecorder.aspx
 * "rwPetStats(WoWI)":http://www.wowinterface.com/downloads/info10728-rwPetStats.html
 * "rwPlayerStats(WoWI)":http://www.wowinterface.com/downloads/info10729-rwPlayerStats.html
 
 h3. S
 
+* "SimpleSelfRebuff (Curse)":http://wow.curse.com/downloads/wow-addons/details/simple-self-rebuff.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info10306-SimpleSelfRebuff.html - "Ace(WoWAce)":http://www.wowace.com/projects/simple-self-rebuff/*%</i>
+* "SpamSentry(Curse)":http://wow.curse.com/downloads/wow-addons/details/spam-sentry-anti-goldspam.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info5552-SpamSentry.html*%</i>
+* "Spoils of War (Curse)":http://wow.curse.com/downloads/wow-addons/details/spoils-of-war.aspx <i>%*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/spoils-of-war/*%</i>
 * "StatBlock_Ammo(Curse)":http://wow.curse.com/downloads/wow-addons/details/stat-block_ammo.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info9222-StatBlock_Ammo.html - "Ace(WoWAce)":http://www.wowace.com/projects/stat-block_ammo/*%</i>
 * "StatBlock AnkhTimer(WoWI)":http://www.wowinterface.com/downloads/info11462-StatBlock_AnkhTimer.html
 * "StatBlock_Combatlog(Curse)":http://wow.curse.com/downloads/wow-addons/details/project-14698.aspx <i>%*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/project-14698/*%</i>
@@ -289,7 +308,11 @@ h3. S
 h3. T
 
 * "The Traveler's Reference(Curse)":http://wow.curse.com/downloads/wow-addons/details/project-7751.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info10606-TheTravellersReference.html*%</i>
+* "Tipsy(Curse)":http://wow.curse.com/downloads/wow-addons/details/tipsy.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info12125-Tipsy.html*%</i>
 * "tomQuest2(Curse)":http://wow.curse.com/downloads/wow-addons/details/tomquest2.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info12619-tomQuest2.html "Ace(WoWAce)":http://www.wowace.com/projects/tomquest2/*%</i>
+* "TourGuide - TLF(Curse)":http://wow.curse.com/downloads/wow-addons/details/tourguide_lunarfestival.aspx <i>%*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/tourguide_lunarfestival/*%</i>
+* "TourGuide - TMFF(Curse)":http://wow.curse.com/downloads/wow-addons/details/tourguide-midsummerfestival.aspx <i>%*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/tourguide-midsummerfestival/*%</i>
+* "TrickOrTreat(Curse)":http://wow.curse.com/downloads/wow-addons/details/trickortreat.aspx <i>%*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/trickortreat/*%</i>
 
 h3. U
 
@@ -323,14 +346,21 @@ h2. Stand-Alone Addons w/ Broker support <p id="fn2"></p>
 
 %{color:red}(A work in progress)%
 
+* "Acherus Runes(Curse)":http://wow.curse.com/downloads/wow-addons/details/acherus.aspx <i>%*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/acherus/*%</i>
 * "AllPlayed(Curse)":http://wow.curse.com/downloads/wow-addons/details/all-played-laotseu.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info6158-AllPlayed.html - "Ace(WoWAce)":http://www.wowace.com/projects/all-played-laotseu/*%</i>
+* "Baldrick(Curse)":http://wow.curse.com/downloads/wow-addons/details/baldrick.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info9203-Baldrick.html - "Ace(WoWAce)":http://www.wowace.com/projects/baldrick/*%</i>
 * "BugSack(Curse)":http://wow.curse.com/downloads/wow-addons/details/bugsack.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info5995-BugSack.html - "Ace(WoWAce)":http://www.wowace.com/projects/bugsack/*%</i> _Curse/Ace Downloads require "!BugGrabber(Curse)":http://wow.curse.com/downloads/wow-addons/SearchResults.aspx?q=!BugGrabber to be downloaded seperately._
 * "BankStack(Curse)":http://wow.curse.com/downloads/wow-addons/details/bank-stack.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info7761-BankStack.html - "Ace(WoWAce)":http://www.wowace.com/projects/bank-stack/*%</i>
+* "BuffInformant(Curse)":http://wow.curse.com/downloads/wow-addons/details/buffinformant.aspx <i>%*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/buffinformant/*%</i>
+* "Coconuts(Curse)":http://wow.curse.com/downloads/wow-addons/details/coconuts.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info8975-Coconuts.html - "Ace(WoWAce)":http://www.wowace.com/projects/coconuts/*%</i>
+* "EasyDND - AntiParasites(Curse)":http://wow.curse.com/downloads/wow-addons/details/easydnd.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info8717-EasyDNDAntiParasites.html*%</i>
+* "EpicMusicPlayer(Curse)":http://wow.curse.com/downloads/wow-addons/details/epic-music-player.aspx
 * "GatherMate(Curse)":http://wow.curse.com/downloads/wow-addons/details/gathermate.aspx <i>%*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/gathermate/*%</i>
 * "MorgDKP2(Curse)":http://wow.curse.com/downloads/wow-addons/details/morg-dkp2.aspx <i>%*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/morg-dkp2/*%</i>
 * "Proculas(Curse)":http://wow.curse.com/downloads/wow-addons/details/proculas.aspx <i>%*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/proculas/*%</i>
 * "Skada Damage Meter(Curse)":http://wow.curse.com/downloads/wow-addons/details/skada.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info12499-SkadaDamageMeter.html - "Ace(WoWAce)":http://www.wowace.com/projects/skada/*%</i>
 * "Squeenix(Curse)":http://wow.curse.com/downloads/wow-addons/details/squeenix.aspx <i>%*{font-size:x-small}"WoWI(WoWI)":http://www.wowinterface.com/downloads/info10139-Squeenixwrath.html - "Ace(WoWAce)":http://www.wowace.com/projects/squeenix/*%</i> _LDB feed for the clock_
+* "SurgeonGeneral(Curse)":http://wow.curse.com/downloads/wow-addons/details/surgeon-general.aspx <i>%*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/surgeon-general/*%</i>
 * "TourGuide(WoWI)":http://www.wowinterface.com/downloads/info7674-TourGuide.html
 * "Tomtom(WoWI)":http://www.wowinterface.com/downloads/info7032-TomTom.html
 * "VanasKoS(Curse)":http://wow.curse.com/downloads/wow-addons/details/vanas-ko-s.aspx <i>%*{font-size:x-small}"Ace(WoWAce)":http://www.wowace.com/projects/vanas-ko-s/*%</i>
@@ -338,8 +368,8 @@ h2. Stand-Alone Addons w/ Broker support <p id="fn2"></p>
 </div>
 <br style="clear:both;" />
 
-[Ace]http://forums.wowace.com/forumdisplay.php?f=64
-[AceCategory]http://www.wowace.com/categories/plugins/data-broker/
+[Ace]http://http://forums.wowace.com/forumdisplay.php?f=64
+[ACat]http://www.wowace.com/categories/plugins/data-broker/
 [Curse]http://wow.curse.com/downloads/wow-addons/default.aspx
 [WoWI]http://wowinterface.com/downloads/cat108.html
 
