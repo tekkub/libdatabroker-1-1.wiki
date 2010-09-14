@@ -31,6 +31,7 @@ h2. Quicklaunch addons
 
 * "Make Rocket Go Now(WoWI)":http://www.wowinterface.com/downloads/info9771-MakeRocketGoNow.html
 * "Quickie":http://github.com/tekkub/quickie (Proof of concept)
+* "LauncherMenu(Curse)":http://wow.curse.com/downloads/wow-addons/details/launchermenu.aspx
 
 h2. Misc
 
