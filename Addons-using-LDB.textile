@@ -11,3 +11,9 @@ h2. Quicklaunch addons
 h2. Misc
 
 * "FuBar2LDB":http://www.wowace.com/forums/index.php?topic=14184.0 (Unreleased) - Pushes FuBar plugins into LDB dataobjects
+
+h2. Datafeeds
+
+* "picoFPS":https://github.com/tekkub/picofps/tree
+* "picoFriends":https://github.com/tekkub/picofriends/tree
+* "picoGuild":https://github.com/tekkub/picoguild/tree
