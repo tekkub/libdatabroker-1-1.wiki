@@ -6,7 +6,7 @@ For our first example, we'll provide a static dataobject that is simply declared
 
 <pre>
 LibStub:GetLibrary("LibDataBroker-1.1"):NewDataObject("MyAddonName", {
-	launcher = true,
+	type = "launcher",
 	icon = "Interface\\Icons\\Spell_Nature_StormReach",
 	OnClick = function(clickedframe, button)
 		InterfaceOptionsFrame_OpenToFrame(myconfigframe)
