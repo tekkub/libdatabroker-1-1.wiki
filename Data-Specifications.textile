@@ -18,6 +18,45 @@ h3. Fields
 |_. OnLeave | An OnLeave script handler to be directly attached to the display frame.  Usually used to hide the toolip. |
 |_. tooltip | A frame to be displayed when the display frame is entered.  The display addon is responsible for anchoring, showing and hiding this frame as needed.  The tooltip frame's OnShow can be used to refresh the frame.  Note that this frame doesn't have to be a GameTooltip. |
 
+h3. A small note about tooltips
+
+The different tooltip specs might seem a bit overboard, but they have their reasons.  So, to clear up a bit of the confusion...
+
+h4. tooltiptext 
+
+<code>tooltiptext</code> is intended to only be set once, probably whet the dataobject is registred.  This is meant for small addons that don't need a dynamic tooltip and therefore don't want to manage a tooltip.  The display addon could handle this case fairly easily:
+
+<pre>
+local function OnEnter(self)
+	GameTooltip:SetOwner(self, "ANCHOR_NONE")
+	GameTooltip:SetPoint("TOPLEFT", self, "BOTTOMLEFT")
+	GameTooltip:SetText(dataobj.tooltiptext)
+	GameTooltip:Show()
+end
+</pre>
+
+h4. OnTooltipShow(tooltip)
+
+This method is designed for displays that want control over how the tooltip is anchored and displayed.  This is probably the most frequent case.  In this design, the display handles everything except filling the tooltip with data.  Naturally, it must pass the tooltip to be filled to the callback, some display addons might use their own tooltip instead of the global GameTooltip.
+
+<pre>
+local function OnEnter(self)
+	GameTooltip:SetOwner(self, "ANCHOR_NONE")
+	GameTooltip:SetPoint("TOPLEFT", self, "BOTTOMLEFT")
+	GameTooltip:ClearLines()
+	dataobj.OnTooltipShow(GameTooltip)
+	GameTooltip:Show()
+end
+</pre>
+
+h4. OnEnter/OnLeave
+
+This design is needed by plugins that wish to provide a clickable tooltip.  Because the clickable tip is more complex, the plugins needs to manage when it is hidden, it can't simply hide the tip when the base frame loses mouse focus.  These function should be attached directly to the display frame's OnEnter and OnLeave scripts.
+
+h4. tooltip
+
+This option is a bit of a merge between the OnEnter/OnLeave and OnTooltipShow designs.  Here the plugin provides a frame (it's likely _not_ a GameTooltip) for the display to anchor and show.  The plugin can use the frame's OnShow to refresh the data in the frame when it is shown.  This allows the plugin to use a custom frame instead of a GameTooltip, but still allows the display control over how the frame is anchored and shown.
+
 h2. Quicklauncher
 
 A quicklauncher is a LDB object that does not provide any data, but instead provides an OnClick handler to allow fast access to config panels, toggle settings, or perform other actions.
