@@ -1,11 +1,13 @@
 h2. Data Display addons
 
 * "Fortress":http://www.wowace.com/forums/index.php?topic=14158.0 (Unreleased)
-* "StatBlockCore":http://www.wowinterface.com/downloads/info9221-StatBlockCore.html [Released] "Forum Thread":http://www.wowace.com/forums/index.php?topic=14160.0 
+* "StatBlockCore":http://www.wowinterface.com/downloads/info9221-StatBlockCore.html "Forum Thread":http://www.wowace.com/forums/index.php?topic=14160.0 
 * tekBlocks (Unreleased)
+* "Wraith":http://www.wowinterface.com/downloads/info9353-2080722.html
 
 h2. Quicklaunch addons
 
+* "Make Rocket Go Now":http://github.com/tekkub/makerocketgonow
 * "Quickie":http://github.com/tekkub/quickie (Proof of concept)
 
 h2. Misc
