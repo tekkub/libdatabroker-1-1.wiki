@@ -37,8 +37,7 @@ Iterate over all dataobjects.  Works like <code>pairs()</code>
 
 h2. Using a dataobject
 
-So, we have a source of data now, how do we pull it into an addon and know when to update things?  Easy!
-LDB uses Ace3's "CallbackHandler":http://www.wowace.com/wiki/CallbackHandler-1.0 to trigger callbacks in nearly the exact same way as "AceEvent3":http://www.wowace.com/wiki/AceEvent-3.0 does.
+So, how do we pull it into an addon and know when to update things?  Easy!  LDB uses Ace3's "CallbackHandler":http://www.wowace.com/wiki/CallbackHandler-1.0 to trigger callbacks in nearly the exact same way as "AceEvent3":http://www.wowace.com/wiki/AceEvent-3.0 does.
 
 h3. Registering a callback
 
