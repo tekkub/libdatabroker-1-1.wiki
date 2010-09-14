@@ -69,6 +69,12 @@ h4. tooltip
 
 This option is a bit of a merge between the OnEnter/OnLeave and OnTooltipShow designs.  Here the plugin provides a frame (it's likely _not_ a GameTooltip) for the display to anchor and show.  The plugin can use the frame's OnShow to refresh the data in the frame when it is shown.  This allows the plugin to use a custom frame instead of a GameTooltip, but still allows the display control over how the frame is anchored and shown.
 
+h3. Tooltips and display addons
+
+It's possible that a source addon may provide more that one tooltip method.  The display addon should only use one of these (even if it support all four in the spec).  The generally preferred order is: tooltip > OnEnter/OnLeave > OnTooltipShow > tooltiptext.
+
+Generally speaking, tooltip and tooltiptext are not likely to be implemented along with another render method.  OnEnter may also provide (and use) OnTooltipShow, in this case it's usually preferred that the display simply set the OnEnter handler directly to the frame, thus bypassing the display's tooltip handling code and never calling OnTooltipShow from the display.
+
 h2. Quicklauncher
 
 A quicklauncher is a LDB object that does not provide any data, but instead provides an OnClick handler to allow fast access to config panels, toggle settings, or perform other actions.
