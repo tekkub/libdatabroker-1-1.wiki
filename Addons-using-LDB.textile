@@ -201,7 +201,7 @@
 <ul>
 	<li><a href="http://wow.curse.com/downloads/wow-addons/details/dbm-ldb.aspx" title="Curse">Deadly Boss Mods: <span class="caps">LDB</span></a> <i><strong style="font-size:x-small;"><a href="http://www.wowinterface.com/downloads/info11701-DeadlyBossModsLibDataBroker.html" title="WoWI">WoWI</a></strong></i></li>
 	<li><a href="http://wow.curse.com/downloads/wow-addons/details/dropthecheapestthing.aspx" title="Curse">DropTheCheapestThing</a> <i><strong style="font-size:x-small;"><a href="http://www.wowinterface.com/downloads/info12596-DropTheCheapestThing.html" title="WoWI">WoWI</a> &#8211; <a href="http://www.wowace.com/projects/dropthecheapestthing/" title="WoWAce">Ace</a></strong></i></li>
-
+        <li><a href="http://wow.curse.com/downloads/wow-addons/details/draiks-broker-ilevel.aspx" title="Curse">Draiks Broker iLevel</a> <em>Keeps track of your characters iLevel and also that of your groups.</em></li> 
 	<li><a href="http://wow.curse.com/downloads/wow-addons/details/dualspeccer.aspx" title="Curse">DualSpeccer</a> <i><strong style="font-size:x-small;"><a href="http://www.wowace.com/projects/dualspeccer/" title="WoWAce">Ace</a></strong></i></li>
 	<li><a href="http://wow.curse.com/downloads/wow-addons/details/durabroker.aspx" title="Curse">DuraBroker</a> <i><strong style="font-size:x-small;"><a href="http://www.wowace.com/projects/durabroker/" title="WoWAce">Ace</a></strong></i></li>
 	<li><a href="http://wow.curse.com/downloads/wow-addons/details/dynperf.aspx" title="Curse">DynPerf</a> <i><strong style="font-size:x-small;"><a href="http://www.wowace.com/projects/dynperf/" title="WoWAce">Ace</a></strong></i></li>
