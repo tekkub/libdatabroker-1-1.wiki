@@ -29,5 +29,7 @@ If you're writing a display addon, why should it support LDB?  Well that should 
 ## Links
 
 * [API documentation][API]
-* [Data specifications][Data Specifications]
-* [Addons using LDB][Addons using LDB]
+* [[Data specifications]]
+* [[Addons using LDB]]
+
+[API]: api
