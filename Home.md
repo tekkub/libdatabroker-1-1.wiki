@@ -1,5 +1,4 @@
-<notextile><script src="http://gist.github.com/raw/250718/eddf0324d298b86661389d1f5c1468d101be3885/github_wiki_toc.js" type="text/javascript"></script></notextile>
-LibDataBroker is a small WoW addon library designed to provide a "MVC":http://en.wikipedia.org/wiki/Model-view-controller interface for use in various addons.
+LibDataBroker is a small WoW addon library designed to provide an [MVC](http://en.wikipedia.org/wiki/Model-view-controller) interface for use in various addons.
 LDB's primary goal is to "detach" plugins for TitanPanel and FuBar from the display addon.
 Plugins can provide data into a simple table, and display addons can receive callbacks to refresh their display of this data.
 LDB also provides a place for addons to register "quicklaunch" functions, removing the need for authors to embed many large libraries to create minimap buttons.
@@ -7,7 +6,7 @@ Users who do not wish to be "plagued" by these buttons simply do not install an 
 
 Due to it's simple generic design, LDB can be used for any design where you wish to have an addon notified of changes to a table.
 
-h2. What this means to users
+## What this means to users
 
 I know, lot of fancy programmer talk there... ignore all that.  I'm sure you're asking "so what does this do for me that FuBar/Titan doesn't?"  Well if you use FuBar or Titan currently and like it, not much.  But if you don't use one of those two addons, or do use them but are looking for alternatives, LDB-based plugins and display addons open up your horizons.  Think of it like taking a cell phone that is locked into a specific carrier and "unlocking" it to use on any network.
 
@@ -15,7 +14,7 @@ LDB-based addons still use the display-plugin design, the key difference is that
 
 Another cool feature of LDB-based addons are "launchers".  A launcher is essentially a button you can click to do something, like those shortcuts littered across your desktop.  Launchers can do lots of things, open addon panels, launch config GUIs, toggle settings... pretty much anything short of casting spells (Blizzard protects that!).  When an addon registers one of these launchers with LDB it is flagged as a launcher, telling display addons "I don't have any data, but you can click me!".  Some display addons may choose to ignore these, others may choose to only display launchers.  The idea is to get rid of all those little buttons on your minimap (something we programmers lovingly refer to as "minimap herpes") and bundle them up into one little display addon.  You, the user, get to decide how to display them by your choice of display addons... or not display them at all!  No more having to turn off 15 addon buttons and have them come back at unexpected times.
 
-h2. Banana-flavored Slurpees(r) for the code monkies
+## Banana-flavored Slurpees(r) for the code monkies
 
 So why should you abandon your favorite bar addon and use this newfangled crap?  Lots of reasons!
 
@@ -25,10 +24,10 @@ So why should you abandon your favorite bar addon and use this newfangled crap? 
 
 If you're writing a display addon, why should it support LDB?  Well that should be blindingly obvious, you get access to all those plugins out there!  There's even a backwards-compatibility addon to pull FuBar plugins into LDB (yea, it's a hack I know, but hey, it works until those plugins get converted!)  Oh, and we'll send you a free Slurpee(r)*
 
-p((. <sup> *We cannot guarantee Slurpee(c) will arrive frozen. </sup>
+<sup> *We cannot guarantee Slurpee(c) will arrive frozen. </sup>
 
-h2. Links
+## Links
 
-* "API documentation":http://github.com/tekkub/libdatabroker-1-1/wikis/api
-* "Data specifications":http://github.com/tekkub/libdatabroker-1-1/wikis/data-specifications
-* "Addons using LDB":http://github.com/tekkub/libdatabroker-1-1/wikis/addons-using-ldb
+* [API documentation][API]
+* [Data specifications][Data Specifications]
+* [Addons using LDB][Addons using LDB]
