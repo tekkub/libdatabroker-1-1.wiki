@@ -32,4 +32,4 @@ If you're writing a display addon, why should it support LDB?  Well that should 
 * [[Data specifications]]
 * [[Addons using LDB]]
 
-[API]: api
+[API]: wiki/api
