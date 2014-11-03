@@ -312,6 +312,7 @@
 	<li><a href="http://wow.curse.com/downloads/wow-addons/details/queeg.aspx" title="Curse">Queeg</a> <i><strong style="font-size:x-small;"><a href="http://www.wowace.com/projects/queeg/" title="WoWAce">Ace</a></strong></i></li>
 	<li><a href="http://wow.curse.com/downloads/wow-addons/details/questagent.aspx" title="Curse">QuestAgent</a> <i><strong style="font-size:x-small;"><a href="http://www.wowace.com/projects/questagent/" title="WoWAce">Ace</a></strong></i></li>
 	<li><a href="http://www.wowinterface.com/downloads/info9514-QuestGlance.html" title="WoWI">QuestGlance</a></li>
+	<li><a href="http://www.curse.com/addons/wow/quick-mark" title="Curse">QuickMark</a></li>
 </ul>
 <h3>R</h3>
 
