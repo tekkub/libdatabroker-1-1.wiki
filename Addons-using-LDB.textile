@@ -136,6 +136,8 @@
 	<li><a href="http://wow.curse.com/downloads/wow-addons/details/brokerpom.aspx" title="Curse">Broker_PoM</a> <i><strong style="font-size:x-small;"><a href="http://www.wowinterface.com/downloads/info11977-Broker_PoM.html" title="WoWI">WoWI</a> &#8211; <a href="http://www.wowace.com/projects/brokerpom/" title="WoWAce">Ace</a></strong></i></li>
 
 	<li><a href="http://wow.curse.com/downloads/wow-addons/details/broker-portals.aspx" title="Curse">Broker_Portals</a></li>
+	<li><a href="https://mods.curse.com/addons/wow/broker_professionsmenu" title="Curse">Broker_ProfessionsMenu</a></li>
+
 	<li><a href="http://wow.curse.com/downloads/wow-addons/details/broker_professions.aspx" title="Curse">Broker_Professions</a> <i><strong style="font-size:x-small;"><a href="http://www.wowinterface.com/downloads/info9306-BrokerProfessions.html" title="WoWI">WoWI</a> &#8211; <a href="http://www.wowace.com/projects/broker_professions/" title="WoWAce">Ace</a></strong></i></li>
 	<li><a href="http://wow.curse.com/downloads/wow-addons/details/broker_pv-p.aspx" title="Curse">Broker_PvP</a> <i><strong style="font-size:x-small;"><a href="http://www.wowace.com/projects/broker_pv-p/" title="WoWAce">Ace</a></strong></i></li>
 	<li><a href="http://wow.curse.com/downloads/wow-addons/details/broker_qh.aspx" title="Broker QuestHelper [Curse]">Broker_QH</a> <i><strong style="font-size:x-small;"><a href="http://www.wowinterface.com/downloads/info11583-Broker_QH.html" title="Broker QuestHelper [WoWI]">WoWI</a></strong></i></li>
