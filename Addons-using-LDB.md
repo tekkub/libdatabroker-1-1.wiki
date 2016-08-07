@@ -261,6 +261,7 @@
 
 ### O
 
+* Oak Interrupts Broker &mdash; [Curse](http://mods.curse.com/addons/wow/oakinterruptsbroker)
 * Opticon &mdash; [Curse](https://mods.curse.com/addons/wow/project-7747) &bull; [WoWI](http://www.wowinterface.com/downloads/info10609-Opticon.html)
 * Ontario &mdash; [WoWI](http://www.wowinterface.com/downloads/info13350-Ontario.html)
 
