@@ -395,6 +395,7 @@ Addons should only be listed here if they provide a Broker data feed in addition
 * EpicMusicPlayer &mdash; [Curse](https://mods.curse.com/addons/wow/epic-music-player)
 * Exonumist &mdash; [Curse](https://mods.curse.com/addons/wow/exonumist) &bull; [WoWI](http://www.wowinterface.com/downloads/info13993-Exonumist.html)
 * GatherMate &mdash; [Curse](https://mods.curse.com/addons/wow/gathermate)
+* GearHelper @mdash; [Curse](https://www.curseforge.com/wow/addons/gearhelper)
 * Guild Craft &mdash; [Curse](https://mods.curse.com/addons/wow/guildcraft) &bull; [WoWI](http://www.wowinterface.com/downloads/info8904-GuildCraft.html)
 * HitsMode5 &mdash; [Curse](https://mods.curse.com/addons/wow/hitsmode5)
 * MorgDKP2 &mdash; [Curse](https://mods.curse.com/addons/wow/morg-dkp2)
