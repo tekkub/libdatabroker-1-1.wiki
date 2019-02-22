@@ -404,7 +404,7 @@ Addons should only be listed here if they provide a Broker data feed in addition
 * Squeenix &mdash; [Curse](https://mods.curse.com/addons/wow/squeenix) &bull; [WoWI](http://www.wowinterface.com/downloads/info10139-Squeenixwrath.html) &mdash; LDB feed for the clock
 * SurgeonGeneral &mdash; [Curse](https://mods.curse.com/addons/wow/surgeon-general)
 * TomTom &mdash; [WoWI](http://www.wowinterface.com/downloads/info7032-TomTom.html)
-* VanasKoS &mdash; [Curse](https://mods.curse.com/addons/wow/vanas-ko-s)
+* VanasKoS &mdash; [Curse](https://mods.curse.com/addons/wow/vanaskos)
 * Volumizer &mdash; [Curse](https://mods.curse.com/addons/wow/volumizer) &bull; [WoWI](http://www.wowinterface.com/downloads/info12432-Volumizer.html)
 * ZOMGBuffs &mdash; [Curse](https://mods.curse.com/addons/wow/zomgbuffs)
 * ZoneLevel &mdash; [Curse](https://mods.curse.com/addons/wow/zonelevel) &bull; [WoWI](http://www.wowinterface.com/downloads/info11573-ZoneLevel.html)
