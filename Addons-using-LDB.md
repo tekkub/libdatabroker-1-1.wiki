@@ -387,6 +387,7 @@ Addons should only be listed here if they provide a Broker data feed in addition
 * AllPlayed &mdash; [Curse](https://mods.curse.com/addons/wow/all-played-laotseu) &bull; [WoWI](http://www.wowinterface.com/downloads/info6158-AllPlayed.html)
 * AutoBar &mdash; [Curse](https://mods.curse.com/addons/wow/auto-bar)
 * Baldrick &mdash; [Curse](https://mods.curse.com/addons/wow/baldrick) &bull; [WoWI](http://www.wowinterface.com/downloads/info9203-Baldrick.html)
+* BiSTracker Classic &mdash; [Curse](https://www.curseforge.com/wow/addons/bis-tracker-classic)
 * Bugger &mdash; [Curse](https://mods.curse.com/addons/wow/bugger) &bull; [WoWI](http://www.wowinterface.com/downloads/info23144-Bugger.html)
 * BugSack &mdash; [Curse](https://mods.curse.com/addons/wow/bugsack) &bull; [WoWI](http://www.wowinterface.com/downloads/info5995-BugSack.html)
 * BankStack &mdash; [Curse](https://mods.curse.com/addons/wow/bank-stack) &bull; [WoWI](http://www.wowinterface.com/downloads/info7761-BankStack.html)
